@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "municipalities": [
     {
       "id": "terrebonne",
@@ -11652,19 +11652,284 @@
         "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
         "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EFTDR"
       }
+    },
+    {
+      "id": "sainte-agathe-des-monts",
+      "name": "Sainte-Agathe-des-Monts",
+      "region": "Laurentides",
+      "map": {
+        "x": 281.3,
+        "y": 489.2
+      },
+      "reports": [
+        {
+          "id": "sainte-agathe-des-monts-2025",
+          "network": "Réseau municipal de Sainte-Agathe-des-Monts",
+          "year": "2025",
+          "installation": "X0008109",
+          "population": "13 675",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "29 janvier 2026",
+          "responsible": "Ville de Sainte-Agathe-des-Monts",
+          "file": "bilan-annuel-qualite-eau-potable-2025-1.pdf",
+          "url": "https://vsadm.ca/wp-content/uploads/2026/02/bilan-annuel-qualite-eau-potable-2025-1.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré. La couverture imprime X008109, les en-têtes et le répertoire provincial confirment X0008109. Population du bilan 13 675; répertoire 9 702. Moyenne THM non publiée. Extraction textuelle corroborée visuellement pour les tableaux microbiologiques et inorganiques; autres captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "168",
+              "analyzed": "168",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "168",
+              "analyzed": "168",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008109",
+          "name": "Réseau municipal",
+          "production": "X0008112",
+          "source": "Lac Grignon (Petit lac des Sables)",
+          "sourceReport": "sainte-agathe-des-monts-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.04763,
+        "longitude": -74.28365,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=434162"
+      }
+    },
+    {
+      "id": "saint-bernard",
+      "name": "Saint-Bernard",
+      "region": "Chaudière-Appalaches",
+      "map": {
+        "x": 361.4,
+        "y": 468.4
+      },
+      "reports": [
+        {
+          "id": "saint-bernard-2025",
+          "network": "Réseau municipal de Saint-Bernard",
+          "year": "2025",
+          "installation": "X0010579",
+          "population": "Environ 1 500",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "26 mars 2026",
+          "responsible": "Municipalité de Saint-Bernard",
+          "file": "2025-bilan-annuel.pdf",
+          "url": "https://saint-bernard.quebec/wp-content/uploads/2026/05/2025-bilan-annuel.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres. Population du bilan environ 1 500; répertoire 2 050. Le minimum microbiologique est conservé tel que publié. Moyenne THM non publiée. Tableaux vérifiés par extraction textuelle du PDF officiel; captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "36",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "36",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010579",
+          "name": "Réseau municipal",
+          "production": "X0010580",
+          "source": "Puits tubulaire",
+          "sourceReport": "saint-bernard-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.5,
+        "longitude": -71.13333,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=207216"
+      }
+    },
+    {
+      "id": "notre-dame-des-neiges",
+      "name": "Notre-Dame-des-Neiges",
+      "region": "Bas-Saint-Laurent",
+      "map": {
+        "x": 423.5,
+        "y": 394.9
+      },
+      "reports": [
+        {
+          "id": "notre-dame-des-neiges-2025",
+          "network": "Réseau municipal de Notre-Dame-des-Neiges",
+          "year": "2025",
+          "installation": "X0008767",
+          "population": "1 236",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "16 février 2026 (dépôt au conseil)",
+          "responsible": "Municipalité de Notre-Dame-des-Neiges",
+          "file": "bilan-annuel-2025.pdf",
+          "url": "https://www.notredamedesneiges.qc.ca/storage/2026/02/bilan-annuel-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré dans les tableaux. Le bilan est daté de 2025, mais la section microbiologique imprime 2024; chiffres conservés avec cette réserve. Le répertoire présente deux populations (1 236 et 2 658) pour le même réseau; population du bilan retenue. Des avis préventifs d’ébullition sont décrits à la suite de travaux et bris de conduites. Moyenne THM non publiée. Tableaux vérifiés par extraction textuelle structurée du PDF; capture indisponible.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "101",
+              "exceedances": 0,
+              "note": "Section imprimée 2024 dans le bilan 2025"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "101",
+              "exceedances": 0,
+              "note": "Section imprimée 2024 dans le bilan 2025"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008767",
+          "name": "Réseau municipal",
+          "production": "X2067217",
+          "source": "Rivière (usine de Trois-Pistoles)",
+          "supplier": "Trois-Pistoles",
+          "sourceReport": "notre-dame-des-neiges-2025"
+        }
+      ],
+      "location": {
+        "latitude": 48.09805,
+        "longitude": -69.21172,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=333975"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 62 municipalités documentées",
+    "scope": "Québec — 65 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
-    "auditedAt": "2026-12-11",
-    "municipalities": 62,
-    "distributionSystems": 137,
-    "detailedLatestPublicReports": 133,
+    "auditedAt": "2026-12-12",
+    "municipalities": 65,
+    "distributionSystems": 140,
+    "detailedLatestPublicReports": 136,
     "reportYears": {
       "2023": 2,
       "2024": 10,
-      "2025": 121
+      "2025": 124
     },
     "directoryOnlySystems": [
       {
@@ -11690,7 +11955,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 62,
+    "geographicLocations": 65,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
