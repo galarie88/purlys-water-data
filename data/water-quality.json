@@ -10713,19 +10713,461 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=388194&v=imprimable"
       }
+    },
+    {
+      "id": "lavaltrie",
+      "name": "Lavaltrie",
+      "region": "Lanaudière",
+      "map": {
+        "x": 303.8,
+        "y": 496.7
+      },
+      "reports": [
+        {
+          "id": "lavaltrie-2025",
+          "network": "Prise d’eau fleuve Saint-Laurent, Lavaltrie",
+          "year": "2025",
+          "installation": "X0008671",
+          "population": "14 324",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "mars 2026",
+          "responsible": "Ville de Lavaltrie",
+          "file": "Bilan_2025_EP.pdf",
+          "url": "https://www.ville.lavaltrie.qc.ca/storage/app/media/Environnement/Bilans/Bilan_2025_EP.pdf",
+          "exceedances": 5,
+          "thm": "Non indiquée",
+          "providerNote": "Le bilan compte deux dépassements de coliformes totaux, un de plomb, un de cuivre et un de THM. Le bilan ne publie ni dates, ni concentrations, ni mesures correctives pour ces événements. Le numéro X0008671 correspond à la production selon le répertoire provincial; la distribution est X0008670 (11 912 personnes selon le répertoire).",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "144",
+              "analyzed": "188",
+              "exceedances": 2,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "144",
+              "analyzed": "188",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 1,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008670",
+          "name": "Réseau municipal",
+          "production": "X0008671",
+          "source": "Fleuve Saint-Laurent",
+          "sourceReport": "lavaltrie-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.884444,
+        "longitude": -73.276944,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EGYJN"
+      }
+    },
+    {
+      "id": "berthierville",
+      "name": "Berthierville",
+      "region": "Lanaudière",
+      "map": {
+        "x": 308.2,
+        "y": 487.6
+      },
+      "reports": [
+        {
+          "id": "berthierville-2025",
+          "network": "Centrale d’eau potable Berthierville",
+          "year": "2025",
+          "installation": "X0008658",
+          "population": "4 601",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "mars 2026",
+          "responsible": "Ville de Berthierville",
+          "file": "2025_melccfp_bilan_annuel_eau_potable.pdf",
+          "url": "https://www.ville.berthierville.qc.ca/storage/app/media/services/citoyens/eau-potable-et-eaux-usees/bilan-annuel-qualite-eau-potable/2025_melccfp_bilan_annuel_eau_potable.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré. La population du répertoire provincial est de 4 341 personnes; celle du bilan est conservée. La moyenne de THM n’est pas publiée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "117",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "117",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008658",
+          "name": "Réseau municipal",
+          "production": "X0008659",
+          "source": "Fleuve Saint-Laurent",
+          "sourceReport": "berthierville-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.083889,
+        "longitude": -73.175556,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EFNEP"
+      }
+    },
+    {
+      "id": "lachute",
+      "name": "Lachute",
+      "region": "Laurentides",
+      "map": {
+        "x": 276,
+        "y": 507.2
+      },
+      "reports": [
+        {
+          "id": "lachute-2025",
+          "network": "Ville de Lachute",
+          "year": "2025",
+          "installation": "X0009500",
+          "population": "13 468",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "18 mars 2026",
+          "responsible": "Ville de Lachute",
+          "file": "bilan-annuel-eau-potable-2025.pdf",
+          "url": "https://lachute.ca/cont/uploads/2026/03/bilan-annuel-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres suivis. La moyenne de THM n’est pas publiée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "156",
+              "analyzed": "179",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "156",
+              "analyzed": "179",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009500",
+          "name": "Réseau municipal",
+          "production": "X2118199",
+          "source": "Puits tubulaire",
+          "sourceReport": "lachute-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.655833,
+        "longitude": -74.338889,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EKCIC"
+      }
+    },
+    {
+      "id": "saint-bruno-de-montarville",
+      "name": "Saint-Bruno-de-Montarville",
+      "region": "Montérégie",
+      "map": {
+        "x": 298.7,
+        "y": 513.2
+      },
+      "reports": [
+        {
+          "id": "saint-bruno-de-montarville-2025",
+          "network": "Municipalité de Saint-Bruno-de-Montarville",
+          "year": "2025",
+          "installation": "X2104352",
+          "population": "26 735",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "5 mars 2026",
+          "responsible": "Ville de Saint-Bruno-de-Montarville",
+          "file": "saint-bruno-bilan-rqep-annuel-2025-19-03-2026.pdf",
+          "url": "https://saintbruno-site.s3.ca-central-1.amazonaws.com/wp-content/uploads/2026/03/saint-bruno-bilan-rqep-annuel-2025-19-03-2026.pdf",
+          "exceedances": 0,
+          "thm": "34,62 µg/L",
+          "providerNote": "Aucun dépassement déclaré. Le tableau détaillé indique pour le plomb une norme de 0,010 mg/L, différente de la norme provinciale actuelle de 0,005 mg/L; les résultats de plomb publiés sont toutefois tous à 0,001 mg/L ou moins. Le répertoire indique 24 646 personnes.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "324",
+              "analyzed": "364",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "324",
+              "analyzed": "364",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "Norme imprimée : 0,010 mg/L; résultats ≤ 0,001 mg/L"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "17",
+              "exceedances": 0,
+              "note": "Moy. 34,62 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2104352",
+          "name": "Réseau municipal",
+          "production": "X2174449",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Longueuil",
+          "sourceReport": "saint-bruno-de-montarville-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.526111,
+        "longitude": -73.340556,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=ESCLU"
+      }
+    },
+    {
+      "id": "sainte-catherine",
+      "name": "Sainte-Catherine",
+      "region": "Montérégie",
+      "map": {
+        "x": 291.9,
+        "y": 518.8
+      },
+      "reports": [
+        {
+          "id": "sainte-catherine-2025",
+          "network": "Sainte-Catherine",
+          "year": "2025",
+          "installation": "X0009100",
+          "population": "17 780",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "10 février 2026",
+          "responsible": "Ville de Sainte-Catherine",
+          "file": "Bilan-EauPotable-SteCath-2025-vp20260210.pdf",
+          "url": "https://www.ville.sainte-catherine.qc.ca/medias/documents/content/Bilan-EauPotable-SteCath-2025-vp20260210.pdf",
+          "exceedances": 0,
+          "thm": "14,63 µg/L",
+          "providerNote": "Aucun dépassement déclaré. Les autres substances inorganiques et organiques relèvent du réseau fournisseur. Le répertoire provincial indique 16 128 personnes.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "216",
+              "analyzed": "236",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "216",
+              "analyzed": "236",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 14,63 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009100",
+          "name": "Réseau municipal",
+          "production": "X0008160",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Candiac",
+          "sourceReport": "sainte-catherine-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.405556,
+        "longitude": -73.571667,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EHZGS"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 53 municipalités documentées",
+    "scope": "Québec — 58 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-11",
-    "municipalities": 53,
-    "distributionSystems": 125,
-    "detailedLatestPublicReports": 122,
+    "municipalities": 58,
+    "distributionSystems": 130,
+    "detailedLatestPublicReports": 127,
     "reportYears": {
       "2023": 2,
       "2024": 10,
-      "2025": 110
+      "2025": 115
     },
     "directoryOnlySystems": [
       {
@@ -10746,7 +11188,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 53,
+    "geographicLocations": 58,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
