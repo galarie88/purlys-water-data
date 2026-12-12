@@ -12279,19 +12279,292 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=56980"
       }
+    },
+    {
+      "id": "saint-pascal",
+      "name": "Saint-Pascal",
+      "region": "Bas-Saint-Laurent",
+      "map": {
+        "x": 403.5,
+        "y": 421.1
+      },
+      "reports": [
+        {
+          "id": "saint-pascal-2025",
+          "network": "Saint-Pascal-de-Kamouraska",
+          "year": "2025",
+          "installation": "X0008677",
+          "population": "4 220",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "22 mars 2026",
+          "responsible": "Ville de Saint-Pascal",
+          "file": "20260407082110-rqep-art-53-3-bilan-rqep-saint-pascal-de-kamouraska-2025.pdf",
+          "url": "https://www.villesaintpascal.com/fichiersUpload/fichiers/20260407082110-rqep-art-53-3-bilan-rqep-saint-pascal-de-kamouraska-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré. Le nombre d’analyses de coliformes totaux est de 208, celui des E. coli / coliformes fécaux de 104. Population du répertoire provincial : 3 213; celle du bilan est conservée. Aucun prélèvement de pesticides déclaré en 2025. Tableaux vérifiés par extraction textuelle structurée du PDF officiel; captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "208",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008677",
+          "name": "Saint-Pascal-de-Kamouraska",
+          "production": "X0008679",
+          "source": "Rivière",
+          "sourceReport": "saint-pascal-2025"
+        }
+      ],
+      "location": {
+        "latitude": 47.52828,
+        "longitude": -69.8079,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=57369"
+      }
+    },
+    {
+      "id": "donnacona",
+      "name": "Donnacona",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 348.6,
+        "y": 460.5
+      },
+      "reports": [
+        {
+          "id": "donnacona-2025",
+          "network": "Donnacona",
+          "year": "2025",
+          "installation": "X0008211",
+          "population": "7 850",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2 février 2026",
+          "responsible": "Ville de Donnacona",
+          "file": "file-24858",
+          "url": "https://villededonnacona.com/file-24858",
+          "exceedances": 0,
+          "thm": "46,50 µg/L",
+          "providerNote": "Aucun dépassement déclaré. Population du répertoire : 7 500; celle du bilan est conservée. Quatre analyses de pesticides et quatre d’autres substances organiques sans dépassement. Le rapport décrit un goût de terre durant l’été, attribué aux conditions de la rivière, et une coloration brune ou orange en automne, attribuée au rinçage du réseau; ces plaintes ne constituent pas des dépassements analytiques. Tableaux vérifiés par extraction textuelle structurée du PDF officiel; captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "Moy. 46,50 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008211",
+          "name": "Donnacona",
+          "production": "X0008212",
+          "source": "Rivière Jacques-Cartier",
+          "sourceReport": "donnacona-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.67269,
+        "longitude": -71.73722,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=18836"
+      }
+    },
+    {
+      "id": "ham-nord",
+      "name": "Ham-Nord",
+      "region": "Centre-du-Québec",
+      "map": {
+        "x": 343,
+        "y": 496
+      },
+      "reports": [
+        {
+          "id": "ham-nord-2025",
+          "network": "Installation de distribution d’eau potable Ham-Nord",
+          "year": "2025",
+          "installation": "X0009170",
+          "population": "660",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 janvier 2026",
+          "responsible": "Municipalité du canton de Ham-Nord",
+          "file": "Bilan%20annuel%20qualit%C3%A9%20eau%20potable%202025.pdf",
+          "url": "https://www.ham-nord.ca/medias/doc/articles/Bilan%20annuel%20qualit%C3%A9%20eau%20potable%202025.pdf",
+          "exceedances": 1,
+          "thm": "Non indiquée",
+          "providerNote": "Un dépassement de cuivre déclaré; le contrôle du 10 septembre est conforme. Aucun dépassement déclaré pour les cinq autres paramètres. Aucun pesticide ni autre substance organique analysé; aucune moyenne de THM publiée. Tableaux vérifiés par extraction textuelle structurée du PDF officiel; captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "56",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "56",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "8",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "8",
+              "exceedances": 1,
+              "note": "Norme publiée : 1,0; résultat : 2,29 (unité non précisée dans le tableau événementiel)"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Cuivre",
+              "date": "28 juillet 2025",
+              "place": "716, rue Principale",
+              "standard": "1,0 (unité non précisée dans le tableau)",
+              "result": "2,29 (unité non précisée dans le tableau)",
+              "action": "Citoyens, ministère et direction de santé publique avisés. Rééchantillonnage le 10 septembre 2025 conforme."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009170",
+          "name": "Installation de distribution d’eau potable Ham-Nord",
+          "production": "X0009171",
+          "source": "Puits tubulaire",
+          "sourceReport": "ham-nord-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.9,
+        "longitude": -71.65,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=27850"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 69 municipalités documentées",
+    "scope": "Québec — 72 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 69,
-    "distributionSystems": 144,
-    "detailedLatestPublicReports": 140,
+    "municipalities": 72,
+    "distributionSystems": 147,
+    "detailedLatestPublicReports": 143,
     "reportYears": {
       "2023": 2,
       "2024": 10,
-      "2025": 128
+      "2025": 131
     },
     "directoryOnlySystems": [
       {
@@ -12317,7 +12590,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 69,
+    "geographicLocations": 72,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
