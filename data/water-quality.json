@@ -13348,19 +13348,108 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=393811&v=imprimable"
       }
+    },
+    {
+      "id": "mercier",
+      "name": "Mercier",
+      "region": "Montérégie",
+      "map": {
+        "x": 286.8,
+        "y": 523.1
+      },
+      "reports": [
+        {
+          "id": "mercier-2025",
+          "network": "Réseau de distribution de la ville de Mercier",
+          "year": "2025",
+          "installation": "X0009624",
+          "population": "15 165 (donnée 2024)",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "24 mars 2025 (date imprimée, incohérente avec la période)",
+          "responsible": "Ville de Mercier",
+          "file": "bilan-2025-eau-potable-02.pdf",
+          "url": "https://www.ville.mercier.qc.ca/wp-content/uploads/bilan-2025-eau-potable-02.pdf",
+          "exceedances": 0,
+          "thm": "25,0 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres. Le nombre d’analyses microbiologiques (178) est inférieur au minimum indiqué (180). La ligne combinée cuivre/plomb indique 10 analyses sans dépassement, tandis que la ligne plomb séparée indique zéro analyse; le tableau détaillé publie bien dix résultats pour chacun des deux métaux. Le plomb est inférieur ou égal à 0,0004 mg/L et le cuivre à 0,260 mg/L; la norme de plomb imprimée (0,010 mg/L) diffère de la norme de 0,005 mg/L. Les autres substances organiques sont suivies par Châteauguay. Population du répertoire provincial : 9 300; la population indiquée au bilan est conservée avec sa date de référence. Date de publication imprimée antérieure à la fin de période; date réelle non confirmée. Tableau microbiologique vérifié visuellement; autres tableaux vérifiés par extraction textuelle structurée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "180",
+              "analyzed": "178",
+              "exceedances": 0,
+              "note": "Deux analyses de moins que le minimum"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "180",
+              "analyzed": "178",
+              "exceedances": 0,
+              "note": "Deux analyses de moins que le minimum"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "Ligne combinée et dix résultats détaillés; ligne plomb séparée à zéro; maximum 0,0004 mg/L"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "Ligne combinée cuivre/plomb; maximum 0,260 mg/L"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 25,0 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009624",
+          "name": "Mercier",
+          "production": "X0010091",
+          "source": "Fleuve Saint-Laurent, rivière, puits tubulaire et source à drains horizontaux (répertoire)",
+          "supplier": "Châteauguay",
+          "sourceReport": "mercier-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.31186,
+        "longitude": -73.74522,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=40566"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 79 municipalités documentées",
+    "scope": "Québec — 80 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 79,
-    "distributionSystems": 156,
-    "detailedLatestPublicReports": 151,
+    "municipalities": 80,
+    "distributionSystems": 157,
+    "detailedLatestPublicReports": 152,
     "reportYears": {
       "2023": 2,
       "2024": 11,
-      "2025": 138
+      "2025": 139
     },
     "directoryOnlySystems": [
       {
@@ -13391,7 +13480,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 79,
+    "geographicLocations": 80,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
