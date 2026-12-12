@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-08-19",
+  "updatedAt": "2026-12-11",
   "municipalities": [
     {
       "id": "terrebonne",
@@ -10331,19 +10331,401 @@
         "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
         "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search"
       }
+    },
+    {
+      "id": "crabtree",
+      "name": "Crabtree",
+      "region": "Lanaudière",
+      "map": {
+        "x": 301.5,
+        "y": 489.5
+      },
+      "reports": [
+        {
+          "id": "crabtree-village-2025",
+          "network": "Réseau Village",
+          "year": "2025",
+          "installation": "X0008664",
+          "population": "3 370",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "5 février 2026",
+          "responsible": "Ville de Crabtree",
+          "file": "bilan-annuel2025-reseauvillage.pdf",
+          "url": "https://crabtree.quebec/wp-content/uploads/2018/05/bilan-annuel2025-reseauvillage.pdf",
+          "exceedances": 0,
+          "thm": "46,9 µg/L (calculée)",
+          "providerNote": "Aucun dépassement déclaré. Moyenne des quatre résultats trimestriels de THM (31,8; 28,9; 75,5; 51,3 µg/L), calculée à partir de l’annexe municipale B3 : https://crabtree.quebec/wp-content/uploads/2018/05/analyses-eau-potable-crabtree-2025-7.pdf. La population indiquée au bilan (3 370) diffère du répertoire provincial (3 199).",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "109",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "109",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "Norme : 0,005 mg/L"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne calculée : 46,9 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "crabtree-moulin-fisk-2025",
+          "network": "Réseau Moulin Fisk",
+          "year": "2025",
+          "installation": "X2007211",
+          "population": "200",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "5 février 2026",
+          "responsible": "Ville de Crabtree",
+          "file": "bilan-annuel2025-reseaumoulinfisk.pdf",
+          "url": "https://crabtree.quebec/wp-content/uploads/2018/05/bilan-annuel2025-reseaumoulinfisk.pdf",
+          "exceedances": 4,
+          "thm": "Non analysés",
+          "providerNote": "Le bilan comptabilise quatre occasions pour les coliformes totaux (présence, sans concentration chiffrée); aucun E. coli. Le bilan imprime le 18 juillet 2023, mais l’annexe B3 confirme le 18 juillet 2025 : https://crabtree.quebec/wp-content/uploads/2018/05/analyses-eau-potable-crabtree-2025-7.pdf. Deux prélèvements de suivi sont négatifs. Aucun THM analysé.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "12",
+              "analyzed": "17",
+              "exceedances": 4,
+              "note": "Présence signalée à quatre reprises; concentration non chiffrée"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "12",
+              "analyzed": "17",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "Norme : 0,005 mg/L"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "5",
+              "analyzed": "6",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "0",
+              "analyzed": "0",
+              "exceedances": 0,
+              "note": "Aucune analyse; pas de moyenne"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "8 juillet 2025",
+              "place": "Robinet extérieur",
+              "standard": "< 10 UFC/100 mL (selon le bilan)",
+              "result": "Présence (non quantifiée)",
+              "action": "Purge de la conduite et désinfection du puits; deux contrôles de retour à la conformité sans détection. La Ville indique que l’eau est demeurée potable."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "16 juillet 2025",
+              "place": "Robinet extérieur",
+              "standard": "< 10 UFC/100 mL (selon le bilan)",
+              "result": "Présence (non quantifiée)",
+              "action": "Purge de la conduite et désinfection du puits; deux contrôles de retour à la conformité sans détection. La Ville indique que l’eau est demeurée potable."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "17 juillet 2025",
+              "place": "Robinet extérieur",
+              "standard": "< 10 UFC/100 mL (selon le bilan)",
+              "result": "Présence (non quantifiée)",
+              "action": "Purge de la conduite et désinfection du puits; deux contrôles de retour à la conformité sans détection. La Ville indique que l’eau est demeurée potable."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "18 juillet 2025",
+              "place": "Robinet extérieur",
+              "standard": "< 10 UFC/100 mL (selon le bilan)",
+              "result": "Présence (non quantifiée)",
+              "action": "Purge de la conduite et désinfection du puits; deux contrôles de retour à la conformité sans détection. La Ville indique que l’eau est demeurée potable. Date 2025 confirmée dans l’annexe B3; le bilan indique 2023."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008664",
+          "name": "Réseau Village",
+          "production": "X0008665",
+          "source": "Rivière Ouareau",
+          "treatment": "Chloration, filtration, charbon",
+          "sourceReport": "crabtree-village-2025"
+        },
+        {
+          "distribution": "X2007211",
+          "name": "Réseau Moulin Fisk",
+          "source": "Puits",
+          "sourceReport": "crabtree-moulin-fisk-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.963205,
+        "longitude": -73.473077,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EQJST&wbdisable=true"
+      }
+    },
+    {
+      "id": "joliette",
+      "name": "Joliette",
+      "region": "Lanaudière",
+      "map": {
+        "x": 302.5,
+        "y": 486.5
+      },
+      "reports": [
+        {
+          "id": "joliette-2025",
+          "network": "Ville de Joliette",
+          "year": "2025",
+          "installation": "113178560701",
+          "population": "22 333",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "mars 2025 (date imprimée; signature 3 mars 2026)",
+          "responsible": "Ville de Joliette",
+          "file": "bilan-annuel-de-la-qualite-de-leau-potable-2025.pdf",
+          "url": "https://www.joliette.ca/storage/app/media/services/citoyens/eau/bilan-annuel-de-la-qualite-de-leau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "24 µg/L",
+          "providerNote": "Aucun dépassement déclaré. La date de publication imprimée (mars 2025) précède la fin de la période; le rapport est signé le 3 mars 2026. Le répertoire provincial identifie le réseau X0008097 (20 830 personnes); le bilan indique 113178560701 et 22 333 personnes.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "252",
+              "analyzed": "252",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "252",
+              "analyzed": "252",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "Norme : 0,005 mg/L"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 24 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008097",
+          "name": "Réseau municipal",
+          "production": "X0008098",
+          "source": "Rivière L’Assomption",
+          "sourceReport": "joliette-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.023541,
+        "longitude": -73.442666,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://toponymes.rncan.gc.ca/recherche-de-noms-de-lieux/unique?id=EKJCK"
+      }
+    },
+    {
+      "id": "notre-dame-des-prairies",
+      "name": "Notre-Dame-des-Prairies",
+      "region": "Lanaudière",
+      "map": {
+        "x": 302.9,
+        "y": 485.5
+      },
+      "reports": [
+        {
+          "id": "notre-dame-des-prairies-2025",
+          "network": "Notre-Dame-des-Prairies",
+          "year": "2025",
+          "installation": "X0008676",
+          "population": "8 677",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 février 2026",
+          "responsible": "Ville de Notre-Dame-des-Prairies",
+          "file": "bilan-annuel-qualite-eau-potable-2025.pdf",
+          "url": "https://cdn.notredamedesprairies.com/wp-content/uploads/2026/03/bilan-annuel-qualite-eau-potable-2025.pdf",
+          "exceedances": 2,
+          "thm": "0 µg/L (valeur publiée)",
+          "providerNote": "Deux dépassements de plomb; avis et recommandations de la Santé publique transmis aux occupants. Le bilan imprime X008676, tandis que le répertoire provincial indique X0008676; ce dernier est retenu. La moyenne de THM est inscrite à 0 dans le bilan (19 analyses); valeur publiée conservée sans extrapolation. Les autres substances relèvent du fournisseur Joliette. La fontaine publique fait l’objet d’un bilan distinct, hors périmètre résidentiel.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "120",
+              "analyzed": "122",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "120",
+              "analyzed": "122",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 2,
+              "note": "Norme : 0,005 mg/L"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "14",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "19",
+              "exceedances": 0,
+              "note": "Moy. inscrite : 0 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Plomb",
+              "date": "27 août 2025",
+              "place": "5, avenue des Sapins",
+              "standard": "0,005 mg/L",
+              "result": "0,0161 mg/L",
+              "action": "Transmission aux occupants de l’avis de la Santé publique et des recommandations applicables."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "27 août 2025",
+              "place": "58, avenue Pierre",
+              "standard": "0,005 mg/L",
+              "result": "0,0062 mg/L",
+              "action": "Transmission aux occupants de l’avis de la Santé publique et des recommandations applicables."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008676",
+          "name": "Réseau municipal",
+          "production": "X0008098",
+          "supplier": "Joliette",
+          "source": "Rivière L’Assomption",
+          "sourceReport": "notre-dame-des-prairies-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.04297,
+        "longitude": -73.43381,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=388194&v=imprimable"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 50 municipalités documentées",
+    "scope": "Québec — 53 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
-    "auditedAt": "2026-08-19",
-    "municipalities": 50,
-    "distributionSystems": 121,
-    "detailedLatestPublicReports": 118,
+    "auditedAt": "2026-12-11",
+    "municipalities": 53,
+    "distributionSystems": 125,
+    "detailedLatestPublicReports": 122,
     "reportYears": {
       "2023": 2,
       "2024": 10,
-      "2025": 106
+      "2025": 110
     },
     "directoryOnlySystems": [
       {
@@ -10364,7 +10746,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 50,
+    "geographicLocations": 53,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
