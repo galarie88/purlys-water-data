@@ -12754,19 +12754,108 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=34269"
       }
+    },
+    {
+      "id": "kirkland",
+      "name": "Kirkland",
+      "region": "Montréal",
+      "map": {
+        "x": 285.5,
+        "y": 516.8
+      },
+      "reports": [
+        {
+          "id": "kirkland-2025",
+          "network": "Kirkland",
+          "year": "2025",
+          "installation": "X0008946",
+          "population": "19 552",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "30 janvier 2026",
+          "responsible": "Ville de Kirkland",
+          "file": "2025_Bilan_annuel_Kirkland.pdf",
+          "url": "https://www.ville.kirkland.qc.ca/client_file/upload/Bilans%20eau%20potable/2025_Bilan_annuel_Kirkland.pdf",
+          "exceedances": 0,
+          "thm": "59,0 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres suivis. Les autres substances inorganiques et organiques sont analysées dans le réseau fournisseur de Pointe-Claire, et non localement. La population du répertoire provincial (19 689) diffère de celle du bilan. Les tableaux microbiologiques, inorganiques et THM ont été vérifiés visuellement; turbidité vérifiée par extraction textuelle structurée (capture indisponible).",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "240",
+              "analyzed": "265",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "240",
+              "analyzed": "265",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 59,0 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008946",
+          "name": "Kirkland",
+          "production": "X0008943",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Pointe-Claire",
+          "sourceReport": "kirkland-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.44844,
+        "longitude": -73.85889,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=388466"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 74 municipalités documentées",
+    "scope": "Québec — 75 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 74,
-    "distributionSystems": 149,
-    "detailedLatestPublicReports": 145,
+    "municipalities": 75,
+    "distributionSystems": 150,
+    "detailedLatestPublicReports": 146,
     "reportYears": {
       "2023": 2,
       "2024": 11,
-      "2025": 132
+      "2025": 133
     },
     "directoryOnlySystems": [
       {
@@ -12792,7 +12881,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 74,
+    "geographicLocations": 75,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
