@@ -12843,19 +12843,205 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=388466"
       }
+    },
+    {
+      "id": "varennes",
+      "name": "Varennes",
+      "region": "Montérégie",
+      "map": {
+        "x": 297.9,
+        "y": 506
+      },
+      "reports": [
+        {
+          "id": "varennes-2025",
+          "network": "Varennes",
+          "year": "2025",
+          "installation": "X0008601",
+          "population": "21 400",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "15 mars 2026",
+          "responsible": "Jean-Bergeron (RIEP), selon le bilan",
+          "file": "Bilan_annuel_de_la_qualite_de_l_eau_potable_1er_janvier_au_31_decembre_2025.pdf",
+          "url": "https://www.ville.varennes.qc.ca/uploads/Ville/Administration/EAU/Bilan_annuel_de_la_qualite_de_l_eau_potable_1er_janvier_au_31_decembre_2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré. Quatre analyses de pesticides et quatre d’autres substances organiques sans dépassement; autres substances inorganiques analysées sans dépassement. Population du répertoire provincial : 20 600; celle du bilan est conservée. Tableaux microbiologiques et inorganiques vérifiés visuellement; turbidité et THM vérifiés par extraction textuelle (captures indisponibles).",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "257",
+              "analyzed": "312",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "257",
+              "analyzed": "312",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "4 par trimestre; moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008601",
+          "name": "Réseau municipal",
+          "production": "19050129",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "RIEP (Régie S.E.V. Varennes au répertoire)",
+          "sourceReport": "varennes-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.6826,
+        "longitude": -73.4409,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=65025"
+      }
+    },
+    {
+      "id": "sainte-marie",
+      "name": "Sainte-Marie",
+      "region": "Chaudière-Appalaches",
+      "map": {
+        "x": 363.5,
+        "y": 471.2
+      },
+      "reports": [
+        {
+          "id": "sainte-marie-2025",
+          "network": "Sainte-Marie",
+          "year": "2025",
+          "installation": "X0010191",
+          "population": "13 500",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Sainte-Marie",
+          "file": "Bilan_annuel_qualite_eau_potable_2025.pdf",
+          "url": "https://www.sainte-marie.ca/wp-content/uploads/2026/04/Bilan_annuel_qualite_eau_potable_2025.pdf",
+          "exceedances": 1,
+          "thm": "Non indiquée",
+          "providerNote": "Le tableau compte une occasion pour les THM, précisée comme mesure individuelle de 88,1 µg/L le 9 septembre; le dépassement de la norme annuelle n’est pas établi et la moyenne n’est pas publiée. Quatre contrôles microbiologiques suivant des avis préventifs d’ébullition liés à des bris ont donné des résultats négatifs (27 février, 10 juin, 27 août, 23 décembre). Trois plaintes d’eau colorée ont entraîné des rinçages. Aucun dépassement déclaré pour les autres paramètres suivis. Tableaux vérifiés par extraction textuelle structurée du PDF officiel; captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "168",
+              "analyzed": "173",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "168",
+              "analyzed": "173",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 1,
+              "note": "Une mesure individuelle de 88,1 µg/L comptabilisée dans le tableau; moyenne annuelle non publiée."
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Trihalométhanes totaux",
+              "date": "9 septembre 2025",
+              "place": "325, avenue du Versant",
+              "standard": "80 µg/L (moyenne annuelle)",
+              "result": "88,1 µg/L (valeur individuelle)",
+              "action": "Rinçage du réseau."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010191",
+          "name": "Réseau municipal",
+          "production": "X2134730",
+          "source": "Rivière",
+          "sourceReport": "sainte-marie-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.43838,
+        "longitude": -71.02131,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=56297"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 75 municipalités documentées",
+    "scope": "Québec — 77 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 75,
-    "distributionSystems": 150,
-    "detailedLatestPublicReports": 146,
+    "municipalities": 77,
+    "distributionSystems": 152,
+    "detailedLatestPublicReports": 148,
     "reportYears": {
       "2023": 2,
       "2024": 11,
-      "2025": 133
+      "2025": 135
     },
     "directoryOnlySystems": [
       {
@@ -12881,7 +13067,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 75,
+    "geographicLocations": 77,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
