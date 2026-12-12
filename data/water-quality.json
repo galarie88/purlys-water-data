@@ -12552,18 +12552,132 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=27850"
       }
+    },
+    {
+      "id": "cote-saint-luc",
+      "name": "Côte-Saint-Luc",
+      "region": "Montréal",
+      "map": {
+        "x": 290.5,
+        "y": 515.4
+      },
+      "reports": [
+        {
+          "id": "cote-saint-luc-2024",
+          "network": "Côte Saint-Luc",
+          "year": "2024",
+          "installation": "X2084741",
+          "population": "37 833",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "27 mars 2024 (date imprimée; signature 26 mars 2025)",
+          "responsible": "Ville de Côte-Saint-Luc",
+          "file": "BilanAnnuelQEP_2024.pdf",
+          "url": "https://cotesaintluc.org/wp-content/uploads/2025/04/BilanAnnuelQEP_2024.pdf",
+          "exceedances": 23,
+          "thm": "38,23 µg/L",
+          "providerNote": "Dernier bilan disponible sur la page municipale consultée. Le tableau indique 23 échantillons de plomb au-dessus de la norme sur 32 analyses; les concentrations et dates individuelles ne sont pas publiées. Des lettres contenant les résultats et des recommandations ont été envoyées aux résidents échantillonnés. La case « Aucun dépassement » est non cochée pour les substances inorganiques. Trois détections de coliformes totaux à 1 UFC/100 mL, sous la norme indiquée, ont été suivies de rinçages et de reprises négatives. Les autres substances inorganiques et organiques relèvent du réseau de Montréal. La date de publication imprimée précède la fin de la période; le rapport est signé le 26 mars 2025. Tableaux microbiologiques, inorganiques et THM vérifiés visuellement; turbidité vérifiée par extraction textuelle (capture indisponible).",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "456",
+              "analyzed": "474",
+              "exceedances": 0,
+              "note": "3 présences à 1 UFC/100 mL; aucun dépassement"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "456",
+              "analyzed": "474",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "32",
+              "exceedances": 23,
+              "note": "Concentrations individuelles non publiées"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "32",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 38,23 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "19 août 2024",
+              "place": "6030, boul. Cavendish",
+              "standard": "< 10 UFC/100 mL (selon le bilan)",
+              "result": "1 UFC/100 mL (présence, non-dépassement)",
+              "action": "Rinçage des conduites et reprises sans détection; présence signalée aux autorités."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "25 novembre 2024",
+              "place": "6975, Mackle",
+              "standard": "< 10 UFC/100 mL (selon le bilan)",
+              "result": "1 UFC/100 mL (présence, non-dépassement)",
+              "action": "Rinçage des conduites et reprises sans détection; présence signalée aux autorités."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "25 novembre 2024",
+              "place": "6803, Abraham De Sola",
+              "standard": "< 10 UFC/100 mL (selon le bilan)",
+              "result": "1 UFC/100 mL (présence, non-dépassement)",
+              "action": "Rinçage des conduites et reprises sans détection; présence signalée aux autorités."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2084741",
+          "name": "Côte-Saint-Luc",
+          "production": "X0008086 / X0008085",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Montréal",
+          "sourceReport": "cote-saint-luc-2024"
+        }
+      ],
+      "location": {
+        "latitude": 45.477607,
+        "longitude": -73.663488,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=ESADM"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 72 municipalités documentées",
+    "scope": "Québec — 73 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 72,
-    "distributionSystems": 147,
-    "detailedLatestPublicReports": 143,
+    "municipalities": 73,
+    "distributionSystems": 148,
+    "detailedLatestPublicReports": 144,
     "reportYears": {
       "2023": 2,
-      "2024": 10,
+      "2024": 11,
       "2025": 131
     },
     "directoryOnlySystems": [
@@ -12590,7 +12704,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 72,
+    "geographicLocations": 73,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
