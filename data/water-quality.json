@@ -12103,19 +12103,195 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=384876"
       }
+    },
+    {
+      "id": "matane",
+      "name": "Matane",
+      "region": "Bas-Saint-Laurent",
+      "map": {
+        "x": 471.3,
+        "y": 360.6
+      },
+      "reports": [
+        {
+          "id": "matane-2025",
+          "network": "Matane",
+          "year": "2025",
+          "installation": "X0009848",
+          "population": "13 852",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "13 mai 2026",
+          "responsible": "Ville de Matane",
+          "file": "Bilan-2025-Qualite-de-leau-potable.pdf",
+          "url": "https://www.ville.matane.qc.ca/wp-content/uploads/2026/06/Bilan-2025-Qualite-de-leau-potable.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré. Le répertoire provincial indique 12 925 personnes. Les pesticides et autres substances organiques n’ont pas été analysés en 2025 en raison d’un suivi réduit; prochain prélèvement prévu en 2026. Tableaux inorganiques et THM vérifiés visuellement; microbiologie et turbidité vérifiées par extraction textuelle (captures indisponibles).",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "156",
+              "analyzed": "228",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "156",
+              "analyzed": "228",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "4 par trimestre selon le bilan; moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009848",
+          "name": "Réseau municipal",
+          "production": "X0009849",
+          "source": "Puits tubulaires",
+          "sourceReport": "matane-2025"
+        }
+      ],
+      "location": {
+        "latitude": 48.84324,
+        "longitude": -67.53043,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=39679"
+      }
+    },
+    {
+      "id": "saint-joseph-de-beauce",
+      "name": "Saint-Joseph-de-Beauce",
+      "region": "Chaudière-Appalaches",
+      "map": {
+        "x": 365.6,
+        "y": 477.3
+      },
+      "reports": [
+        {
+          "id": "saint-joseph-de-beauce-2025",
+          "network": "Saint-Joseph-de-Beauce",
+          "year": "2025",
+          "installation": "A50360288",
+          "population": "Moins de 5 000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Février 2025 (date imprimée, incohérente avec la période du bilan)",
+          "responsible": "Ville de Saint-Joseph-de-Beauce",
+          "file": "Bilan-annuel-Qualite-eau-potable-2025.pdf",
+          "url": "https://vsjb.ca/wp-content/uploads/Bilan-annuel-Qualite-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "10,5 µg/L",
+          "providerNote": "Aucun dépassement déclaré. Le bilan imprime la date de février 2025 pour l’année complète 2025; date réelle de publication non confirmée. Le répertoire provincial indique X0009897 et 3 500 personnes, alors que le bilan indique A50360288. Huit plaintes relatives notamment à la coloration ou à la turbidité sont décrites avec des interventions de rinçage, purge ou réparation; il ne s’agit pas de dépassements analytiques. Dureté mesurée à 80 mg CaCO3/L le 1er juillet 2025. Tableaux vérifiés par extraction textuelle structurée; captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "112",
+              "exceedances": 0,
+              "note": "128 échantillons avec les prélèvements liés aux fuites selon le bilan"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "112",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moy. 10,5 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009897",
+          "name": "Réseau municipal",
+          "production": "X2172506 / X0009898",
+          "source": "Puits tubulaires",
+          "sourceReport": "saint-joseph-de-beauce-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.30756,
+        "longitude": -70.87958,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=56980"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 67 municipalités documentées",
+    "scope": "Québec — 69 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 67,
-    "distributionSystems": 142,
-    "detailedLatestPublicReports": 138,
+    "municipalities": 69,
+    "distributionSystems": 144,
+    "detailedLatestPublicReports": 140,
     "reportYears": {
       "2023": 2,
       "2024": 10,
-      "2025": 126
+      "2025": 128
     },
     "directoryOnlySystems": [
       {
@@ -12141,7 +12317,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 67,
+    "geographicLocations": 69,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
