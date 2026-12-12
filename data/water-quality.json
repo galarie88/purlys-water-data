@@ -13029,19 +13029,240 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=56297"
       }
+    },
+    {
+      "id": "dolbeau-mistassini",
+      "name": "Dolbeau-Mistassini",
+      "region": "Saguenay–Lac-Saint-Jean",
+      "map": {
+        "x": 359,
+        "y": 359.1
+      },
+      "reports": [
+        {
+          "id": "dolbeau-mistassini-hamel-2025",
+          "network": "Usine Hamel — secteur Dolbeau",
+          "year": "2025",
+          "installation": "X0011533",
+          "population": "8 001",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 mars 2026",
+          "responsible": "Ville de Dolbeau-Mistassini",
+          "file": "Bilan-annuel-2025_usine-Hamel.pdf",
+          "url": "https://ville.dolbeau-mistassini.qc.ca/wp-content/uploads/2026/04/Bilan-annuel-2025_usine-Hamel.pdf",
+          "exceedances": 1,
+          "thm": "57,6 µg/L",
+          "providerNote": "Un dépassement de coliformes totaux est comptabilisé, sans détail. La cellule des dépassements de turbidité est vide dans le texte extrait; aucun événement de turbidité n’est publié (zéro événement renseigné, non une confirmation indépendante). La moyenne THM demeure sous 80 µg/L. Le suivi des AHA comptabilise 2 résultats sur 8 au-dessus de la valeur de référence; aucune moyenne annuelle AHA publiée. Le compteur principal porte sur les six paramètres habituels, non les AHA. Le répertoire indique 8 820 personnes. Captures PDF indisponibles; tableaux vérifiés par extraction textuelle structurée du document officiel.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "108",
+              "analyzed": "141",
+              "exceedances": 1,
+              "note": "Un dépassement comptabilisé; aucun détail dans le tableau des événements."
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "108",
+              "analyzed": "141",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "Nombre de dépassements non renseigné dans la ligne; aucun événement de turbidité publié."
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 57,6 µg/L; une valeur individuelle de 99,8 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Trihalométhanes totaux",
+              "date": "9 juin 2025",
+              "place": "Extrémité du réseau",
+              "standard": "80 µg/L (moyenne annuelle)",
+              "result": "99,8 µg/L (valeur individuelle)",
+              "action": "Après consultation de la santé publique, aucune intervention requise selon le bilan."
+            },
+            {
+              "parameter": "Acides haloacétiques",
+              "date": "9 septembre 2025",
+              "place": "Garage municipal",
+              "standard": "60 µg/L (moyenne annuelle)",
+              "result": "73,1 µg/L (valeur individuelle)",
+              "action": "Après consultation de la santé publique, aucune intervention requise selon le bilan."
+            },
+            {
+              "parameter": "Acides haloacétiques",
+              "date": "21 novembre 2025",
+              "place": "Garage municipal",
+              "standard": "60 µg/L (moyenne annuelle)",
+              "result": "90,1 µg/L (valeur individuelle)",
+              "action": "Après consultation de la santé publique, aucune intervention requise selon le bilan."
+            }
+          ]
+        },
+        {
+          "id": "dolbeau-mistassini-sainte-marie-2025",
+          "network": "Usine Sainte-Marie — secteur Mistassini",
+          "year": "2025",
+          "installation": "X0011534",
+          "population": "7 000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 mars 2026",
+          "responsible": "Ville de Dolbeau-Mistassini",
+          "file": "Bilan-annuel-2025_usine-Sainte-Marie.pdf",
+          "url": "https://ville.dolbeau-mistassini.qc.ca/wp-content/uploads/2026/04/Bilan-annuel-2025_usine-Sainte-Marie.pdf",
+          "exceedances": 0,
+          "thm": "62,4 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres habituels; deux mesures THM individuelles supérieures à 80 µg/L mais moyenne annuelle inférieure. Le suivi des AHA comptabilise quatre résultats sur huit au-dessus de la valeur de référence, mais seulement deux événements chiffrés sont publiés; aucune moyenne annuelle AHA publiée. Le compteur principal porte sur les six paramètres habituels, non les AHA. Le répertoire indique 5 500 personnes. Captures PDF indisponibles; tableaux vérifiés par extraction textuelle structurée du document officiel.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "106",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "106",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 62,4 µg/L; valeurs individuelles de 92 et 104 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Trihalométhanes totaux",
+              "date": "10 juin 2025",
+              "place": "Extrémité du réseau",
+              "standard": "80 µg/L (moyenne annuelle)",
+              "result": "92 µg/L (valeur individuelle)",
+              "action": "Après consultation de la santé publique, aucune intervention requise selon le bilan."
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "date": "10 septembre 2025",
+              "place": "Extrémité du réseau",
+              "standard": "80 µg/L (moyenne annuelle)",
+              "result": "104 µg/L (valeur individuelle)",
+              "action": "Après consultation de la santé publique, aucune intervention requise selon le bilan."
+            },
+            {
+              "parameter": "Acides haloacétiques",
+              "date": "9 juin 2025",
+              "place": "Réservoir Rousseau",
+              "standard": "60 µg/L (moyenne annuelle)",
+              "result": "81 µg/L (valeur individuelle)",
+              "action": "Après consultation de la santé publique, aucune intervention requise selon le bilan."
+            },
+            {
+              "parameter": "Acides haloacétiques",
+              "date": "22 novembre 2025",
+              "place": "Réservoir Rousseau",
+              "standard": "60 µg/L (moyenne annuelle)",
+              "result": "80 µg/L (valeur individuelle)",
+              "action": "Après consultation de la santé publique, aucune intervention requise selon le bilan."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0011533",
+          "name": "Secteur Dolbeau",
+          "production": "X0009850",
+          "source": "Rivière",
+          "sourceReport": "dolbeau-mistassini-hamel-2025"
+        },
+        {
+          "distribution": "X0011534",
+          "name": "Secteur Mistassini",
+          "production": "X0010045",
+          "source": "Rivière",
+          "sourceReport": "dolbeau-mistassini-sainte-marie-2025"
+        },
+        {
+          "distribution": "X0202654",
+          "name": "Sainte-Élisabeth-de-Proulx",
+          "production": "X2105161",
+          "source": "Puits tubulaire"
+        }
+      ],
+      "coverageNote": "Réseau Sainte-Élisabeth-de-Proulx confirmé au répertoire provincial; aucun bilan distinct sur la page municipale consultée.",
+      "coverageUrl": "https://ville.dolbeau-mistassini.qc.ca/services/urbanisme-et-environnement/economie-deau-potable/",
+      "location": {
+        "latitude": 48.87651,
+        "longitude": -72.22595,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=339385"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 77 municipalités documentées",
+    "scope": "Québec — 78 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 77,
-    "distributionSystems": 152,
-    "detailedLatestPublicReports": 148,
+    "municipalities": 78,
+    "distributionSystems": 155,
+    "detailedLatestPublicReports": 150,
     "reportYears": {
       "2023": 2,
       "2024": 11,
-      "2025": 135
+      "2025": 137
     },
     "directoryOnlySystems": [
       {
@@ -13063,11 +13284,16 @@
         "municipality": "Rawdon",
         "distribution": "X0008540",
         "reason": "Bilan 2025 listé sur le site municipal, mais document inaccessible lors de la vérification; aucun résultat imputé."
+      },
+      {
+        "municipality": "Dolbeau-Mistassini",
+        "distribution": "X0202654",
+        "reason": "Réseau Sainte-Élisabeth-de-Proulx confirmé au répertoire provincial; aucun bilan distinct sur la page municipale consultée."
       }
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 77,
+    "geographicLocations": 78,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
