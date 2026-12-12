@@ -11155,19 +11155,516 @@
         "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
         "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EHZGS"
       }
+    },
+    {
+      "id": "rawdon",
+      "name": "Rawdon",
+      "region": "Lanaudière",
+      "map": {
+        "x": 295.1,
+        "y": 489.5
+      },
+      "reports": [
+        {
+          "id": "rawdon-principal-2025",
+          "network": "Réseau Rawdon",
+          "year": "2025",
+          "installation": "X0008539",
+          "population": "7 047",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2026 (signature 25 mars 2026)",
+          "responsible": "Municipalité de Rawdon",
+          "file": "bilan-annuel-qualite-de-leau-potable-reseau-rawdon-2025-003.pdf",
+          "url": "https://rawdon.ca/storage/app/media/actualites/bilan-annuel-qualite-de-leau-potable-reseau-rawdon-2025-003.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré. 11 analyses de turbidité sur 12 requises. Trois avis préventifs d’ébullition liés à des travaux ou fuites : 8–9 juillet, 13–14 novembre et 20–23 décembre. La population du bilan diffère du répertoire provincial (6 480).",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "Une analyse de moins que le minimum"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "rawdon-kildare-2025",
+          "network": "Réseau Kildare",
+          "year": "2025",
+          "installation": "X0008527",
+          "population": "244",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2026",
+          "responsible": "Municipalité de Rawdon",
+          "file": "bilan-annuel-qualite-de-leau-potable-kildare-2025-003.pdf",
+          "url": "https://rawdon.ca/storage/app/media/actualites/bilan-annuel-qualite-de-leau-potable-kildare-2025-003.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres. Le répertoire provincial indique 255 personnes; la population du bilan est retenue.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008539",
+          "name": "Réseau Rawdon",
+          "production": "X2073106 / X2077400 / X2137144",
+          "source": "Puits tubulaires et rivière Ouareau",
+          "sourceReport": "rawdon-principal-2025"
+        },
+        {
+          "distribution": "X0008527",
+          "name": "Réseau Kildare",
+          "production": "X0008528",
+          "source": "Puits tubulaires",
+          "sourceReport": "rawdon-kildare-2025"
+        },
+        {
+          "distribution": "X0008540",
+          "name": "Réseau Engoulevent",
+          "production": "X0008541",
+          "source": "Puits tubulaire",
+          "treatment": "Sans traitement"
+        }
+      ],
+      "location": {
+        "latitude": 46.04237,
+        "longitude": -73.70747,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=341185"
+      },
+      "coverageNote": "Bilan 2025 listé sur le site municipal, mais document inaccessible lors de la vérification; aucun résultat imputé.",
+      "coverageUrl": "https://rawdon.ca/services/services-aux-citoyens/eau"
+    },
+    {
+      "id": "saint-ambroise-de-kildare",
+      "name": "Saint-Ambroise-de-Kildare",
+      "region": "Lanaudière",
+      "map": {
+        "x": 299.2,
+        "y": 487.6
+      },
+      "reports": [
+        {
+          "id": "saint-ambroise-de-kildare-municipal-2025",
+          "network": "Réseau municipal",
+          "year": "2025",
+          "installation": "X0009954",
+          "population": "1 380",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "11 février 2026",
+          "responsible": "Municipalité de Saint-Ambroise-de-Kildare",
+          "file": "Bilan-annuel-qualite-eau-potable-St-Ambroise-reseau-municipal-2025.pdf",
+          "url": "https://www.saintambroise.ca/wp-content/uploads/2026/02/Bilan-annuel-qualite-eau-potable-St-Ambroise-reseau-municipal-2025.pdf",
+          "exceedances": 0,
+          "thm": "39,25 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moy. 39,25 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-ambroise-de-kildare-scb-2025",
+          "network": "Réseau alimenté par Saint-Charles-Borromée",
+          "year": "2025",
+          "installation": "X2108441",
+          "population": "1 216",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "11 février 2026",
+          "responsible": "Municipalité de Saint-Ambroise-de-Kildare",
+          "file": "Bilan-annuel-qualite-eau-potable-St-Ambroise-reseau-par-St-Charles-Bor.-2025.pdf",
+          "url": "https://www.saintambroise.ca/wp-content/uploads/2026/02/Bilan-annuel-qualite-eau-potable-St-Ambroise-reseau-par-St-Charles-Bor.-2025.pdf",
+          "exceedances": 0,
+          "thm": "46,83 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres. Le contrôle des autres substances inorganiques relève du réseau fournisseur.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moy. 46,83 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009954",
+          "name": "Réseau municipal",
+          "production": "X0009955",
+          "source": "Puits tubulaire",
+          "sourceReport": "saint-ambroise-de-kildare-municipal-2025"
+        },
+        {
+          "distribution": "X2108441",
+          "name": "Réseau alimenté par Saint-Charles-Borromée",
+          "production": "X0009159",
+          "source": "Rivière et puits tubulaire",
+          "supplier": "Saint-Charles-Borromée",
+          "sourceReport": "saint-ambroise-de-kildare-scb-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.0833334,
+        "longitude": -73.55,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=ESJNR"
+      }
+    },
+    {
+      "id": "chambly",
+      "name": "Chambly",
+      "region": "Montérégie",
+      "map": {
+        "x": 299.1,
+        "y": 516.8
+      },
+      "reports": [
+        {
+          "id": "chambly-2025",
+          "network": "Ville de Chambly",
+          "year": "2025",
+          "installation": "X0008560",
+          "population": "31 692",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "29 octobre 2026",
+          "responsible": "Ville de Chambly",
+          "file": "bilan-annuel-qualite-eau-potable-2025.pdf",
+          "url": "https://chambly.ca/storage/app/media/services-a-la-population/services-de-proximite/eau-potable/bilan-annuel-qualite-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré. Le bilan attribue les déficits de prélèvements microbiologiques, de turbidité et de nitrates à des difficultés avec le laboratoire et à des erreurs d’échantillonnage. La population du répertoire provincial est de 21 100; celle du bilan est conservée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "396",
+              "analyzed": "361",
+              "exceedances": 0,
+              "note": "Moins d’analyses que le minimum"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "396",
+              "analyzed": "361",
+              "exceedances": 0,
+              "note": "Moins d’analyses que le minimum"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "Moins d’analyses que le minimum"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008560",
+          "name": "Ville de Chambly",
+          "production": "18188581",
+          "source": "Rivière",
+          "supplier": "SECTEAU",
+          "sourceReport": "chambly-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.449074,
+        "longitude": -73.291694,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EJNEC"
+      }
+    },
+    {
+      "id": "candiac",
+      "name": "Candiac",
+      "region": "Montérégie",
+      "map": {
+        "x": 293.1,
+        "y": 519.2
+      },
+      "reports": [
+        {
+          "id": "candiac-2025",
+          "network": "Système de distribution d’eau potable de Candiac",
+          "year": "2025",
+          "installation": "X0008159",
+          "population": "24 920 (estimation)",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "février 2026",
+          "responsible": "Ville de Candiac",
+          "file": "Bilan-annuel_Qualite_de_l_eau_potable_2025.pdf",
+          "url": "https://candiac.ca/uploads/html_content/Bilan-annuel_Qualite_de_l_eau_potable_2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres. La couverture du bilan désigne X0008159 (distribution); les en-têtes indiquent X0008160 (production). Le répertoire provincial confirme ces deux identifiants.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "300",
+              "analyzed": "305",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "300",
+              "analyzed": "305",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "22",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "22",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008159",
+          "name": "Système de distribution d’eau potable de Candiac",
+          "production": "X0008160",
+          "source": "Fleuve Saint-Laurent",
+          "sourceReport": "candiac-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.394849,
+        "longitude": -73.519149,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EFTDR"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 58 municipalités documentées",
+    "scope": "Québec — 62 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-11",
-    "municipalities": 58,
-    "distributionSystems": 130,
-    "detailedLatestPublicReports": 127,
+    "municipalities": 62,
+    "distributionSystems": 137,
+    "detailedLatestPublicReports": 133,
     "reportYears": {
       "2023": 2,
       "2024": 10,
-      "2025": 115
+      "2025": 121
     },
     "directoryOnlySystems": [
       {
@@ -11184,11 +11681,16 @@
         "municipality": "Saint-Sulpice",
         "distribution": "X0008645",
         "reason": "Aucun bilan annuel chiffré publié sur le site municipal vérifié."
+      },
+      {
+        "municipality": "Rawdon",
+        "distribution": "X0008540",
+        "reason": "Bilan 2025 listé sur le site municipal, mais document inaccessible lors de la vérification; aucun résultat imputé."
       }
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 58,
+    "geographicLocations": 62,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
