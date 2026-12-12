@@ -11917,19 +11917,205 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=333975"
       }
+    },
+    {
+      "id": "saint-gilbert",
+      "name": "Saint-Gilbert",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 342.9,
+        "y": 458.5
+      },
+      "reports": [
+        {
+          "id": "saint-gilbert-2025",
+          "network": "Distribution Saint-Gilbert",
+          "year": "2025",
+          "installation": "X0009265",
+          "population": "287",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "23 février 2026",
+          "responsible": "Saint-Gilbert",
+          "file": "Bilan-annuel-2025.pdf",
+          "url": "https://saint-gilbert.ca/uploads/documents/Bilan-annuel-2025.pdf",
+          "exceedances": 1,
+          "thm": "Non applicable (réseau non chloré)",
+          "providerNote": "Un dépassement de cuivre comptabilisé par le bilan; la concentration publiée est de 1 mg/L pour une norme imprimée de 1 mg/L. Quatre analyses de manganèse sans dépassement déclaré. Population du répertoire provincial : 260; celle du bilan est conservée. Tableaux vérifiés par extraction textuelle structurée du PDF officiel; captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "35",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "35",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "3",
+              "exceedances": 1,
+              "note": "Le résultat publié est égal à la norme imprimée; le décompte du bilan est conservé."
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non applicable",
+              "analyzed": "Non applicable",
+              "exceedances": 0,
+              "note": "Réseau non chloré selon le bilan"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Cuivre",
+              "date": "22 juillet 2025",
+              "place": "127, Principale",
+              "standard": "1 mg/L (selon le bilan)",
+              "result": "1 mg/L",
+              "action": "Occupant avisé selon le bilan; aucune mesure supplémentaire imposée par le ministère d’après le rapport."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009265",
+          "name": "Distribution Saint-Gilbert",
+          "production": "X0010653",
+          "source": "Puits tubulaire",
+          "supplier": "Deschambault-Grondines",
+          "sourceReport": "saint-gilbert-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.71586,
+        "longitude": -71.99408,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=56669"
+      }
+    },
+    {
+      "id": "saint-marc-des-carrieres",
+      "name": "Saint-Marc-des-Carrières",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 341.2,
+        "y": 460.1
+      },
+      "reports": [
+        {
+          "id": "saint-marc-des-carrieres-2025",
+          "network": "Réservoir principal",
+          "year": "2025",
+          "installation": "X0009268",
+          "population": "3 179",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Saint-Marc-des-Carrières",
+          "file": "file-25465",
+          "url": "https://st-marc-des-carrieres.qc.ca/file-25465",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres ni les substances inorganiques supplémentaires analysées. Population du répertoire provincial : 2 790; celle du bilan est conservée. Tableaux vérifiés par extraction textuelle structurée du PDF officiel; captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009268",
+          "name": "Réservoir principal",
+          "production": "X0009269",
+          "source": "Source à bassin unique",
+          "sourceReport": "saint-marc-des-carrieres-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.68031,
+        "longitude": -72.04897,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=384876"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 65 municipalités documentées",
+    "scope": "Québec — 67 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 65,
-    "distributionSystems": 140,
-    "detailedLatestPublicReports": 136,
+    "municipalities": 67,
+    "distributionSystems": 142,
+    "detailedLatestPublicReports": 138,
     "reportYears": {
       "2023": 2,
       "2024": 10,
-      "2025": 124
+      "2025": 126
     },
     "directoryOnlySystems": [
       {
@@ -11955,7 +12141,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 65,
+    "geographicLocations": 67,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
