@@ -12666,19 +12666,107 @@
         "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
         "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=ESADM"
       }
+    },
+    {
+      "id": "la-prairie",
+      "name": "La Prairie",
+      "region": "Montérégie",
+      "map": {
+        "x": 294,
+        "y": 518.2
+      },
+      "reports": [
+        {
+          "id": "la-prairie-2025",
+          "network": "La Prairie",
+          "year": "2025",
+          "installation": "X0009096",
+          "population": "26 950",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 février 2026",
+          "responsible": "Ville de La Prairie",
+          "file": "bilan-annuel-eau-potable-2025.pdf",
+          "url": "https://laprairie.ca/storage/app/media/ville/administration/reglements/bilan-annuel-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les six paramètres suivis ni pour les autres substances inorganiques analysées. Aucun prélèvement de pesticides ni d’autres substances organiques en 2025 selon le tableau. La population du répertoire provincial (25 000) diffère de celle du bilan. L’identifiant complet de la couverture et du répertoire est X0009096; l’en-tête abrège X009096. Tableau des substances inorganiques vérifié visuellement; les autres tableaux ont été vérifiés par extraction textuelle structurée, captures indisponibles.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "312",
+              "analyzed": "325",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "312",
+              "analyzed": "325",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009096",
+          "name": "La Prairie",
+          "production": "X0009097",
+          "source": "Fleuve Saint-Laurent",
+          "sourceReport": "la-prairie-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.41764,
+        "longitude": -73.4892,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=34269"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 73 municipalités documentées",
+    "scope": "Québec — 74 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 73,
-    "distributionSystems": 148,
-    "detailedLatestPublicReports": 144,
+    "municipalities": 74,
+    "distributionSystems": 149,
+    "detailedLatestPublicReports": 145,
     "reportYears": {
       "2023": 2,
       "2024": 11,
-      "2025": 131
+      "2025": 132
     },
     "directoryOnlySystems": [
       {
@@ -12704,7 +12792,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 73,
+    "geographicLocations": 74,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
