@@ -13250,19 +13250,117 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=339385"
       }
+    },
+    {
+      "id": "saint-augustin-de-desmaures",
+      "name": "Saint-Augustin-de-Desmaures",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 356.1,
+        "y": 457.1
+      },
+      "reports": [
+        {
+          "id": "saint-augustin-de-desmaures-2025",
+          "network": "Saint-Augustin-de-Desmaures",
+          "year": "2025",
+          "installation": "X0009217",
+          "population": "20 844",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Cimon Boily (selon le bilan)",
+          "file": "Bilan_Qualite_EP_Saint-Augustin_2025.pdf",
+          "url": "https://vsad.ca/uploads/TP/2026/Bilan_Qualite_EP_Saint-Augustin_2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré. Une détection de coliformes totaux sous la limite réglementaire. Les contrôles de plomb et de cuivre proviennent du bilan complémentaire du 1er juillet au 30 septembre 2025 : https://vsad.ca/uploads/TP/2026/Bilan_Plomb_et_Cuivre_Saint-Augustin_2025.pdf. Les autres substances inorganiques et organiques relèvent du réseau fournisseur. Le répertoire provincial indique 16 900 personnes; la population du bilan est conservée. Captures PDF indisponibles; tableaux vérifiés par extraction textuelle structurée des deux documents officiels.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "252",
+              "analyzed": "302",
+              "exceedances": 0,
+              "note": "Une présence sous la norme"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "252",
+              "analyzed": "302",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "Bilan complémentaire plomb et cuivre"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "Bilan complémentaire plomb et cuivre"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "302",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "20 mai 2025",
+              "place": "Place de l’Hêtrière, 3695, rue de l’Hêtrière",
+              "standard": "< 10 UFC/100 mL (selon le bilan)",
+              "result": "1 UFC/100 mL (présence, non-dépassement)",
+              "action": "Le contremaître du service de traitement des eaux a été informé."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009217",
+          "name": "Saint-Augustin-de-Desmaures",
+          "production": "X0008186",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Québec (UTE Sainte-Foy)",
+          "sourceReport": "saint-augustin-de-desmaures-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.74686,
+        "longitude": -71.45943,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=393811&v=imprimable"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 78 municipalités documentées",
+    "scope": "Québec — 79 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 78,
-    "distributionSystems": 155,
-    "detailedLatestPublicReports": 150,
+    "municipalities": 79,
+    "distributionSystems": 156,
+    "detailedLatestPublicReports": 151,
     "reportYears": {
       "2023": 2,
       "2024": 11,
-      "2025": 137
+      "2025": 138
     },
     "directoryOnlySystems": [
       {
@@ -13293,7 +13391,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 78,
+    "geographicLocations": 79,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
