@@ -9042,25 +9042,230 @@
         "x": 354.9,
         "y": 480
       },
-      "reports": [],
+      "reports": [
+        {
+          "id": "thetford-mines-aeroport-2023",
+          "network": "Aéroport",
+          "year": "2023",
+          "installation": "X2091340",
+          "population": "Plus de 20",
+          "period": "1er janv. – 31 déc. 2023",
+          "publication": "30 janvier 2024",
+          "responsible": "Ville de Thetford Mines",
+          "file": "Bilan-2023-Qualite-de-leau-potable.pdf",
+          "url": "https://www.villethetford.ca/wp-content/uploads/2024/01/Bilan-2023-Qualite-de-leau-potable.pdf",
+          "exceedances": 0,
+          "thm": "Non applicable",
+          "providerNote": "Bilan historique 2023; réseau non chloré.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non applicable",
+              "analyzed": "Non applicable",
+              "exceedances": 0,
+              "note": "Réseau non chloré selon le bilan"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "thetford-mines-black-lake-2023",
+          "network": "Black Lake",
+          "year": "2023",
+          "installation": "X0008215",
+          "population": "4 370",
+          "period": "1er janv. – 31 déc. 2023",
+          "publication": "30 janvier 2024",
+          "responsible": "Ville de Thetford Mines",
+          "file": "Bilan-2023-Qualite-de-leau-potable.pdf",
+          "url": "https://www.villethetford.ca/wp-content/uploads/2024/01/Bilan-2023-Qualite-de-leau-potable.pdf",
+          "exceedances": 0,
+          "thm": "5,3 µg/L",
+          "providerNote": "Bilan historique 2023.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moy. 5,3 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "thetford-mines-principal-2023",
+          "network": "Thetford Mines",
+          "year": "2023",
+          "installation": "X0010785",
+          "population": "21 947",
+          "period": "1er janv. – 31 déc. 2023",
+          "publication": "30 janvier 2024",
+          "responsible": "Ville de Thetford Mines",
+          "file": "Bilan-2023-Qualite-de-leau-potable.pdf",
+          "url": "https://www.villethetford.ca/wp-content/uploads/2024/01/Bilan-2023-Qualite-de-leau-potable.pdf",
+          "exceedances": 2,
+          "thm": "77,38 µg/L",
+          "providerNote": "Bilan historique 2023. Deux présences de coliformes à 1/100 mL sont consignées dans le compteur de dépassements du bilan, malgré la norme individuelle de 10/100 mL. Chiffres conservés tels que publiés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "264",
+              "analyzed": "264",
+              "exceedances": 2,
+              "note": "Deux présences à 1/100 mL indiquées au tableau; norme individuelle 10/100 mL."
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "264",
+              "analyzed": "264",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 77,38 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "19 septembre 2023",
+              "place": "Dépanneur Faucher",
+              "standard": "10/100 mL",
+              "result": "1/100 mL",
+              "action": "Augmentation du chlore."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "16 novembre 2023",
+              "place": "Bibliothèque Robertsonville",
+              "standard": "10/100 mL",
+              "result": "1/100 mL",
+              "action": "Rinçage."
+            }
+          ]
+        }
+      ],
       "systems": [
         {
           "distribution": "X0008215",
           "name": "Black Lake",
           "production": "X0008216",
           "source": "Puits tubulaire",
-          "populationDirectory": 4350
+          "populationDirectory": 4350,
+          "sourceReport": "thetford-mines-black-lake-2023"
         },
         {
           "distribution": "X0010785",
           "name": "Thetford Mines",
           "production": "X0010786",
           "source": "Lac",
-          "populationDirectory": 20772
+          "populationDirectory": 20772,
+          "sourceReport": "thetford-mines-principal-2023"
+        },
+        {
+          "distribution": "X2091340",
+          "name": "Aéroport",
+          "sourceReport": "thetford-mines-aeroport-2023"
         }
       ],
       "coverageUrl": "https://www.villethetford.ca/environnement/eau-potable/",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement. La page municipale annonce un bilan 2025, mais l’accès au document a échoué. Aucun résultat inventé.",
+      "coverageNote": "Bilans historiques 2023 des trois réseaux; un bilan 2025 est annoncé sur le site municipal mais fichier inaccessible lors de la recherche. Ne pas interpréter les données 2023 comme actuelles.",
       "location": {
         "latitude": 46.08891,
         "longitude": -71.30195,
@@ -9637,18 +9842,82 @@
         "x": 299,
         "y": 511.2
       },
-      "reports": [],
+      "reports": [
+        {
+          "id": "beloeil-rievr-2025",
+          "network": "Régie de l’eau de la Vallée du Richelieu — bilan commun",
+          "year": "2025",
+          "installation": "X0010216",
+          "population": "87 984",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "5 mars 2026",
+          "responsible": "Régie intermunicipale de l’eau de la Vallée du Richelieu",
+          "file": "2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "url": "https://rievr.ca/wp-content/uploads/2026/03/2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "exceedances": null,
+          "thm": "Non indiquée",
+          "providerNote": "Rapport 2025 de la station de purification de la Régie, desservant plusieurs municipalités. Aucun dépassement déclaré dans les six paramètres du bilan commun. Les nombres ne sont pas des analyses spécifiques à cette ville; aucune conclusion de conformité locale n’est imputée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "96",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "92",
+              "analyzed": "93",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": [],
+          "sharedReport": true
+        }
+      ],
       "systems": [
         {
           "distribution": "X0008178",
           "name": "Beloeil",
           "production": "X0010216",
           "source": "Rivière",
-          "populationDirectory": 19800
+          "populationDirectory": 19800,
+          "sourceReport": "beloeil-rievr-2025",
+          "supplier": "Régie intermunicipale de l’eau de la Vallée du Richelieu"
         }
       ],
       "coverageUrl": "https://rievr.ca/documents/qualite-de-leau/",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement. Le réseau est alimenté par la régie intermunicipale; bilan 2025 annoncé par la régie, mais fichier non récupéré. Aucun résultat imputé.",
+      "coverageNote": "Bilan 2025 de la Régie intermunicipale alimentant ce réseau (identifiant de production X0010216). Il s'agit d’un bilan commun, pas d’un bilan local distinct; le total local de dépassements reste inconnu.",
       "location": {
         "latitude": 45.56052,
         "longitude": -73.20508,
@@ -11646,18 +11915,82 @@
         "x": 299,
         "y": 511.2
       },
-      "reports": [],
+      "reports": [
+        {
+          "id": "mont-saint-hilaire-rievr-2025",
+          "network": "Régie de l’eau de la Vallée du Richelieu — bilan commun",
+          "year": "2025",
+          "installation": "X0010216",
+          "population": "87 984",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "5 mars 2026",
+          "responsible": "Régie intermunicipale de l’eau de la Vallée du Richelieu",
+          "file": "2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "url": "https://rievr.ca/wp-content/uploads/2026/03/2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "exceedances": null,
+          "thm": "Non indiquée",
+          "providerNote": "Rapport 2025 de la station de purification de la Régie, desservant plusieurs municipalités. Aucun dépassement déclaré dans les six paramètres du bilan commun. Les nombres ne sont pas des analyses spécifiques à cette ville; aucune conclusion de conformité locale n’est imputée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "96",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "92",
+              "analyzed": "93",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": [],
+          "sharedReport": true
+        }
+      ],
       "systems": [
         {
           "distribution": "X0008165",
           "name": "Mont-Saint-Hilaire",
           "production": "X0010216",
           "source": "Rivière",
-          "populationDirectory": 18818
+          "populationDirectory": 18818,
+          "sourceReport": "mont-saint-hilaire-rievr-2025",
+          "supplier": "Régie intermunicipale de l’eau de la Vallée du Richelieu"
         }
       ],
       "coverageUrl": "https://www.villemsh.ca/services-aux-citoyens/environnement/gestion-de-leau/qualite-de-leau/",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement. Le bilan 2025 de la régie est annoncé, mais son fichier n’a pas pu être récupéré. Aucun résultat local imputé.",
+      "coverageNote": "Bilan 2025 de la Régie intermunicipale alimentant ce réseau (identifiant de production X0010216). Il s'agit d’un bilan commun, pas d’un bilan local distinct; le total local de dépassements reste inconnu.",
       "location": {
         "latitude": 45.5651,
         "longitude": -73.19093,
@@ -12165,19 +12498,19 @@
           "url": "https://www.cowansville.ca/storage/app/media/citoyens/environnement/eau-potable/doc00657920260216105834.pdf",
           "exceedances": 0,
           "thm": "Non indiquée",
-          "providerNote": "Tableaux microbiologiques et THM vérifiés visuellement; aucun dépassement déclaré pour les six paramètres principaux.",
+          "providerNote": "Bilans officiels : aucun dépassement déclaré pour les six paramètres principaux; moyenne THM non publiée.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
-              "minimum": "207",
-              "analyzed": "222",
+              "minimum": "204",
+              "analyzed": "233",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "207",
-              "analyzed": "222",
+              "minimum": "204",
+              "analyzed": "233",
               "exceedances": 0,
               "note": "—"
             },
@@ -12245,18 +12578,82 @@
         "x": 298.9,
         "y": 511.9
       },
-      "reports": [],
+      "reports": [
+        {
+          "id": "saint-basile-le-grand-rievr-2025",
+          "network": "Régie de l’eau de la Vallée du Richelieu — bilan commun",
+          "year": "2025",
+          "installation": "X0010216",
+          "population": "87 984",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "5 mars 2026",
+          "responsible": "Régie intermunicipale de l’eau de la Vallée du Richelieu",
+          "file": "2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "url": "https://rievr.ca/wp-content/uploads/2026/03/2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "exceedances": null,
+          "thm": "Non indiquée",
+          "providerNote": "Rapport 2025 de la station de purification de la Régie, desservant plusieurs municipalités. Aucun dépassement déclaré dans les six paramètres du bilan commun. Les nombres ne sont pas des analyses spécifiques à cette ville; aucune conclusion de conformité locale n’est imputée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "96",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "92",
+              "analyzed": "93",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": [],
+          "sharedReport": true
+        }
+      ],
       "systems": [
         {
           "distribution": "X0008142",
           "name": "Saint-Basile-le-Grand",
           "production": "X0010216",
           "source": "Rivière",
-          "populationDirectory": 16000
+          "populationDirectory": 16000,
+          "sourceReport": "saint-basile-le-grand-rievr-2025",
+          "supplier": "Régie intermunicipale de l’eau de la Vallée du Richelieu"
         }
       ],
       "coverageUrl": "https://www.villesblg.ca/services-aux-citoyens/environnement/eau/",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement. Réseau alimenté par la même installation de production que Beloeil et Mont-Saint-Hilaire; les résultats du réseau local ne sont pas imputés.",
+      "coverageNote": "Bilan 2025 de la Régie intermunicipale alimentant ce réseau (identifiant de production X0010216). Il s'agit d’un bilan commun, pas d’un bilan local distinct; le total local de dépassements reste inconnu.",
       "location": {
         "latitude": 45.52614,
         "longitude": -73.28754,
@@ -13045,61 +13442,95 @@
           "id": "pincourt-regie-2025",
           "network": "Régie de l’eau de l’Île Perrot — réseau commun",
           "year": "2025",
-          "installation": "X2170556",
-          "population": "26 933",
+          "installation": "11171",
+          "population": "28 973",
           "period": "1er janv. – 31 déc. 2025",
-          "publication": "13 avril 2026",
+          "publication": "20 avril 2026",
           "responsible": "Régie de l’eau de l’Île Perrot",
           "file": "Bilan-annuel-de-la-qualite-de-leau-potable-2025-1.pdf",
           "url": "https://reip.ca/wp-content/uploads/2026/04/Bilan-annuel-de-la-qualite-de-leau-potable-2025-1.pdf",
           "exceedances": null,
-          "thm": "52,33 µg/L",
-          "providerNote": "Bilan commun de la Régie pour Pincourt, L’Île-Perrot et Notre-Dame-de-l’Île-Perrot. Les résultats de plomb et de cuivre au robinet local ne sont pas fournis; il ne s’agit pas d’un bilan résidentiel propre à Pincourt.",
+          "thm": "46 µg/L",
+          "providerNote": "Bilan commun de la Régie pour Pincourt, Terrasse-Vaudreuil et Notre-Dame-de-l’Île-Perrot, période 2025 (pieds de page portant 2023). Quatre dépassements déclarés dans l'ensemble du réseau, dont deux événements localisés à Pincourt. Ne pas attribuer à Pincourt les résultats des autres municipalités. Le document indique un retour à l’absence de coliformes pour les deux reprises. Le total local n’est pas établi par ce sommaire commun; le total général du rapport est quatre.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
-              "minimum": "Non publié",
-              "analyzed": "656",
-              "exceedances": 0,
+              "minimum": "432",
+              "analyzed": "487",
+              "exceedances": 2,
               "note": "—"
             },
             {
               "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "Non publié",
-              "analyzed": "656",
+              "minimum": "432",
+              "analyzed": "537",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Plomb",
-              "minimum": "Non publié",
-              "analyzed": "Non publié",
-              "exceedances": null,
-              "note": "Analyses locales non publiées"
+              "minimum": "25",
+              "analyzed": "30",
+              "exceedances": 2,
+              "note": "—"
             },
             {
               "parameter": "Cuivre",
-              "minimum": "Non publié",
-              "analyzed": "Non publié",
-              "exceedances": null,
-              "note": "Analyses locales non publiées"
+              "minimum": "25",
+              "analyzed": "30",
+              "exceedances": 0,
+              "note": "—"
             },
             {
               "parameter": "Turbidité",
-              "minimum": "12",
-              "analyzed": "14",
+              "minimum": "36",
+              "analyzed": "36",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Trihalométhanes totaux",
-              "minimum": "16",
-              "analyzed": "21",
+              "minimum": "36",
+              "analyzed": "37",
               "exceedances": 0,
-              "note": "Moyenne 52,33 µg/L · norme annuelle 80 µg/L"
+              "note": "Moy. 46 µg/L · norme annuelle 80 µg/L"
             }
           ],
-          "events": []
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "10 octobre 2025",
+              "place": "Traversier, Pincourt",
+              "standard": "Absence",
+              "result": "Présence",
+              "action": "Reprise conforme."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "20 novembre 2025",
+              "place": "7e Avenue, Terrasse-Vaudreuil",
+              "standard": "Absence",
+              "result": "Présence",
+              "action": "Reprise conforme."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "16 juillet 2025",
+              "place": "44e Avenue, Pincourt",
+              "standard": "0,005 mg/L",
+              "result": "0,007 mg/L",
+              "action": "Ville et citoyen informés."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "29 juillet 2025",
+              "place": "Rue des Ruisseaux, Notre-Dame-de-l’Île-Perrot",
+              "standard": "0,005 mg/L",
+              "result": "0,0630 mg/L",
+              "action": "Ville et citoyen informés."
+            }
+          ],
+          "sharedReport": true
         }
       ],
       "systems": [
@@ -13114,7 +13545,7 @@
         }
       ],
       "coverageUrl": "https://reip.ca/reglementation/",
-      "coverageNote": "1 bilan(s) chiffré(s) public(s) extrait(s), année(s) 2025. La population municipale du décret et le nombre de personnes desservies sont des données distinctes. Les résultats historiques ne décrivent pas nécessairement l’état actuel.",
+      "coverageNote": "Bilan 2025 partagé de la Régie de l’eau, résultats chiffrés pour l’ensemble de son territoire, dont deux événements signalés à Pincourt. Le bilan n’est pas un rapport exclusif à Pincourt.",
       "location": {
         "latitude": 45.35709,
         "longitude": -73.9822,
@@ -13239,40 +13670,40 @@
           "network": "Mont-Laurier",
           "year": "2025",
           "installation": "X0009294",
-          "population": "8 202",
+          "population": "9 910",
           "period": "1er janv. – 31 déc. 2025",
-          "publication": "18 mars 2026",
+          "publication": "9 mars 2026",
           "responsible": "Ville de Mont-Laurier",
           "file": "bilan-annuel-de-la-qualite-de-leau-potable-2025.pdf",
           "url": "https://www.villemontlaurier.qc.ca/storage/app/media/2026/bilan-annuel-de-la-qualite-de-leau-potable-2025.pdf",
           "exceedances": 0,
-          "thm": "Non indiquée",
-          "providerNote": "Bilan numérisé: tableaux principaux vérifiés visuellement; aucun dépassement déclaré.",
+          "thm": "53,55 µg/L",
+          "providerNote": "Bilan numérisé, tableaux vérifiés sur le PDF officiel. Numéro imprimé 1-3432455-07-01; réseau X0009294 selon le répertoire provincial. Aucun dépassement déclaré.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
               "minimum": "108",
-              "analyzed": "278",
+              "analyzed": "152",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Coliformes fécaux / E. coli",
               "minimum": "108",
-              "analyzed": "278",
+              "analyzed": "152",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Plomb",
-              "minimum": "10",
+              "minimum": "1 × 1 000 habitants",
               "analyzed": "10",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Cuivre",
-              "minimum": "10",
+              "minimum": "1 × 1 000 habitants",
               "analyzed": "10",
               "exceedances": 0,
               "note": "—"
@@ -13289,7 +13720,7 @@
               "minimum": "16",
               "analyzed": "16",
               "exceedances": 0,
-              "note": "—"
+              "note": "Moy. 53,55 µg/L · norme annuelle 80 µg/L"
             }
           ],
           "events": []
@@ -15141,10 +15572,10 @@
             {
               "parameter": "Coliformes fécaux / E. coli",
               "date": "25 juillet 2024",
-              "place": "Réseau municipal",
-              "standard": "Norme du bilan",
-              "result": "Non vérifié",
-              "action": "Voir le rapport original."
+              "place": "Rue Brunet",
+              "standard": "0 (bilan)",
+              "result": "1",
+              "action": "Avis d’ébullition."
             }
           ]
         }
@@ -15181,46 +15612,361 @@
         "x": 436.7,
         "y": 388.4
       },
-      "reports": [],
+      "reports": [
+        {
+          "id": "les-iles-de-la-madeleine-entree-2021",
+          "network": "Île d’Entrée",
+          "year": "2021",
+          "installation": "X0010846",
+          "population": "35 — saisonnier",
+          "period": "1er janv. – 31 déc. 2021",
+          "publication": "31 mars 2022",
+          "responsible": "Municipalité des Îles-de-la-Madeleine",
+          "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "url": "https://www.muniles.ca/wp-content/uploads/2022/03/Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "exceedances": 0,
+          "thm": "Non applicable",
+          "providerNote": "Bilan 2021 (historique), dernier affiché sur le site municipal. Bilan du réseau non chloré. Le minimum de plomb et de cuivre n’a pas été atteint.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "9",
+              "analyzed": "9",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "9",
+              "analyzed": "9",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "Échantillonnage résidentiel limité par la pandémie"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "Échantillonnage résidentiel limité par la pandémie"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non applicable",
+              "analyzed": "Non applicable",
+              "exceedances": 0,
+              "note": "Réseau non chloré selon le bilan"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "les-iles-de-la-madeleine-grande-entree-2021",
+          "network": "Grande-Entrée",
+          "year": "2021",
+          "installation": "X2144423",
+          "population": "504",
+          "period": "1er janv. – 31 déc. 2021",
+          "publication": "31 mars 2022",
+          "responsible": "Municipalité des Îles-de-la-Madeleine",
+          "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "url": "https://www.muniles.ca/wp-content/uploads/2022/03/Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Bilan 2021 (historique), dernier affiché sur le site municipal. Minimum non atteint pour plusieurs analyses; aucun dépassement déclaré.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "25",
+              "exceedances": 0,
+              "note": "27 prélevés"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "25",
+              "exceedances": 0,
+              "note": "27 prélevés"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "Échantillonnage restreint"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "Échantillonnage restreint"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "Oubli du laboratoire (bilan)"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "les-iles-de-la-madeleine-havre-maisons-2021",
+          "network": "Havre-aux-Maisons",
+          "year": "2021",
+          "installation": "X0009083",
+          "population": "1 921",
+          "period": "1er janv. – 31 déc. 2021",
+          "publication": "31 mars 2022",
+          "responsible": "Municipalité des Îles-de-la-Madeleine",
+          "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "url": "https://www.muniles.ca/wp-content/uploads/2022/03/Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "exceedances": 0,
+          "thm": "Non applicable",
+          "providerNote": "Bilan 2021 (historique), dernier affiché sur le site municipal. Le bilan porte X0009084 (installation de production selon le répertoire); le réseau de distribution associé est X0009083.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "95",
+              "exceedances": 0,
+              "note": "101 prélevés, échantillons perdus ou livrés tard"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "95",
+              "exceedances": 0,
+              "note": "101 prélevés, échantillons perdus ou livrés tard"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non applicable",
+              "analyzed": "Non applicable",
+              "exceedances": 0,
+              "note": "Réseau non chloré selon le bilan"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "les-iles-de-la-madeleine-centrale-2021",
+          "network": "Île centrale",
+          "year": "2021",
+          "installation": "X2001332",
+          "population": "6 643",
+          "period": "1er janv. – 31 déc. 2021",
+          "publication": "31 mars 2022",
+          "responsible": "Municipalité des Îles-de-la-Madeleine",
+          "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "url": "https://www.muniles.ca/wp-content/uploads/2022/03/Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "exceedances": 0,
+          "thm": "Non applicable",
+          "providerNote": "Bilan 2021 (historique), dernier affiché sur le site municipal. Contradiction : le compteur de cuivre est zéro, mais un événement à 1,14 est documenté; le compteur imprimé est conservé sans correction, et l'événement est affiché.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "93",
+              "exceedances": 0,
+              "note": "99 prélevés"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "93",
+              "exceedances": 0,
+              "note": "99 prélevés"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "Tableau : zéro; événement 1,14 consigné séparément."
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non applicable",
+              "analyzed": "Non applicable",
+              "exceedances": 0,
+              "note": "Réseau non chloré selon le bilan"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Cuivre",
+              "date": "1er novembre 2021",
+              "place": "Adresse masquée dans le bilan",
+              "standard": "<1,0 (bilan)",
+              "result": "1,14",
+              "action": "Procédure de retour à la conformité complétée; reprises en février 2022."
+            }
+          ]
+        },
+        {
+          "id": "les-iles-de-la-madeleine-havre-aubert-2021",
+          "network": "Havre-Aubert",
+          "year": "2021",
+          "installation": "X0009946",
+          "population": "2 248",
+          "period": "1er janv. – 31 déc. 2021",
+          "publication": "31 mars 2022",
+          "responsible": "Municipalité des Îles-de-la-Madeleine",
+          "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "url": "https://www.muniles.ca/wp-content/uploads/2022/03/Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+          "exceedances": 0,
+          "thm": "Non applicable",
+          "providerNote": "Bilan 2021 (historique), dernier affiché sur le site municipal. Minimum microbiologique non atteint en raison de la livraison des échantillons.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "94",
+              "exceedances": 0,
+              "note": "100 prélevés"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "94",
+              "exceedances": 0,
+              "note": "100 prélevés"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non applicable",
+              "analyzed": "Non applicable",
+              "exceedances": 0,
+              "note": "Réseau non chloré selon le bilan"
+            }
+          ],
+          "events": []
+        }
+      ],
       "systems": [
         {
           "distribution": "X2144423",
           "name": "Grande-Entrée",
           "production": "X2144425",
           "source": "Puits tubulaire",
-          "populationDirectory": 507
+          "populationDirectory": 507,
+          "sourceReport": "les-iles-de-la-madeleine-grande-entree-2021"
         },
         {
           "distribution": "X0009946",
           "name": "Havre-Aubert",
           "production": "X0009947",
           "source": "Autre (souterraine)",
-          "populationDirectory": 2248
+          "populationDirectory": 2248,
+          "sourceReport": "les-iles-de-la-madeleine-havre-aubert-2021"
         },
         {
           "distribution": "X0009083",
           "name": "Havre-aux-Maisons",
           "production": "X0009084",
           "source": "Puits tubulaire, à pointe filtrante et autre souterraine",
-          "populationDirectory": 1921
+          "populationDirectory": 1921,
+          "sourceReport": "les-iles-de-la-madeleine-havre-maisons-2021"
         },
         {
           "distribution": "X2001332",
           "name": "Île centrale",
           "production": "X2077486",
           "source": "Puits tubulaire",
-          "populationDirectory": 6643
+          "populationDirectory": 6643,
+          "sourceReport": "les-iles-de-la-madeleine-centrale-2021"
         },
         {
           "distribution": "X0010846",
           "name": "Île d’Entrée",
           "production": "X2065794",
           "source": "Puits tubulaire",
-          "populationDirectory": 35
+          "populationDirectory": 35,
+          "sourceReport": "les-iles-de-la-madeleine-entree-2021"
         }
       ],
       "coverageUrl": "https://www.muniles.ca/services-aux-citoyens/eau-potable-et-eaux-usees/eau-potable/",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement. Le site officiel renvoie au bilan 2021 des cinq réseaux; document numérisé, résultats chiffrés non extraits. Aucun bilan 2025 retrouvé. https://www.muniles.ca/wp-content/uploads/2022/03/Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
+      "coverageNote": "Les cinq réseaux sont documentés par le dernier bilan accessible sur le site officiel (2021). Données historiques uniquement; aucun bilan récent n'a été retrouvé. Les tableaux ont été contrôlés visuellement.",
       "location": {
         "latitude": 47.37544,
         "longitude": -61.8703,
@@ -15717,12 +16463,13 @@
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
     "municipalities": 100,
-    "distributionSystems": 209,
-    "detailedLatestPublicReports": 162,
+    "distributionSystems": 210,
+    "detailedLatestPublicReports": 170,
     "reportYears": {
       "2020": 1,
+      "2021": 5,
       "2022": 1,
-      "2023": 3,
+      "2023": 6,
       "2024": 24,
       "2025": 133
     },
@@ -15793,28 +16540,8 @@
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
       },
       {
-        "municipality": "Thetford Mines",
-        "distribution": "X0008215",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
-        "municipality": "Thetford Mines",
-        "distribution": "X0010785",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
-        "municipality": "Beloeil",
-        "distribution": "X0008178",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
         "municipality": "Westmount",
         "distribution": "X2084745",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
-        "municipality": "Mont-Saint-Hilaire",
-        "distribution": "X0008165",
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
       },
       {
@@ -15845,11 +16572,6 @@
       {
         "municipality": "L’Ancienne-Lorette",
         "distribution": "X0009066",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
-        "municipality": "Saint-Basile-le-Grand",
-        "distribution": "X0008142",
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
       },
       {
@@ -15903,31 +16625,6 @@
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
       },
       {
-        "municipality": "Les Îles-de-la-Madeleine",
-        "distribution": "X2144423",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
-        "municipality": "Les Îles-de-la-Madeleine",
-        "distribution": "X0009946",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
-        "municipality": "Les Îles-de-la-Madeleine",
-        "distribution": "X0009083",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
-        "municipality": "Les Îles-de-la-Madeleine",
-        "distribution": "X2001332",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
-        "municipality": "Les Îles-de-la-Madeleine",
-        "distribution": "X0010846",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
         "municipality": "Saint-Sauveur",
         "distribution": "X0008808",
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
@@ -15938,33 +16635,28 @@
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
       }
     ],
-    "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels; ils ne remplacent pas les analyses locales au robinet.",
+    "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à trois villes alimentées par cette installation; ce sont trois associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
     "geographicLocations": 100,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée.",
-    "summaryOnlyReports": 6,
+    "summaryOnlyReports": 9,
     "summaryOnlyReportYears": {
       "2023": 1,
       "2024": 2,
-      "2025": 3
+      "2025": 6
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 84,
+    "municipalitiesWithPublicReports": 89,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
-      "Thetford Mines",
-      "Beloeil",
       "Westmount",
-      "Mont-Saint-Hilaire",
       "Saint-Colomban",
       "Deux-Montagnes",
       "L’Ancienne-Lorette",
-      "Saint-Basile-le-Grand",
       "Gaspé",
       "Beauharnois",
       "Val-des-Monts",
-      "Les Îles-de-la-Madeleine",
       "Cantley",
       "Saint-Sauveur"
     ],
