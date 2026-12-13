@@ -13437,19 +13437,468 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=40566"
       }
+    },
+    {
+      "id": "rouyn-noranda",
+      "name": "Rouyn-Noranda",
+      "region": "Abitibi-Témiscamingue",
+      "map": {
+        "x": 126,
+        "y": 364
+      },
+      "reports": [
+        {
+          "id": "rouyn-noranda-principal-2025",
+          "network": "Rouyn-Noranda",
+          "year": "2025",
+          "installation": "X0010821",
+          "population": "34 817",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Rouyn-Noranda",
+          "file": "R-bilan-annuel-Rouyn-Noranda-2025.pdf",
+          "url": "https://www.rouyn-noranda.ca/storage/app/media/citoyens/environnement/arrosage-puits-gestion-eau/Bilan-eau-potable/2025-reseaux/R-bilan-annuel-Rouyn-Noranda-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres suivis présentés. Population issue du bilan, pouvant différer du répertoire provincial.  Tableau microbiologique vérifié visuellement; autres tableaux vérifiés par extraction structurée et, pour le réseau principal, par captures.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "396",
+              "analyzed": "482",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "396",
+              "analyzed": "482",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "rouyn-noranda-beaudry-2025",
+          "network": "Beaudry",
+          "year": "2025",
+          "installation": "X0010822",
+          "population": "468",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "30 mars 2026",
+          "responsible": "Ville de Rouyn-Noranda",
+          "file": "R-bilan-annuel-Beaudry-2025.pdf",
+          "url": "https://ville.rouyn-noranda.qc.ca/storage/app/media/citoyens/environnement/arrosage-puits-gestion-eau/Bilan-eau-potable/2025-reseaux/R-bilan-annuel-Beaudry-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres suivis présentés. Population issue du bilan, pouvant différer du répertoire provincial. Le répertoire indique 634 personnes; l’année est tronquée dans l’en-tête, mais 2025 figure dans le titre courant et dans la liste municipale. Tableau microbiologique vérifié visuellement; autres tableaux vérifiés par extraction structurée et, pour le réseau principal, par captures.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "rouyn-noranda-cadillac-2025",
+          "network": "Cadillac",
+          "year": "2025",
+          "installation": "X0008266",
+          "population": "797",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Rouyn-Noranda",
+          "file": "R-bilan-annuel-Cadillac-2025.pdf",
+          "url": "https://ville.rouyn-noranda.qc.ca/storage/app/media/citoyens/environnement/arrosage-puits-gestion-eau/Bilan-eau-potable/2025-reseaux/R-bilan-annuel-Cadillac-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres suivis présentés. Population issue du bilan, pouvant différer du répertoire provincial. Nitrites + nitrates : 2 analyses sur 4 requises, sans dépassement déclaré. Tableau microbiologique vérifié visuellement; autres tableaux vérifiés par extraction structurée et, pour le réseau principal, par captures.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "rouyn-noranda-destor-2025",
+          "network": "Destor",
+          "year": "2025",
+          "installation": "X0010378",
+          "population": "59",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Rouyn-Noranda",
+          "file": "R-bilan-annuel-Destor-2025.pdf",
+          "url": "https://ville.rouyn-noranda.qc.ca/storage/app/media/citoyens/environnement/arrosage-puits-gestion-eau/Bilan-eau-potable/2025-reseaux/R-bilan-annuel-Destor-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non applicable",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres suivis présentés. Population issue du bilan, pouvant différer du répertoire provincial. Réseau non chloré; suivi THM non applicable. Tableau microbiologique vérifié visuellement; autres tableaux vérifiés par extraction structurée et, pour le réseau principal, par captures.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "S. O.",
+              "analyzed": "S. O.",
+              "exceedances": null,
+              "note": "Non applicable — réseau non chloré"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "rouyn-noranda-evain-2025",
+          "network": "Évain",
+          "year": "2025",
+          "installation": "X0010071",
+          "population": "2 851",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Rouyn-Noranda",
+          "file": "R-bilan-annuel-Evain-2025.pdf",
+          "url": "https://ville.rouyn-noranda.qc.ca/storage/app/media/citoyens/environnement/arrosage-puits-gestion-eau/Bilan-eau-potable/2025-reseaux/R-bilan-annuel-Evain-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres suivis présentés. Population issue du bilan, pouvant différer du répertoire provincial.  Tableau microbiologique vérifié visuellement; autres tableaux vérifiés par extraction structurée et, pour le réseau principal, par captures.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "rouyn-noranda-mont-brun-2025",
+          "network": "Mont-Brun",
+          "year": "2025",
+          "installation": "X2020585",
+          "population": "29",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Rouyn-Noranda",
+          "file": "R-bilan-annuel-Mont-Brun-2025.pdf",
+          "url": "https://ville.rouyn-noranda.qc.ca/storage/app/media/citoyens/environnement/arrosage-puits-gestion-eau/Bilan-eau-potable/2025-reseaux/R-bilan-annuel-Mont-Brun-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non applicable",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres suivis présentés. Population issue du bilan, pouvant différer du répertoire provincial. Réseau non chloré; suivi THM non applicable. Tableau microbiologique vérifié visuellement; autres tableaux vérifiés par extraction structurée et, pour le réseau principal, par captures.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "S. O.",
+              "analyzed": "S. O.",
+              "exceedances": null,
+              "note": "Non applicable — réseau non chloré"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010821",
+          "name": "Rouyn-Noranda",
+          "production": "X2114341",
+          "source": "Lac",
+          "sourceReport": "rouyn-noranda-principal-2025"
+        },
+        {
+          "distribution": "X0010822",
+          "name": "Beaudry",
+          "production": "X2092673",
+          "source": "Puits tubulaire",
+          "sourceReport": "rouyn-noranda-beaudry-2025"
+        },
+        {
+          "distribution": "X0008266",
+          "name": "Cadillac",
+          "production": "X2092669",
+          "source": "Puits de surface",
+          "sourceReport": "rouyn-noranda-cadillac-2025"
+        },
+        {
+          "distribution": "X0010378",
+          "name": "Destor",
+          "production": "X2114292",
+          "source": "Puits tubulaire",
+          "sourceReport": "rouyn-noranda-destor-2025"
+        },
+        {
+          "distribution": "X0010071",
+          "name": "Évain",
+          "production": "X0010072",
+          "source": "Puits tubulaire",
+          "sourceReport": "rouyn-noranda-evain-2025"
+        },
+        {
+          "distribution": "X2020585",
+          "name": "Mont-Brun",
+          "production": "X2114324",
+          "source": "Puits tubulaire",
+          "sourceReport": "rouyn-noranda-mont-brun-2025"
+        },
+        {
+          "distribution": "X2082046",
+          "name": "Bellecombe",
+          "production": "X2114546",
+          "source": "Puits tubulaire"
+        },
+        {
+          "distribution": "X2057460",
+          "name": "Cléricy — bureau municipal",
+          "production": "X2094211",
+          "source": "Puits tubulaire"
+        },
+        {
+          "distribution": "X2047793",
+          "name": "McWatters — bureau municipal",
+          "production": "X2094721",
+          "source": "Puits tubulaire"
+        },
+        {
+          "distribution": "X2081577",
+          "name": "Mont-Brun — bureau municipal",
+          "production": "X2114542",
+          "source": "Puits tubulaire"
+        }
+      ],
+      "coverageNote": "Six réseaux résidentiels documentés; quatre installations du répertoire provincial associées à des bâtiments restent à vérifier individuellement (bilans listés par la Ville). L’aéroport et les autres bâtiments hors répertoire ne sont pas inclus dans ce lot. Coordonnées du centre municipal officielles; position du repère sur l’ancien fond schématique approximative.",
+      "coverageUrl": "https://ville.rouyn-noranda.qc.ca/citoyens/environnement/arrosage-puits-et-gestion-de-leau",
+      "location": {
+        "latitude": 48.2372222,
+        "longitude": -79.0169444,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EQKCH"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 80 municipalités documentées",
+    "scope": "Québec — 81 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 80,
-    "distributionSystems": 157,
-    "detailedLatestPublicReports": 152,
+    "municipalities": 81,
+    "distributionSystems": 167,
+    "detailedLatestPublicReports": 158,
     "reportYears": {
       "2023": 2,
       "2024": 11,
-      "2025": 139
+      "2025": 145
     },
     "directoryOnlySystems": [
       {
@@ -13476,11 +13925,31 @@
         "municipality": "Dolbeau-Mistassini",
         "distribution": "X0202654",
         "reason": "Réseau Sainte-Élisabeth-de-Proulx confirmé au répertoire provincial; aucun bilan distinct sur la page municipale consultée."
+      },
+      {
+        "municipality": "Rouyn-Noranda",
+        "distribution": "X2082046",
+        "reason": "Bellecombe : bilan municipal listé, extraction détaillée non encore vérifiée."
+      },
+      {
+        "municipality": "Rouyn-Noranda",
+        "distribution": "X2057460",
+        "reason": "Cléricy — bureau municipal : bilan municipal listé, extraction détaillée non encore vérifiée."
+      },
+      {
+        "municipality": "Rouyn-Noranda",
+        "distribution": "X2047793",
+        "reason": "McWatters — bureau municipal : bilan municipal listé, extraction détaillée non encore vérifiée."
+      },
+      {
+        "municipality": "Rouyn-Noranda",
+        "distribution": "X2081577",
+        "reason": "Mont-Brun — bureau municipal : bilan municipal listé, extraction détaillée non encore vérifiée."
       }
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 80,
+    "geographicLocations": 81,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
