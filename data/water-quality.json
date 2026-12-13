@@ -14820,26 +14820,26 @@
           "events": []
         },
         {
-          "id": "dollard-des-ormeaux-pointe-claire-2023",
+          "id": "dollard-des-ormeaux-pointe-claire-2024",
           "network": "Dollard-des-Ormeaux — alimentation Pointe-Claire",
-          "year": "2023",
+          "year": "2024",
           "installation": "X2146082",
-          "population": "3 490 (répertoire provincial, non daté 2023)",
-          "period": "Année 2023",
-          "publication": "2024 (date exacte non indiquée)",
+          "population": "3 490 (répertoire provincial, année de référence non précisée)",
+          "period": "Année 2024",
+          "publication": "2025 (date exacte non indiquée)",
           "responsible": "Ville de Montréal — Division de l’expertise technique",
-          "file": "2023_Rapport-annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
-          "url": "https://ville.ddo.qc.ca/wp-content/uploads/2024/03/2023_Rapport-annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
+          "file": "2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
+          "url": "https://baie-durfe.qc.ca/medias/fr/nouvelles/2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf#page=1",
           "exceedances": null,
-          "thm": "62,38 µg/L",
-          "providerNote": "Sommaire annuel officiel, pas le bilan réglementaire détaillé. Les nombres de prélèvements et de dépassements ne sont pas publiés; le total est inconnu. Les résultats de plomb et de cuivre de l’usine ne sont pas assimilés aux analyses résidentielles de ce réseau. Données historiques, non représentatives de la situation actuelle; tableaux locaux vérifiés visuellement. ",
+          "thm": "63,25 µg/L",
+          "providerNote": "Sommaire officiel 2024 de Montréal, copie publiée par Baie-D’Urfé. Pages 1, 5 et 7 vérifiées visuellement. Les nombres de prélèvements et le total des dépassements ne sont pas publiés; total inconnu. Les concentrations de plomb et cuivre en page 7 concernent le centre du réseau et, en présence d’anciennes entrées de service, les valeurs les plus basses selon la note 7 : elles ne représentent pas les maxima des campagnes résidentielles. Un rapport 2025 est annoncé par Baie-D’Urfé, mais son fichier n’a pas pu être récupéré. Le sommaire 2024 est le plus récent vérifié pour ce réseau.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
               "minimum": "Non publié",
               "analyzed": "Non publié",
-              "exceedances": null,
-              "note": "100 % d’absence en moyenne annuelle; conformité mensuelle non déterminable"
+              "exceedances": 0,
+              "note": "100 % d’absence annuelle; critère mensuel respecté selon les notes 8/9"
             },
             {
               "parameter": "Coliformes fécaux / E. coli",
@@ -14853,28 +14853,28 @@
               "minimum": "Non publié",
               "analyzed": "Non publié",
               "exceedances": null,
-              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+              "note": "Maximum publié au centre du réseau : 0,00030 mg/L; maximum résidentiel et nombre de dépassements inconnus"
             },
             {
               "parameter": "Cuivre",
               "minimum": "Non publié",
               "analyzed": "Non publié",
               "exceedances": null,
-              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+              "note": "Maximum publié au centre du réseau : 0,02810 mg/L; maximum résidentiel et nombre de dépassements inconnus"
             },
             {
               "parameter": "Turbidité",
               "minimum": "Non publié",
               "analyzed": "Non publié",
               "exceedances": 0,
-              "note": "Moyenne 0,24 UTN; maximum 0,38 UTN"
+              "note": "Moyenne 0,37 UTN; maximum 0,95 UTN"
             },
             {
               "parameter": "Trihalométhanes totaux",
               "minimum": "Non publié",
               "analyzed": "Non publié",
               "exceedances": null,
-              "note": "Moyenne annuelle 62,38 µg/L; maximum individuel 95,60 µg/L; nombre de dépassements réglementaires non publié"
+              "note": "Moyenne annuelle 63,25 µg/L; maximum individuel 76,60 µg/L; total des dépassements sur quatre trimestres glissants non publié"
             }
           ],
           "events": []
@@ -14895,10 +14895,10 @@
           "production": "X0008943",
           "source": "Fleuve Saint-Laurent",
           "supplier": "Montréal",
-          "sourceReport": "dollard-des-ormeaux-pointe-claire-2023"
+          "sourceReport": "dollard-des-ormeaux-pointe-claire-2024"
         }
       ],
-      "coverageNote": "Deux sommaires historiques de 2023. Les bilans réglementaires plus récents ne sont pas accessibles dans le portail de Montréal lors de cette vérification. Document complémentaire (2025), non attribué à un réseau précis : https://ville.ddo.qc.ca/wp-content/uploads/2025/11/Plan-action-FR-avec-annexe-1.pdf — le 14 août 2025, plomb de 0,00681 mg/L dans une résidence; reprise du 17 septembre : 0,00214 mg/L au premier litre, moyenne de 0,00136 mg/L sur quatre litres. La Ville indique une source probable dans la plomberie intérieure. Ce cas ne fait pas partie des chiffres 2023. Repère schématique approximatif.",
+      "coverageNote": "Sommaire 2024 pour le secteur Pointe-Claire et 2023 pour le secteur Pierrefonds. Les bilans réglementaires plus récents ne sont pas accessibles dans le portail de Montréal lors de cette vérification. Document complémentaire (2025), non attribué à un réseau précis : https://ville.ddo.qc.ca/wp-content/uploads/2025/11/Plan-action-FR-avec-annexe-1.pdf — le 14 août 2025, plomb de 0,00681 mg/L dans une résidence; reprise du 17 septembre : 0,00214 mg/L au premier litre, moyenne de 0,00136 mg/L sur quatre litres. La Ville indique une source probable dans la plomberie intérieure. Ce cas ne fait pas partie des chiffres 2023–2024. Repère schématique approximatif.",
       "coverageUrl": "https://ville.ddo.qc.ca/vivre/routes-et-infrastructures/infrastructures/aqueduc/",
       "location": {
         "latitude": 45.484252,
@@ -14919,26 +14919,26 @@
       },
       "reports": [
         {
-          "id": "beaconsfield-2023",
+          "id": "beaconsfield-2024",
           "network": "Beaconsfield — alimentation Pointe-Claire",
-          "year": "2023",
+          "year": "2024",
           "installation": "X0008948",
-          "population": "19 423 (répertoire provincial, non daté 2023)",
-          "period": "Année 2023",
-          "publication": "2024 (date exacte non indiquée)",
+          "population": "19 423 (répertoire provincial, année de référence non précisée)",
+          "period": "Année 2024",
+          "publication": "2025 (date exacte non indiquée)",
           "responsible": "Ville de Montréal — Division de l’expertise technique",
-          "file": "2023_Rapport-annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
-          "url": "https://ville.ddo.qc.ca/wp-content/uploads/2024/03/2023_Rapport-annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
+          "file": "2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
+          "url": "https://baie-durfe.qc.ca/medias/fr/nouvelles/2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf#page=1",
           "exceedances": null,
-          "thm": "69,50 µg/L",
-          "providerNote": "Sommaire annuel officiel, pas le bilan réglementaire détaillé. Les nombres de prélèvements et de dépassements ne sont pas publiés; le total est inconnu. Les résultats de plomb et de cuivre de l’usine ne sont pas assimilés aux analyses résidentielles de ce réseau. Données historiques, non représentatives de la situation actuelle; tableaux locaux vérifiés visuellement. ",
+          "thm": "62,20 µg/L",
+          "providerNote": "Sommaire officiel 2024 de Montréal, copie publiée par Baie-D’Urfé. Pages 1, 5 et 7 vérifiées visuellement. Les nombres de prélèvements et le total des dépassements ne sont pas publiés; total inconnu. Les concentrations de plomb et cuivre en page 7 concernent le centre du réseau et, en présence d’anciennes entrées de service, les valeurs les plus basses selon la note 7 : elles ne représentent pas les maxima des campagnes résidentielles. Un rapport 2025 est annoncé par Baie-D’Urfé, mais son fichier n’a pas pu être récupéré. Le sommaire 2024 est le plus récent vérifié pour ce réseau.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
               "minimum": "Non publié",
               "analyzed": "Non publié",
-              "exceedances": null,
-              "note": "100 % d’absence en moyenne annuelle; conformité mensuelle non déterminable"
+              "exceedances": 0,
+              "note": "99,63 % d’absence annuelle; critère mensuel respecté selon les notes 8/9"
             },
             {
               "parameter": "Coliformes fécaux / E. coli",
@@ -14952,28 +14952,28 @@
               "minimum": "Non publié",
               "analyzed": "Non publié",
               "exceedances": null,
-              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+              "note": "Maximum publié au centre du réseau : 0,00236 mg/L; maximum résidentiel et nombre de dépassements inconnus"
             },
             {
               "parameter": "Cuivre",
               "minimum": "Non publié",
               "analyzed": "Non publié",
               "exceedances": null,
-              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+              "note": "Maximum publié au centre du réseau : 0,08080 mg/L; maximum résidentiel et nombre de dépassements inconnus"
             },
             {
               "parameter": "Turbidité",
               "minimum": "Non publié",
               "analyzed": "Non publié",
               "exceedances": 0,
-              "note": "Moyenne 0,16 UTN; maximum 0,29 UTN"
+              "note": "Moyenne 0,22 UTN; maximum 0,33 UTN"
             },
             {
               "parameter": "Trihalométhanes totaux",
               "minimum": "Non publié",
               "analyzed": "Non publié",
               "exceedances": null,
-              "note": "Moyenne annuelle 69,50 µg/L; maximum individuel 97,20 µg/L; nombre de dépassements réglementaires non publié"
+              "note": "Moyenne annuelle 62,20 µg/L; maximum individuel 74,20 µg/L; total des dépassements sur quatre trimestres glissants non publié"
             }
           ],
           "events": []
@@ -14986,10 +14986,10 @@
           "production": "X0008943",
           "source": "Fleuve Saint-Laurent",
           "supplier": "Montréal",
-          "sourceReport": "beaconsfield-2023"
+          "sourceReport": "beaconsfield-2024"
         }
       ],
-      "coverageNote": "Sommaire annuel commun à plusieurs villes, avec résultats locaux distincts. Bilan réglementaire récent non accessible dans le portail de Montréal. Repère schématique approximatif.",
+      "coverageNote": "Sommaire 2024 commun à plusieurs villes, résultats locaux distincts. Le rapport 2025 est annoncé par Baie-D’Urfé mais son fichier et le bilan réglementaire détaillé ne sont pas accessibles lors de la vérification. Repère schématique approximatif.",
       "coverageUrl": "https://montreal.ca/articles/qualite-et-usage-de-leau-potable-rapports-et-bilans-27872",
       "location": {
         "latitude": 45.42416,
@@ -15177,9 +15177,10 @@
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée.",
     "summaryOnlyReports": 3,
     "summaryOnlyReportYears": {
-      "2023": 3
+      "2023": 1,
+      "2024": 2
     },
-    "summaryOnlyNote": "Les sommaires de Dollard-des-Ormeaux et Beaconsfield (2023) présentent des résultats locaux mais ne publient pas les nombres de prélèvements ni le total des dépassements. Ils sont comptés séparément des bilans détaillés; les totaux inconnus sont null."
+    "summaryOnlyNote": "Sommaires de Dollard-des-Ormeaux (Pierrefonds 2023, Pointe-Claire 2024) et Beaconsfield (2024), comptés séparément des bilans détaillés; les nombres de prélèvements et totaux de dépassements inconnus ne sont pas imputés."
   },
   "geography": {
     "mapProvider": "OpenFreeMap",
