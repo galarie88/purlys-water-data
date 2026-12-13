@@ -13886,18 +13886,118 @@
         "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
         "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=EQKCH"
       }
+    },
+    {
+      "id": "boucherville",
+      "name": "Boucherville",
+      "region": "Montérégie",
+      "map": {
+        "x": 296.5,
+        "y": 505.2
+      },
+      "reports": [
+        {
+          "id": "boucherville-2024",
+          "network": "Boucherville",
+          "year": "2024",
+          "installation": "X2109411",
+          "population": "41 726",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "8 avril 2025",
+          "responsible": "Ville de Boucherville",
+          "file": "Bilan_eau_potable_2024.pdf",
+          "url": "https://www.boucherville.ca/wp-content/uploads/2025/04/Bilan_eau_potable_2024.pdf",
+          "exceedances": 1,
+          "thm": "Non indiquée",
+          "providerNote": "Le bilan 2025 est publié sous format DOC mais inaccessible lors de la vérification; le bilan 2024 est donc le dernier bilan chiffré vérifié. Un dépassement de coliformes totaux est déclaré. Le réseau est alimenté par Longueuil; le répertoire indique 39 704 personnes. La case de non-applicabilité des autres substances organiques est cochée malgré la population indiquée; aucune donnée n’est imputée. Tableau microbiologique vérifié visuellement, autres tableaux vérifiés par extraction structurée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "286",
+              "analyzed": "549",
+              "exceedances": 1,
+              "note": "570 prélèvements, 549 analysés par un laboratoire accrédité."
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "286",
+              "analyzed": "549",
+              "exceedances": 0,
+              "note": "570 prélèvements"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "21 juin 2024",
+              "place": "98, de Mortagne",
+              "standard": "Absence (selon le bilan)",
+              "result": "Présence",
+              "action": "Non indiquée dans le tableau."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2109411",
+          "name": "Boucherville",
+          "production": "X2174449",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Longueuil",
+          "sourceReport": "boucherville-2024"
+        }
+      ],
+      "coverageNote": "Bilan 2025 listé, mais non vérifié : https://www.boucherville.ca/wp-content/uploads/2026/03/Bilan_annuel_2025_qualite_eau_potable_Boucherville.doc. Repère du fond schématique approximatif.",
+      "coverageUrl": "https://www.boucherville.ca/medias-publications/publications/bilan-annuel-de-la-qualite-de-leau-potable-pour-la-periode-du-1er-janvier-au-31-decembre-2025/",
+      "location": {
+        "latitude": 45.60444444444445,
+        "longitude": -73.45222222222222,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=ESCZQ"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 81 municipalités documentées",
+    "scope": "Québec — 82 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 81,
-    "distributionSystems": 167,
-    "detailedLatestPublicReports": 158,
+    "municipalities": 82,
+    "distributionSystems": 168,
+    "detailedLatestPublicReports": 159,
     "reportYears": {
       "2023": 2,
-      "2024": 11,
+      "2024": 12,
       "2025": 145
     },
     "directoryOnlySystems": [
@@ -13949,7 +14049,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 81,
+    "geographicLocations": 82,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
