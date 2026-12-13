@@ -14448,19 +14448,321 @@
         "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
         "sourceUrl": "https://geonames.nrcan.gc.ca/recherche-de-noms-de-lieux/unique?id=EQRRW"
       }
+    },
+    {
+      "id": "saint-lazare",
+      "name": "Saint-Lazare",
+      "region": "Montérégie",
+      "map": {
+        "x": 279,
+        "y": 520
+      },
+      "reports": [
+        {
+          "id": "saint-lazare-ste-angelique-2022",
+          "network": "Sainte-Angélique",
+          "year": "2022",
+          "installation": "X0009413",
+          "population": "17 850",
+          "period": "1er janv. – 31 déc. 2022",
+          "publication": "Mars 2023",
+          "responsible": "Ville de Saint-Lazare",
+          "file": "bilan-annuel-2022-St-Angélique.pdf",
+          "url": "https://contenu.maruche.ca/Fichiers/228290ed-49b5-4dff-af87-e59de42eefd0/Sites/22d38d6f-ef7d-ec11-81d5-00155d000708/Documents/Etudes/bilan-annuel-2022-St-Ang%C3%A9lique.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Bilan historique uniquement, aucun bilan récent vérifié pour ce réseau. Aucun dépassement déclaré dans les paramètres mesurés, mais zéro analyse de plomb sur dix requises. La population du répertoire provincial est de 10 500, différente de celle du bilan. Tableau des métaux vérifié visuellement.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "192",
+              "analyzed": "218",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "192",
+              "analyzed": "218",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "0",
+              "exceedances": 0,
+              "note": "Aucune analyse; conformité non démontrée"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-lazare-green-maple-hill-2024",
+          "network": "Green Maple Hill",
+          "year": "2024",
+          "installation": "X0009939",
+          "population": "275–300 (estimation)",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "Avril 2025",
+          "responsible": "Ville de Saint-Lazare",
+          "file": "Bilan annuel 2024 de la qualité eau potable réseau Green Maple Hill.pdf",
+          "url": "https://www.ville.saint-lazare.qc.ca/Fichiers/228290ed-49b5-4dff-af87-e59de42eefd0/Sites/22d38d6f-ef7d-ec11-81d5-00155d000708/Documents/Bilan%20annuel%202024%20de%20la%20qualit%C3%A9%20eau%20potable%20r%C3%A9seau%20Green%20Maple%20Hill.pdf",
+          "exceedances": 4,
+          "thm": "Non applicable",
+          "providerNote": "Le tableau indique quatre dépassements de coliformes totaux, mais la case « aucun dépassement » est aussi cochée; les quatre détections individuelles et le compteur du bilan sont conservés sans interpréter la conformité mensuelle. Aucun échantillon de plomb ni de cuivre malgré cinq analyses requises pour chacun. Réseau non chloré. Le répertoire provincial indique 231 personnes. Tableaux vérifiés visuellement.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "32",
+              "exceedances": 4,
+              "note": "Quatre détections; case contradictoire dans le bilan"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "32",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "0",
+              "exceedances": 0,
+              "note": "Aucune analyse; conformité non démontrée"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "0",
+              "exceedances": 0,
+              "note": "Aucune analyse; conformité non démontrée"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "0",
+              "analyzed": "0",
+              "exceedances": 0,
+              "note": "Non applicable — réseau non chloré"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "2 juillet 2024",
+              "place": "GMH 1",
+              "standard": "Absence dans 90 % des échantillons sur 30 jours (bilan)",
+              "result": "1 (unité non précisée)",
+              "action": "Aucune mesure renseignée (N/A)."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "10 juillet 2024",
+              "place": "GMH 1",
+              "standard": "Absence dans 90 % des échantillons sur 30 jours (bilan)",
+              "result": "1 (unité non précisée)",
+              "action": "Aucune mesure renseignée (N/A)."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "11 juillet 2024",
+              "place": "GMH 2",
+              "standard": "Absence dans 90 % des échantillons sur 30 jours (bilan)",
+              "result": "1 (unité non précisée)",
+              "action": "Aucune mesure renseignée (N/A)."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "6 août 2024",
+              "place": "GMH 2",
+              "standard": "Absence dans 90 % des échantillons sur 30 jours (bilan)",
+              "result": "1 (unité non précisée)",
+              "action": "Aucune mesure renseignée (N/A)."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009413",
+          "name": "Sainte-Angélique",
+          "production": "X0009417",
+          "source": "Puits tubulaire et autre source souterraine",
+          "sourceReport": "saint-lazare-ste-angelique-2022"
+        },
+        {
+          "distribution": "X0009939",
+          "name": "Green Maple Hill",
+          "production": "X2027563",
+          "source": "Puits tubulaire",
+          "sourceReport": "saint-lazare-green-maple-hill-2024"
+        },
+        {
+          "distribution": "X0009412",
+          "name": "Saddlebrook",
+          "production": "X0009416",
+          "source": "Puits tubulaire et autre source souterraine"
+        },
+        {
+          "distribution": "X0009414",
+          "name": "Saint-Louis",
+          "production": "X0009415",
+          "source": "Autre source souterraine"
+        }
+      ],
+      "coverageNote": "Couverture partielle : données historiques pour Sainte-Angélique et Green Maple Hill; aucun bilan vérifié pour Saddlebrook et Saint-Louis. Les résultats ne représentent pas l’ensemble de la ville. Repère schématique approximatif.",
+      "coverageUrl": "https://www.ville.saint-lazare.qc.ca/",
+      "location": {
+        "latitude": 45.399369,
+        "longitude": -74.141227,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/recherche-de-noms-de-lieux/unique?id=ERAZW"
+      }
+    },
+    {
+      "id": "sainte-catherine-de-la-jacques-cartier",
+      "name": "Sainte-Catherine-de-la-Jacques-Cartier",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 352,
+        "y": 451
+      },
+      "reports": [
+        {
+          "id": "sainte-catherine-de-la-jacques-cartier-2025",
+          "network": "Sainte-Catherine-de-la-Jacques-Cartier",
+          "year": "2025",
+          "installation": "X0009238",
+          "population": "6 036",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "17 février 2026",
+          "responsible": "Ville de Sainte-Catherine-de-la-Jacques-Cartier",
+          "file": "bilan-annuel-de-la-qualite-eau-potable-2025.pdf",
+          "url": "https://www.villescjc.com/storage/app/media/aqueduc-egout/bilan-qualite-eau/bilan-annuel-de-la-qualite-eau-potable-2025.pdf",
+          "exceedances": 1,
+          "thm": "14,2 µg/L",
+          "providerNote": "Un dépassement de cuivre à 1,04 mg/L selon la norme de 1 mg/L imprimée au bilan. Le résident a été informé et quatre échantillons repris; résultats de reprise non indiqués. Le bilan porte le numéro 13431-1846-17-01; le répertoire provincial identifie la distribution comme X0009238 (5 328 personnes). La case d’exemption des substances organiques est cochée malgré la population déclarée; aucune donnée imputée. Tableaux métaux et THM vérifiés visuellement.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "14",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "14",
+              "exceedances": 1,
+              "note": "1,04 mg/L; norme 1 mg/L selon le bilan"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 14,2 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Cuivre",
+              "date": "4 août 2025",
+              "place": "14, rue de Grenoble",
+              "standard": "1,0 mg/L (bilan)",
+              "result": "1,04 mg/L",
+              "action": "Résident informé; quatre échantillons de reprise."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009238",
+          "name": "Sainte-Catherine-de-la-Jacques-Cartier",
+          "production": "X2119845 / X0010966 / X0009239 / X2119844",
+          "source": "Lac et puits tubulaires",
+          "sourceReport": "sainte-catherine-de-la-jacques-cartier-2025"
+        }
+      ],
+      "coverageUrl": "https://www.villescjc.com/services/infrastructures-et-services-techniques/aqueduc-et-egouts",
+      "coverageNote": "Repère schématique approximatif.",
+      "location": {
+        "latitude": 46.844858,
+        "longitude": -71.617538,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/recherche-de-noms-de-lieux/unique?id=EQVUG"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 87 municipalités documentées",
+    "scope": "Québec — 89 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 87,
-    "distributionSystems": 171,
-    "detailedLatestPublicReports": 162,
+    "municipalities": 89,
+    "distributionSystems": 176,
+    "detailedLatestPublicReports": 165,
     "reportYears": {
+      "2022": 1,
       "2023": 2,
-      "2024": 15,
-      "2025": 145
+      "2024": 16,
+      "2025": 146
     },
     "directoryOnlySystems": [
       {
@@ -14507,11 +14809,21 @@
         "municipality": "Rouyn-Noranda",
         "distribution": "X2081577",
         "reason": "Mont-Brun — bureau municipal : bilan municipal listé, extraction détaillée non encore vérifiée."
+      },
+      {
+        "municipality": "Saint-Lazare",
+        "distribution": "X0009412",
+        "reason": "Saddlebrook: aucun bilan chiffré vérifié lors de cette recherche."
+      },
+      {
+        "municipality": "Saint-Lazare",
+        "distribution": "X0009414",
+        "reason": "Saint-Louis: aucun bilan chiffré vérifié lors de cette recherche."
       }
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 87,
+    "geographicLocations": 89,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
