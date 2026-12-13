@@ -12360,18 +12360,90 @@
         "x": 347.6,
         "y": 468.9
       },
-      "reports": [],
+      "reports": [
+        {
+          "id": "l-ancienne-lorette-2024",
+          "network": "L’Ancienne-Lorette",
+          "year": "2024",
+          "installation": "X0009066",
+          "population": "16 600",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "31 mars 2025",
+          "responsible": "Ville de L’Ancienne-Lorette",
+          "file": "Bilan_annuel_eau-potable_2024.pdf",
+          "url": "https://lancienne-lorette.org/storage/app/media/Bilan_annuel_eau-potable_2024.pdf",
+          "exceedances": 1,
+          "thm": "19 µg/L",
+          "providerNote": "Bilan annuel et bilan distinct du suivi du plomb/cuivre (1er juillet – 30 septembre 2024) vérifiés. Le réseau est alimenté par Québec; les autres substances inorganiques et organiques renvoient au rapport de Québec. Bilan complémentaire : https://lancienne-lorette.org/storage/app/media/services/environnement-et-voirie/eau-potable/Bilan-plomb-2024.pdf.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "192",
+              "analyzed": "256",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "192",
+              "analyzed": "256",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "11",
+              "exceedances": 1,
+              "note": "Bilan distinct plomb/cuivre"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "Bilan distinct plomb/cuivre"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "255",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle 19 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Plomb",
+              "date": "25 juillet 2024",
+              "place": "Rue des Forges",
+              "standard": "0,005 mg/L",
+              "result": "0,007 mg/L",
+              "action": "Selon la Ville, la plomberie interne est probablement en cause; rapport et lettre transmis au propriétaire le 11 septembre 2024."
+            }
+          ]
+        }
+      ],
       "systems": [
         {
           "distribution": "X0009066",
           "name": "L’Ancienne-Lorette",
           "production": "X0008181",
           "source": "Rivière",
-          "populationDirectory": 16600
+          "populationDirectory": 16600,
+          "sourceReport": "l-ancienne-lorette-2024",
+          "supplier": "Ville de Québec"
         }
       ],
       "coverageUrl": "https://lancienne-lorette.org/services/environnement-et-voirie/eau-potable",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
+      "coverageNote": "Bilan annuel 2024 et suivi du plomb/cuivre de 2024 consultés; ceux-ci constituent les derniers rapports affichés sur le site municipal. Aucun bilan 2025 vérifié.",
       "location": {
         "latitude": 46.79873,
         "longitude": -71.36256,
@@ -16464,13 +16536,13 @@
     "auditedAt": "2026-12-12",
     "municipalities": 100,
     "distributionSystems": 210,
-    "detailedLatestPublicReports": 170,
+    "detailedLatestPublicReports": 171,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
-      "2024": 24,
+      "2024": 25,
       "2025": 133
     },
     "directoryOnlySystems": [
@@ -16570,11 +16642,6 @@
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
       },
       {
-        "municipality": "L’Ancienne-Lorette",
-        "distribution": "X0009066",
-        "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
-      },
-      {
         "municipality": "Gaspé",
         "distribution": "X0008449",
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
@@ -16646,14 +16713,13 @@
       "2025": 6
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 89,
+    "municipalitiesWithPublicReports": 90,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
       "Westmount",
       "Saint-Colomban",
       "Deux-Montagnes",
-      "L’Ancienne-Lorette",
       "Gaspé",
       "Beauharnois",
       "Val-des-Monts",
