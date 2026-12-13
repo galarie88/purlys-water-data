@@ -14146,18 +14146,320 @@
         "source": "Commission de toponymie du Québec",
         "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=388463"
       }
+    },
+    {
+      "id": "mont-royal",
+      "name": "Mont-Royal",
+      "region": "Montréal",
+      "map": {
+        "x": 289,
+        "y": 512
+      },
+      "reports": [
+        {
+          "id": "mont-royal-2024",
+          "network": "Ville Mont-Royal",
+          "year": "2024",
+          "installation": "X0008092",
+          "population": "21 775 (décret 2023)",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "7 février 2025",
+          "responsible": "Ville de Mont-Royal",
+          "file": "2024-bilan-annuel-de-la-qualite-de-leau-potable-ville-mont-royal-4.pdf",
+          "url": "https://www.ville.mont-royal.qc.ca/storage/app/media/services/environnement/eau-potable-et-eaux-usees/2024-bilan-annuel-de-la-qualite-de-leau-potable-ville-mont-royal-4.pdf",
+          "exceedances": 0,
+          "thm": "51,9 µg/L",
+          "providerNote": "Deux présences de coliformes totaux en 2024; le seuil mensuel réglementaire a été respecté tous les mois. Les reprises étaient négatives. Les autres substances inorganiques et organiques sont analysées dans le réseau fournisseur de Montréal. Le répertoire provincial indique 22 809 personnes. Dernier bilan local directement accessible sur la page municipale : 2024; portail de Montréal non exploité pour 2025. Tableaux vérifiés visuellement.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "264",
+              "analyzed": "276",
+              "exceedances": 0,
+              "note": "2 présences; seuil mensuel respecté"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "264",
+              "analyzed": "276",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 51,9 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "26 mars 2024",
+              "place": "Chemin Côte-de-Liesse",
+              "standard": "Absence par 100 mL (tableau); seuil mensuel respecté",
+              "result": "Présence",
+              "action": "Chlore conforme et reprise négative."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "24 octobre 2024",
+              "place": "Avenue Brittany",
+              "standard": "Absence par 100 mL (tableau); seuil mensuel respecté",
+              "result": "Présence",
+              "action": "Chlore conforme et reprise négative."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008092",
+          "name": "Mont-Royal",
+          "production": "X0008085 / X0008086",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Montréal",
+          "sourceReport": "mont-royal-2024"
+        }
+      ],
+      "coverageUrl": "https://www.ville.mont-royal.qc.ca/fr/services/environnement/eau-potable-et-eaux-usees",
+      "location": {
+        "latitude": 45.513222,
+        "longitude": -73.641721,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/recherche-de-noms-de-lieux/unique?id=ESASU"
+      }
+    },
+    {
+      "id": "riviere-du-loup",
+      "name": "Rivière-du-Loup",
+      "region": "Bas-Saint-Laurent",
+      "map": {
+        "x": 375,
+        "y": 455
+      },
+      "reports": [
+        {
+          "id": "riviere-du-loup-2024",
+          "network": "Ville de Rivière-du-Loup",
+          "year": "2024",
+          "installation": "X0008221",
+          "population": "22 917",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "15 février 2025 (signature : 25 mars 2025)",
+          "responsible": "Ville de Rivière-du-Loup",
+          "file": "Bilan-annuel_eau_potable_RQEP_2024_.pdf",
+          "url": "https://villerdl.ca/uploads/PDF/Service_technique/Bilan-annuel_eau_potable_RQEP_2024_.pdf",
+          "exceedances": 12,
+          "thm": "44,97 µg/L",
+          "providerNote": "Le tableau annuel indique 12 résultats de plomb dépassant la norme sur 88 analyses. Le détail comporte 3 prélèvements datés de 2023 et 9 de 2024; le total publié est conservé, sans assimiler les 12 à de nouveaux dépassements 2024. La municipalité indique des suivis en 2024. Quatre détections de coliformes en août, malgré zéro dépassement indiqué dans le tableau annuel; avis préventif levé le 12 septembre. Le bilan porte le numéro X0008221, que le répertoire identifie comme production; le numéro de distribution du répertoire est X0008219. Le bilan 2025 est listé mais inaccessible; captures 2024 indisponibles, données vérifiées par extraction structurée. Manganèse : 52 analyses, aucun dépassement déclaré.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "312",
+              "analyzed": "396",
+              "exceedances": 0,
+              "note": "Quatre présences le 26 août; avis préventif"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "312",
+              "analyzed": "396",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "40",
+              "analyzed": "88",
+              "exceedances": 12,
+              "note": "Total publié; détail : 3 événements de 2023, 9 de 2024"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "40",
+              "analyzed": "40",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 44,97 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Plomb",
+              "date": "14 septembre 2023",
+              "place": "19, rue Bellevue",
+              "standard": "0,005 mg/L",
+              "result": "0,0100 mg/L",
+              "action": "Suivi séquentiel le 29 juillet 2024 (4 litres). Le bilan signale encore du plomb chez le résident, sans préciser la concentration."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "7 septembre 2023",
+              "place": "61, rue Saint-Marc",
+              "standard": "0,005 mg/L",
+              "result": "0,0118 mg/L",
+              "action": "Suivi séquentiel le 26 juillet 2024 (4 litres). Le bilan signale encore du plomb chez le résident, sans préciser la concentration."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "26 juillet 2023",
+              "place": "71, rue Bellevue",
+              "standard": "0,005 mg/L",
+              "result": "0,0106 mg/L",
+              "action": "Suivi séquentiel le 24 juillet 2024 (4 litres). Le bilan signale encore du plomb chez le résident, sans préciser la concentration."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "15 juillet 2024",
+              "place": "63, rue Beaubien",
+              "standard": "0,005 mg/L",
+              "result": "0,0103 mg/L",
+              "action": "Suivi séquentiel le 14 août 2024 (4 litres). Le bilan signale encore du plomb chez le résident, sans préciser la concentration."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "4 juillet 2024",
+              "place": "67, rue Beaubien",
+              "standard": "0,005 mg/L",
+              "result": "0,0106 mg/L",
+              "action": "Suivi séquentiel le 14 août 2024 (4 litres). Le prélèvement de reprise respecte la norme selon le bilan."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "4 juillet 2024",
+              "place": "108, rue Beaubien",
+              "standard": "0,005 mg/L",
+              "result": "0,0080 mg/L",
+              "action": "Suivi séquentiel le 2 août 2024 (4 litres). Le prélèvement de reprise respecte la norme selon le bilan."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "10 juillet 2024",
+              "place": "301, rue Landry",
+              "standard": "0,005 mg/L",
+              "result": "0,0080 mg/L",
+              "action": "Suivi séquentiel le 26 juillet 2024 (4 litres). Le bilan signale encore du plomb chez le résident, sans préciser la concentration."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "18 juillet 2024",
+              "place": "301, rue Dugal",
+              "standard": "0,005 mg/L",
+              "result": "0,0100 mg/L",
+              "action": "Suivi séquentiel le 13 septembre 2024 (4 litres). Le bilan signale encore du plomb chez le résident, sans préciser la concentration."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "30 juillet 2024",
+              "place": "305, rue Saint-Cyrille",
+              "standard": "0,005 mg/L",
+              "result": "0,0102 mg/L",
+              "action": "Suivi séquentiel le 6 septembre 2024 (4 litres). Le bilan signale encore du plomb chez le résident, sans préciser la concentration."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "26 juillet 2024",
+              "place": "305, rue Thibault",
+              "standard": "0,005 mg/L",
+              "result": "0,0070 mg/L",
+              "action": "Suivi séquentiel le 7 août 2024 (4 litres). Le bilan signale encore du plomb chez le résident, sans préciser la concentration."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "4 juillet 2024",
+              "place": "308, rue Landry",
+              "standard": "0,005 mg/L",
+              "result": "0,0070 mg/L",
+              "action": "Suivi séquentiel le 2 août 2024 (4 litres). Le prélèvement de reprise respecte la norme selon le bilan."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "10 juillet 2024",
+              "place": "311, rue Morin",
+              "standard": "0,005 mg/L",
+              "result": "0,0222 mg/L",
+              "action": "Suivi séquentiel le 23 août 2024 (4 litres). Le bilan signale encore du plomb chez le résident, sans préciser la concentration."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "26 août 2024",
+              "place": "Réseau de distribution (6 prélèvements)",
+              "standard": "10 (selon le bilan)",
+              "result": "4 présences, valeurs 1 à 2",
+              "action": "Avis préventif; 20 échantillons conformes les 11 et 12 septembre, chaque jour; levée le 12 septembre."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008219",
+          "name": "Rivière-du-Loup",
+          "production": "X0008221",
+          "source": "Rivière et puits tubulaire",
+          "sourceReport": "riviere-du-loup-2024"
+        }
+      ],
+      "coverageNote": "Le bilan 2025 est listé sur la page municipale mais le lien n’a pas pu être ouvert. Repère schématique approximatif.",
+      "coverageUrl": "https://villerdl.ca/fr/services/services-aux-citoyens/eau-2",
+      "location": {
+        "latitude": 47.835752,
+        "longitude": -69.536608,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/recherche-de-noms-de-lieux/unique?id=EQRRW"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 85 municipalités documentées",
+    "scope": "Québec — 87 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 85,
-    "distributionSystems": 169,
-    "detailedLatestPublicReports": 160,
+    "municipalities": 87,
+    "distributionSystems": 171,
+    "detailedLatestPublicReports": 162,
     "reportYears": {
       "2023": 2,
-      "2024": 13,
+      "2024": 15,
       "2025": 145
     },
     "directoryOnlySystems": [
@@ -14209,7 +14511,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 85,
+    "geographicLocations": 87,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
