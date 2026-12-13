@@ -6124,66 +6124,6 @@
           ]
         },
         {
-          "id": "montreal-dorval-2025",
-          "network": "Réseau Dorval — usine de Dorval",
-          "year": "2025",
-          "installation": "X0008923",
-          "population": "20 765",
-          "period": "1er janv. – 31 déc. 2025",
-          "publication": "30 janv. 2026",
-          "responsible": "Cité de Dorval",
-          "file": "2025_Bilan_annuel_Dorval.pdf",
-          "url": "https://mtl.ged.montreal.ca/constellio/?collection=mtlca&portal=REPDOCVDM#!displayDocument/00000139450",
-          "exceedances": 0,
-          "thm": "67,9 µg/L",
-          "providerNote": "Une présence de coliformes totaux a été relevée; la reprise était négative et le critère réglementaire mensuel a été respecté. Aucun dépassement de plomb, de turbidité ou de la moyenne annuelle des THM n’a été déclaré.",
-          "rows": [
-            {
-              "parameter": "Coliformes totaux",
-              "minimum": "252",
-              "analyzed": "273",
-              "exceedances": 0,
-              "note": "1 présence; aucun dépassement réglementaire mensuel"
-            },
-            {
-              "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "252",
-              "analyzed": "273",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Plomb",
-              "minimum": "20",
-              "analyzed": "20",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Cuivre",
-              "minimum": "20",
-              "analyzed": "20",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Turbidité",
-              "minimum": "12",
-              "analyzed": "12",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Trihalométhanes totaux",
-              "minimum": "16",
-              "analyzed": "16",
-              "exceedances": 0,
-              "note": "Moy. 67,9 µg/L · norme annuelle 80 µg/L"
-            }
-          ],
-          "events": []
-        },
-        {
           "id": "montreal-pierrefonds-roxboro-2025",
           "network": "Réseau Pierrefonds-Roxboro — usine de Pierrefonds",
           "year": "2025",
@@ -6259,75 +6199,6 @@
               "action": "Occupant informé par lettre. La Ville poursuit la caractérisation du réseau et son plan de remplacement de la partie publique des entrées de service en plomb."
             }
           ]
-        },
-        {
-          "id": "montreal-pointe-claire-2025",
-          "network": "Réseau Pointe-Claire — usine de Pointe-Claire",
-          "year": "2025",
-          "installation": "X0008942",
-          "population": "36 255",
-          "period": "1er janv. – 31 déc. 2025",
-          "publication": "30 janv. 2026",
-          "responsible": "Ville de Pointe-Claire",
-          "file": "2025-Bilan_annuel_Pointe-Claire.pdf",
-          "url": "https://mtl.ged.montreal.ca/constellio/?collection=mtlca&portal=REPDOCVDM#!displayDocument/00000139513",
-          "exceedances": 1,
-          "thm": "51,9 µg/L",
-          "providerNote": "Aucun dépassement de plomb n’a été déclaré. Une mesure d’acides haloacétiques (AHA) de 74,8 µg/L a entraîné un plan d’action; la moyenne cumulative de quatre trimestres était de 60,3 µg/L au 2e trimestre et de 58,4 µg/L au 4e trimestre. Deux présences de coliformes totaux ont été relevées sans dépasser le critère réglementaire mensuel.",
-          "rows": [
-            {
-              "parameter": "Coliformes totaux",
-              "minimum": "444",
-              "analyzed": "465",
-              "exceedances": 0,
-              "note": "2 présences; aucun dépassement réglementaire mensuel"
-            },
-            {
-              "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "444",
-              "analyzed": "465",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Plomb",
-              "minimum": "20",
-              "analyzed": "21",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Cuivre",
-              "minimum": "20",
-              "analyzed": "21",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Turbidité",
-              "minimum": "12",
-              "analyzed": "12",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Trihalométhanes totaux",
-              "minimum": "16",
-              "analyzed": "16",
-              "exceedances": 0,
-              "note": "Moy. 51,9 µg/L · norme annuelle 80 µg/L"
-            }
-          ],
-          "events": [
-            {
-              "date": "27 mai 2025",
-              "parameter": "Acides haloacétiques (AHA)",
-              "place": "Avenue Duke of Kent",
-              "standard": "60 µg/L",
-              "result": "74,8 µg/L",
-              "action": "Plan d’action transmis au Ministère. La moyenne cumulative de quatre trimestres était de 60,3 µg/L au 2e trimestre, puis de 58,4 µg/L au 4e trimestre; un essai de potentiel de formation a donné 43,7 µg/L."
-            }
-          ]
         }
       ],
       "location": {
@@ -6337,7 +6208,8 @@
         "precision": "municipal-centre",
         "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
         "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search"
-      }
+      },
+      "coverageNote": "Les bilans des villes distinctes de Pointe-Claire et Dorval ont été transférés vers leurs propres fiches municipales sans duplication."
     },
     {
       "id": "saint-lin-laurentides",
@@ -13986,18 +13858,306 @@
         "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
         "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=ESCZQ"
       }
+    },
+    {
+      "id": "pointe-claire",
+      "name": "Pointe-Claire",
+      "region": "Montréal",
+      "map": {
+        "x": 286.5,
+        "y": 516.8
+      },
+      "reports": [
+        {
+          "id": "montreal-pointe-claire-2025",
+          "network": "Réseau Pointe-Claire — usine de Pointe-Claire",
+          "year": "2025",
+          "installation": "X0008942",
+          "population": "36 255",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "30 janv. 2026",
+          "responsible": "Ville de Pointe-Claire",
+          "file": "2025-Bilan_annuel_Pointe-Claire.pdf",
+          "url": "https://mtl.ged.montreal.ca/constellio/?collection=mtlca&portal=REPDOCVDM#!displayDocument/00000139513",
+          "exceedances": 1,
+          "thm": "51,9 µg/L",
+          "providerNote": "Aucun dépassement de plomb n’a été déclaré. Une mesure d’acides haloacétiques (AHA) de 74,8 µg/L a entraîné un plan d’action; la moyenne cumulative de quatre trimestres était de 60,3 µg/L au 2e trimestre et de 58,4 µg/L au 4e trimestre. Deux présences de coliformes totaux ont été relevées sans dépasser le critère réglementaire mensuel. Bilan déjà intégré dans la base sous Montréal, réattribué à la municipalité distincte selon le répertoire provincial; aucun nouveau bilan comptabilisé.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "444",
+              "analyzed": "465",
+              "exceedances": 0,
+              "note": "2 présences; aucun dépassement réglementaire mensuel"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "444",
+              "analyzed": "465",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 51,9 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "date": "27 mai 2025",
+              "parameter": "Acides haloacétiques (AHA)",
+              "place": "Avenue Duke of Kent",
+              "standard": "60 µg/L",
+              "result": "74,8 µg/L",
+              "action": "Plan d’action transmis au Ministère. La moyenne cumulative de quatre trimestres était de 60,3 µg/L au 2e trimestre, puis de 58,4 µg/L au 4e trimestre; un essai de potentiel de formation a donné 43,7 µg/L."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008942",
+          "name": "Pointe-Claire",
+          "production": "X0008943",
+          "source": "Fleuve Saint-Laurent",
+          "sourceReport": "montreal-pointe-claire-2025"
+        }
+      ],
+      "coverageNote": "Bilan publié dans le portail de l’agglomération de Montréal; fiche municipale distincte. Repère schématique approximatif.",
+      "coverageUrl": "https://www.pointe-claire.ca/environnement/eau-potable/direction-de-leau-potable",
+      "location": {
+        "latitude": 45.44861,
+        "longitude": -73.81707,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=388469"
+      }
+    },
+    {
+      "id": "saint-lambert",
+      "name": "Saint-Lambert",
+      "region": "Montérégie",
+      "map": {
+        "x": 292,
+        "y": 510.8
+      },
+      "reports": [
+        {
+          "id": "saint-lambert-2024",
+          "network": "Système de distribution d’eau potable de Saint-Lambert",
+          "year": "2024",
+          "installation": "X0008135",
+          "population": "22 789",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "3 février 2025",
+          "responsible": "Ville de Saint-Lambert",
+          "file": "bilan_annuel_qualite_eau_potable_2024-_st-lambert.pdf",
+          "url": "https://www.saint-lambert.ca/files/upload/bilan_annuel_qualite_eau_potable_2024-_st-lambert.pdf",
+          "exceedances": 0,
+          "thm": "29,5 µg/L",
+          "providerNote": "Aucun dépassement des six paramètres principaux. Le tableau des événements mentionne toutefois des bactéries atypiques >200 UFC/100 mL le 8 octobre, avec reprise d’échantillons. Le rapport 2025 est inaccessible lors de cette vérification. Les résultats 2024 proviennent du texte structuré du PDF officiel; capture visuelle indisponible. Population du répertoire provincial : 21 598.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "312",
+              "analyzed": "352",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "312",
+              "analyzed": "352",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "40",
+              "analyzed": "40",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "40",
+              "analyzed": "40",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle 29,5 µg/L; norme 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Bactéries atypiques",
+              "date": "8 octobre 2024",
+              "place": "avenue Victoria",
+              "standard": "200 UFC/100 mL",
+              "result": ">200 UFC/100 mL",
+              "action": "Reprise d’échantillons (selon le bilan)."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008135",
+          "name": "Saint-Lambert",
+          "production": "X0008136",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Station Le Royer (Longueuil)",
+          "sourceReport": "saint-lambert-2024"
+        }
+      ],
+      "coverageNote": "Bilan 2025 identifié mais inaccessible; dernier bilan analysable : 2024. Repère schématique approximatif.",
+      "location": {
+        "latitude": 45.50158,
+        "longitude": -73.51311,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=388455"
+      }
+    },
+    {
+      "id": "dorval",
+      "name": "Dorval",
+      "region": "Montréal",
+      "map": {
+        "x": 289,
+        "y": 517.3
+      },
+      "reports": [
+        {
+          "id": "montreal-dorval-2025",
+          "network": "Réseau Dorval — usine de Dorval",
+          "year": "2025",
+          "installation": "X0008923",
+          "population": "20 765",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "30 janv. 2026",
+          "responsible": "Cité de Dorval",
+          "file": "2025_Bilan_annuel_Dorval.pdf",
+          "url": "https://mtl.ged.montreal.ca/constellio/?collection=mtlca&portal=REPDOCVDM#!displayDocument/00000139450",
+          "exceedances": 0,
+          "thm": "67,9 µg/L",
+          "providerNote": "Une présence de coliformes totaux a été relevée; la reprise était négative et le critère réglementaire mensuel a été respecté. Aucun dépassement de plomb, de turbidité ou de la moyenne annuelle des THM n’a été déclaré. Bilan déjà intégré dans la base sous Montréal, réattribué à la municipalité distincte selon le répertoire provincial; aucun nouveau bilan comptabilisé.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "252",
+              "analyzed": "273",
+              "exceedances": 0,
+              "note": "1 présence; aucun dépassement réglementaire mensuel"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "252",
+              "analyzed": "273",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 67,9 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008923",
+          "name": "Dorval",
+          "production": "X0008924",
+          "source": "Fleuve Saint-Laurent",
+          "sourceReport": "montreal-dorval-2025"
+        }
+      ],
+      "coverageNote": "Bilan publié dans le portail de l’agglomération de Montréal; fiche municipale distincte. Repère schématique approximatif.",
+      "coverageUrl": "https://montreal.ca",
+      "location": {
+        "latitude": 45.43926,
+        "longitude": -73.73044,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=388463"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 82 municipalités documentées",
+    "scope": "Québec — 85 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 82,
-    "distributionSystems": 168,
-    "detailedLatestPublicReports": 159,
+    "municipalities": 85,
+    "distributionSystems": 169,
+    "detailedLatestPublicReports": 160,
     "reportYears": {
       "2023": 2,
-      "2024": 12,
+      "2024": 13,
       "2025": 145
     },
     "directoryOnlySystems": [
@@ -14049,7 +14209,7 @@
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 82,
+    "geographicLocations": 85,
     "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
   },
   "geography": {
