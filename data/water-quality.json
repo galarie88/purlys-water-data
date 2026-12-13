@@ -14749,20 +14749,365 @@
         "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
         "sourceUrl": "https://geonames.nrcan.gc.ca/recherche-de-noms-de-lieux/unique?id=EQVUG"
       }
+    },
+    {
+      "id": "dollard-des-ormeaux",
+      "name": "Dollard-des-Ormeaux",
+      "region": "Montréal",
+      "map": {
+        "x": 286.8,
+        "y": 514.8
+      },
+      "reports": [
+        {
+          "id": "dollard-des-ormeaux-pierrefonds-2023",
+          "network": "Dollard-des-Ormeaux — alimentation Pierrefonds",
+          "year": "2023",
+          "installation": "X0008973",
+          "population": "46 801 (répertoire provincial, non daté 2023)",
+          "period": "Année 2023",
+          "publication": "2024 (date exacte non indiquée)",
+          "responsible": "Ville de Montréal — Division de l’expertise technique",
+          "file": "2023_Rapport_annuel_Pierrefonds_Dollard-Des-Ormeaux_Sainte-Anne-de-Bellevue_et_Senneville.pdf",
+          "url": "https://ville.ddo.qc.ca/wp-content/uploads/2024/03/2023_Rapport_annuel_Pierrefonds_Dollard-Des-Ormeaux_Sainte-Anne-de-Bellevue_et_Senneville.pdf",
+          "exceedances": null,
+          "thm": "55,58 µg/L",
+          "providerNote": "Sommaire annuel officiel, pas le bilan réglementaire détaillé. Les nombres de prélèvements et de dépassements ne sont pas publiés; le total est inconnu. Les résultats de plomb et de cuivre de l’usine ne sont pas assimilés aux analyses résidentielles de ce réseau. Données historiques, non représentatives de la situation actuelle; tableaux locaux vérifiés visuellement. ",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "99,30 % d’absence en moyenne annuelle; conformité mensuelle non déterminable"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": 0,
+              "note": "100 % d’absence selon le sommaire"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": 0,
+              "note": "Moyenne 0,19 UTN; maximum 0,39 UTN"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Moyenne annuelle 55,58 µg/L; maximum individuel 73,00 µg/L; nombre de dépassements réglementaires non publié"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "dollard-des-ormeaux-pointe-claire-2023",
+          "network": "Dollard-des-Ormeaux — alimentation Pointe-Claire",
+          "year": "2023",
+          "installation": "X2146082",
+          "population": "3 490 (répertoire provincial, non daté 2023)",
+          "period": "Année 2023",
+          "publication": "2024 (date exacte non indiquée)",
+          "responsible": "Ville de Montréal — Division de l’expertise technique",
+          "file": "2023_Rapport-annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
+          "url": "https://ville.ddo.qc.ca/wp-content/uploads/2024/03/2023_Rapport-annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
+          "exceedances": null,
+          "thm": "62,38 µg/L",
+          "providerNote": "Sommaire annuel officiel, pas le bilan réglementaire détaillé. Les nombres de prélèvements et de dépassements ne sont pas publiés; le total est inconnu. Les résultats de plomb et de cuivre de l’usine ne sont pas assimilés aux analyses résidentielles de ce réseau. Données historiques, non représentatives de la situation actuelle; tableaux locaux vérifiés visuellement. ",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "100 % d’absence en moyenne annuelle; conformité mensuelle non déterminable"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": 0,
+              "note": "100 % d’absence selon le sommaire"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": 0,
+              "note": "Moyenne 0,24 UTN; maximum 0,38 UTN"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Moyenne annuelle 62,38 µg/L; maximum individuel 95,60 µg/L; nombre de dépassements réglementaires non publié"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008973",
+          "name": "Dollard-des-Ormeaux — Pierrefonds",
+          "production": "X0009132 / X0008943",
+          "source": "Rivière et fleuve Saint-Laurent",
+          "supplier": "Montréal",
+          "sourceReport": "dollard-des-ormeaux-pierrefonds-2023"
+        },
+        {
+          "distribution": "X2146082",
+          "name": "Dollard-des-Ormeaux — Pointe-Claire",
+          "production": "X0008943",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Montréal",
+          "sourceReport": "dollard-des-ormeaux-pointe-claire-2023"
+        }
+      ],
+      "coverageNote": "Deux sommaires historiques de 2023. Les bilans réglementaires plus récents ne sont pas accessibles dans le portail de Montréal lors de cette vérification. Document complémentaire (2025), non attribué à un réseau précis : https://ville.ddo.qc.ca/wp-content/uploads/2025/11/Plan-action-FR-avec-annexe-1.pdf — le 14 août 2025, plomb de 0,00681 mg/L dans une résidence; reprise du 17 septembre : 0,00214 mg/L au premier litre, moyenne de 0,00136 mg/L sur quatre litres. La Ville indique une source probable dans la plomberie intérieure. Ce cas ne fait pas partie des chiffres 2023. Repère schématique approximatif.",
+      "coverageUrl": "https://ville.ddo.qc.ca/vivre/routes-et-infrastructures/infrastructures/aqueduc/",
+      "location": {
+        "latitude": 45.484252,
+        "longitude": -73.807738,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://toponymes.rncan.gc.ca/recherche-de-noms-de-lieux/unique?id=ESNUA"
+      }
+    },
+    {
+      "id": "beaconsfield",
+      "name": "Beaconsfield",
+      "region": "Montréal",
+      "map": {
+        "x": 284.9,
+        "y": 518.3
+      },
+      "reports": [
+        {
+          "id": "beaconsfield-2023",
+          "network": "Beaconsfield — alimentation Pointe-Claire",
+          "year": "2023",
+          "installation": "X0008948",
+          "population": "19 423 (répertoire provincial, non daté 2023)",
+          "period": "Année 2023",
+          "publication": "2024 (date exacte non indiquée)",
+          "responsible": "Ville de Montréal — Division de l’expertise technique",
+          "file": "2023_Rapport-annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
+          "url": "https://ville.ddo.qc.ca/wp-content/uploads/2024/03/2023_Rapport-annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
+          "exceedances": null,
+          "thm": "69,50 µg/L",
+          "providerNote": "Sommaire annuel officiel, pas le bilan réglementaire détaillé. Les nombres de prélèvements et de dépassements ne sont pas publiés; le total est inconnu. Les résultats de plomb et de cuivre de l’usine ne sont pas assimilés aux analyses résidentielles de ce réseau. Données historiques, non représentatives de la situation actuelle; tableaux locaux vérifiés visuellement. ",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "100 % d’absence en moyenne annuelle; conformité mensuelle non déterminable"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": 0,
+              "note": "100 % d’absence selon le sommaire"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": 0,
+              "note": "Moyenne 0,16 UTN; maximum 0,29 UTN"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Moyenne annuelle 69,50 µg/L; maximum individuel 97,20 µg/L; nombre de dépassements réglementaires non publié"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008948",
+          "name": "Beaconsfield",
+          "production": "X0008943",
+          "source": "Fleuve Saint-Laurent",
+          "supplier": "Montréal",
+          "sourceReport": "beaconsfield-2023"
+        }
+      ],
+      "coverageNote": "Sommaire annuel commun à plusieurs villes, avec résultats locaux distincts. Bilan réglementaire récent non accessible dans le portail de Montréal. Repère schématique approximatif.",
+      "coverageUrl": "https://montreal.ca/articles/qualite-et-usage-de-leau-potable-rapports-et-bilans-27872",
+      "location": {
+        "latitude": 45.42416,
+        "longitude": -73.86639,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=388457"
+      }
+    },
+    {
+      "id": "becancour",
+      "name": "Bécancour",
+      "region": "Centre-du-Québec",
+      "map": {
+        "x": 316,
+        "y": 482
+      },
+      "reports": [
+        {
+          "id": "becancour-2025",
+          "network": "Bécancour — réseau principal",
+          "year": "2025",
+          "installation": "X0008297",
+          "population": "11 870",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026 (année imprimée avec coquille)",
+          "responsible": "Ville de Bécancour",
+          "file": "bilan-annuel-becancour-2025.pdf",
+          "url": "https://becancour.net/app/uploads/2026/04/bilan-annuel-becancour-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Aucun dépassement déclaré dans les six paramètres principaux. Minimum de plomb et de cuivre laissé non renseigné; les cases de responsabilité d’un autre réseau sont cochées malgré la population indiquée. Données reproduites sans corriger les contradictions. Pesticides et autres substances organiques : quatre analyses pour chaque groupe, zéro dépassement déclaré. Population du répertoire : 8 830; celle du bilan est conservée. Tableaux principaux vérifiés visuellement.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "156",
+              "analyzed": "156",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "156",
+              "analyzed": "156",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "Minimum non renseigné"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "Minimum non renseigné"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne non publiée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008297",
+          "name": "Bécancour — réseau principal",
+          "production": "X0008299",
+          "source": "Fleuve Saint-Laurent",
+          "sourceReport": "becancour-2025"
+        },
+        {
+          "distribution": "X0008298",
+          "name": "Gentilly",
+          "production": "X0008300",
+          "source": "Sources à drains horizontaux et bassin unique"
+        }
+      ],
+      "coverageNote": "Réseau de Gentilly inscrit au répertoire provincial; bilan 2025 distinct non retrouvé. Les données présentées ne couvrent pas Gentilly. Repère schématique approximatif.",
+      "location": {
+        "latitude": 46.34808,
+        "longitude": -72.43454,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=4505&v=imprimable"
+      }
     }
   ],
   "coverage": {
-    "scope": "Québec — 89 municipalités documentées",
+    "scope": "Québec — 92 municipalités documentées",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-12",
-    "municipalities": 89,
-    "distributionSystems": 176,
-    "detailedLatestPublicReports": 165,
+    "municipalities": 92,
+    "distributionSystems": 181,
+    "detailedLatestPublicReports": 166,
     "reportYears": {
       "2022": 1,
       "2023": 2,
       "2024": 16,
-      "2025": 146
+      "2025": 147
     },
     "directoryOnlySystems": [
       {
@@ -14819,12 +15164,22 @@
         "municipality": "Saint-Lazare",
         "distribution": "X0009414",
         "reason": "Saint-Louis: aucun bilan chiffré vérifié lors de cette recherche."
+      },
+      {
+        "municipality": "Bécancour",
+        "distribution": "X0008298",
+        "reason": "Gentilly : bilan 2025 distinct non retrouvé."
       }
     ],
     "sharedReportNote": "Le réseau X0009510 de Pointe-Calumet est représenté par le bilan de l’installation de production X2045657 partagé avec Saint-Joseph-du-Lac; ce n’est pas un bilan local distinct.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation.",
-    "geographicLocations": 89,
-    "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée."
+    "geographicLocations": 92,
+    "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée.",
+    "summaryOnlyReports": 3,
+    "summaryOnlyReportYears": {
+      "2023": 3
+    },
+    "summaryOnlyNote": "Les sommaires de Dollard-des-Ormeaux et Beaconsfield (2023) présentent des résultats locaux mais ne publient pas les nombres de prélèvements ni le total des dépassements. Ils sont comptés séparément des bilans détaillés; les totaux inconnus sont null."
   },
   "geography": {
     "mapProvider": "OpenFreeMap",
