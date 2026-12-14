@@ -27142,22 +27142,1301 @@
       "municipalityCode": "66047",
       "coverageUrl": "https://montreal-west.ca/",
       "coverageNote": "Aucun bilan propre au réseau local vérifié. Les résultats des usines montréalaises ne sont pas imputés à Montréal-Ouest."
+    },
+    {
+      "id": "temiscouata-sur-le-lac",
+      "name": "Témiscouata-sur-le-Lac",
+      "region": "Bas-Saint-Laurent",
+      "map": {
+        "x": 398.3,
+        "y": 429.6
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Témiscouata-sur-le-Lac",
+          "distribution": "X0008812",
+          "production": "X2124413",
+          "source": "Lac",
+          "populationDirectory": 4078
+        }
+      ],
+      "location": {
+        "latitude": 47.683333,
+        "longitude": -68.883333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/T%C3%A9miscouata-sur-le-Lac"
+      },
+      "populationRank": 192,
+      "municipalPopulation": 5202,
+      "municipalityCode": "13073",
+      "coverageUrl": "https://vplus-documents.s3.ca-central-1.amazonaws.com/temiscouata-sur-le-lac/_publication/fichiers/Rg%20281-21%20FINAL%20-%20Utilisation%20eau%20potable.pdf",
+      "coverageNote": "Règlement sur l’utilisation de l’eau disponible. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "saint-denis-de-brompton",
+      "name": "Saint-Denis-de-Brompton",
+      "region": "Estrie",
+      "map": {
+        "x": 324.7,
+        "y": 512.2
+      },
+      "reports": [
+        {
+          "id": "saint-denis-de-brompton-1-2025",
+          "network": "Domaine Forest",
+          "year": "2025",
+          "installation": "X2003729",
+          "population": "313",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 mars 2026",
+          "responsible": "Municipalité de Saint-Denis-de-Brompton",
+          "file": "file-25466",
+          "url": "https://www.sddb.ca/file-25466",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "28",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "28",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-denis-de-brompton-2-2025",
+          "network": "Aréna Le Stardien",
+          "year": "2025",
+          "installation": "X2108495",
+          "population": "20 et plus",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "16 mars 2026",
+          "responsible": "Municipalité de Saint-Denis-de-Brompton",
+          "file": "file-25467",
+          "url": "https://www.sddb.ca/file-25467",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan de l’aréna uniquement. Aucune valeur de THM inscrite.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-denis-de-brompton-3-2025",
+          "network": "Centre communautaire",
+          "year": "2025",
+          "installation": "X2108490",
+          "population": "20 et plus",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "16 mars 2026",
+          "responsible": "Municipalité de Saint-Denis-de-Brompton",
+          "file": "file-25468",
+          "url": "https://www.sddb.ca/file-25468",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan du centre communautaire uniquement. Aucune valeur de THM inscrite.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2003729",
+          "name": "Domaine Forest",
+          "sourceReport": "saint-denis-de-brompton-1-2025",
+          "production": "X2080359",
+          "source": "Lac",
+          "populationDirectory": 171
+        },
+        {
+          "distribution": "X2108495",
+          "name": "Aréna Le Stardien",
+          "sourceReport": "saint-denis-de-brompton-2-2025"
+        },
+        {
+          "distribution": "X2108490",
+          "name": "Centre communautaire",
+          "sourceReport": "saint-denis-de-brompton-3-2025"
+        },
+        {
+          "distribution": "X2007473",
+          "name": "Office municipal",
+          "production": "X2091721",
+          "source": "Puits tubulaire",
+          "populationDirectory": 28
+        }
+      ],
+      "location": {
+        "latitude": 45.45,
+        "longitude": -72.083333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Denis-de-Brompton"
+      },
+      "populationRank": 193,
+      "municipalPopulation": 5136,
+      "municipalityCode": "42025",
+      "coverageNote": "Aucun bilan distinct vérifié pour l’office municipal."
+    },
+    {
+      "id": "saint-donat",
+      "name": "Saint-Donat",
+      "region": "Lanaudière",
+      "map": {
+        "x": 275.7,
+        "y": 480.2
+      },
+      "reports": [
+        {
+          "id": "saint-donat-1-2023",
+          "network": "Village",
+          "year": "2023",
+          "installation": "X0008571",
+          "population": "2551",
+          "period": "1er janv. – 31 déc. 2023",
+          "publication": "31 mars 2024",
+          "responsible": "Municipalité de Saint-Donat",
+          "file": "2023_Village_Bilan-qualite-de-leau.pdf",
+          "url": "https://www.saint-donat.ca/wp-content/uploads/2024/09/2023_Village_Bilan-qualite-de-leau.pdf",
+          "exceedances": 2,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan historique de 2023. Deux dépassements dans un bâtiment. Le lien municipal « Village » mène au rapport des Cimes en 2025.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "6",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "6",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "0",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": [
+            {
+              "date": "17 juillet 2023",
+              "parameter": "Plomb",
+              "place": "Bâtiment échantillonné",
+              "standard": "0,005 mg/L",
+              "result": "0,0089 mg/L",
+              "action": "Avis temporaire de non-consommation, ajout d’un traitement et suivi du bâtiment."
+            },
+            {
+              "date": "17 juillet 2023",
+              "parameter": "Cuivre",
+              "place": "Bâtiment échantillonné",
+              "standard": "1 mg/L",
+              "result": "3,6193 mg/L",
+              "action": "Avis temporaire de non-consommation, ajout d’un traitement et suivi du bâtiment."
+            }
+          ]
+        },
+        {
+          "id": "saint-donat-2-2025",
+          "network": "Condos des Cimes",
+          "year": "2025",
+          "installation": "X0010502",
+          "population": "105",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "14 janvier 2026",
+          "responsible": "Municipalité de Saint-Donat",
+          "file": "2025_Cimes_Bilan-qualite-de-leau_Cimes_Signe.pdf",
+          "url": "https://www.saint-donat.ca/wp-content/uploads/2026/01/2025_Cimes_Bilan-qualite-de-leau_Cimes_Signe.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008571",
+          "name": "Village",
+          "sourceReport": "saint-donat-1-2023",
+          "production": "X0008572",
+          "source": "Puits tubulaire",
+          "populationDirectory": 2610
+        },
+        {
+          "distribution": "X0010502",
+          "name": "Condos des Cimes",
+          "sourceReport": "saint-donat-2-2025",
+          "production": "X2066032",
+          "source": "Puits tubulaire",
+          "populationDirectory": 112
+        }
+      ],
+      "location": {
+        "latitude": 46.316667,
+        "longitude": -74.216667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Donat_%28Matawinie%29"
+      },
+      "populationRank": 194,
+      "municipalPopulation": 5099,
+      "municipalityCode": "62060"
+    },
+    {
+      "id": "saint-germain-de-grantham",
+      "name": "Saint-Germain-de-Grantham",
+      "region": "Centre-du-Québec",
+      "map": {
+        "x": 313.6,
+        "y": 498
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Saint-Germain-de-Grantham",
+          "distribution": "X0010799",
+          "production": "X0010740",
+          "source": "Rivière",
+          "populationDirectory": 4000
+        }
+      ],
+      "location": {
+        "latitude": 45.833333,
+        "longitude": -72.566667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Germain-de-Grantham"
+      },
+      "populationRank": 195,
+      "municipalPopulation": 5055,
+      "municipalityCode": "49048",
+      "coverageUrl": "https://st-germain.info/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "morin-heights",
+      "name": "Morin-Heights",
+      "region": "Laurentides",
+      "map": {
+        "x": 274.9,
+        "y": 495.6
+      },
+      "reports": [
+        {
+          "id": "morin-heights-1-2024",
+          "network": "Alpino",
+          "year": "2024",
+          "installation": "X0009574",
+          "population": "59",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "01-07-2025",
+          "responsible": "Municipalité de Morin-Heights",
+          "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "url": "https://www.morinheights.com/IMG/pdf/bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le tableau ne compte aucun dépassement. Une présence de coliformes totaux est détaillée le 16 septembre avec lavage du réseau.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "morin-heights-2-2024",
+          "network": "Balmoral",
+          "year": "2024",
+          "installation": "X2031394",
+          "population": "356",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "01-07-2025",
+          "responsible": "Municipalité de Morin-Heights",
+          "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "url": "https://www.morinheights.com/IMG/pdf/bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "morin-heights-3-2024",
+          "network": "Bastien",
+          "year": "2024",
+          "installation": "X0009577",
+          "population": "94",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "01-07-2025",
+          "responsible": "Municipalité de Morin-Heights",
+          "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "url": "https://www.morinheights.com/IMG/pdf/bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "morin-heights-4-2024",
+          "network": "Beaulieu",
+          "year": "2024",
+          "installation": "X0009575",
+          "population": "132",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "01-07-2025",
+          "responsible": "Municipalité de Morin-Heights",
+          "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "url": "https://www.morinheights.com/IMG/pdf/bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "morin-heights-5-2024",
+          "network": "Riverview",
+          "year": "2024",
+          "installation": "X0009573",
+          "population": "1716 et commerces",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "01-07-2025",
+          "responsible": "Municipalité de Morin-Heights",
+          "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "url": "https://www.morinheights.com/IMG/pdf/bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le tableau ne compte aucun dépassement pour les paramètres présentés. Le bilan détaille un résultat de bactéries atypiques le 9 septembre.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "morin-heights-6-2024",
+          "network": "Salzbourg",
+          "year": "2024",
+          "installation": "X0009578",
+          "population": "59",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "01-07-2025",
+          "responsible": "Municipalité de Morin-Heights",
+          "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "url": "https://www.morinheights.com/IMG/pdf/bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Les en-têtes et le répertoire indiquent X0009578 pour Salzbourg. Le champ d’identification reprend le numéro de Beaulieu.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009574",
+          "name": "Alpino",
+          "sourceReport": "morin-heights-1-2024",
+          "production": "X0009579",
+          "source": "Puits tubulaire",
+          "populationDirectory": 65
+        },
+        {
+          "distribution": "X2031394",
+          "name": "Balmoral",
+          "sourceReport": "morin-heights-2-2024",
+          "production": "X2092905",
+          "source": "Puits tubulaire",
+          "populationDirectory": 348
+        },
+        {
+          "distribution": "X0009577",
+          "name": "Bastien",
+          "sourceReport": "morin-heights-3-2024",
+          "production": "X0009582",
+          "source": "Puits tubulaire",
+          "populationDirectory": 100
+        },
+        {
+          "distribution": "X0009575",
+          "name": "Beaulieu",
+          "sourceReport": "morin-heights-4-2024",
+          "production": "X0009580",
+          "source": "Puits tubulaire",
+          "populationDirectory": 150
+        },
+        {
+          "distribution": "X0009573",
+          "name": "Riverview",
+          "sourceReport": "morin-heights-5-2024",
+          "production": "X2095125",
+          "source": "Puits tubulaire",
+          "populationDirectory": 2139
+        },
+        {
+          "distribution": "X0009578",
+          "name": "Salzbourg",
+          "sourceReport": "morin-heights-6-2024",
+          "production": "X0009583",
+          "source": "Puits tubulaire",
+          "populationDirectory": 65
+        }
+      ],
+      "location": {
+        "latitude": 45.9,
+        "longitude": -74.25,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Morin-Heights"
+      },
+      "populationRank": 196,
+      "municipalPopulation": 5047,
+      "municipalityCode": "77050"
+    },
+    {
+      "id": "montreal-est",
+      "name": "Montréal-Est",
+      "region": "Montréal",
+      "map": {
+        "x": 291.8,
+        "y": 505.4
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Montréal-Est",
+          "distribution": "X2084744",
+          "production": "X0008085 / X0008086",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 5118
+        }
+      ],
+      "location": {
+        "latitude": 45.633333,
+        "longitude": -73.516667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Montr%C3%A9al-Est"
+      },
+      "populationRank": 197,
+      "municipalPopulation": 5038,
+      "municipalityCode": "66007",
+      "coverageUrl": "https://ville.montreal-est.qc.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "warwick",
+      "name": "Warwick",
+      "region": "Centre-du-Québec",
+      "map": {
+        "x": 327,
+        "y": 493.7
+      },
+      "reports": [
+        {
+          "id": "warwick-1-2025",
+          "network": "Warwick",
+          "year": "2025",
+          "installation": "X0009330",
+          "population": "4955",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Signé le 2 février 2026",
+          "responsible": "Ville de Warwick",
+          "file": "2025-bilan-annuel-ministere-environnement.pdf",
+          "url": "https://villedewarwick.quebec/wp-content/uploads/2026/02/2025-bilan-annuel-ministere-environnement.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009330",
+          "name": "Warwick",
+          "sourceReport": "warwick-1-2025",
+          "production": "X0009331",
+          "source": "Puits tubulaire / Source à drains horizontaux",
+          "populationDirectory": 3250
+        }
+      ],
+      "location": {
+        "latitude": 45.95,
+        "longitude": -71.983333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Warwick_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 198,
+      "municipalPopulation": 4937,
+      "municipalityCode": "39077"
+    },
+    {
+      "id": "riviere-rouge",
+      "name": "Rivière-Rouge",
+      "region": "Laurentides",
+      "map": {
+        "x": 260.6,
+        "y": 476.7
+      },
+      "reports": [
+        {
+          "id": "riviere-rouge-1-2025",
+          "network": "L’Annonciation",
+          "year": "2025",
+          "installation": "X0009700",
+          "population": "2508",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "4 mars 2026",
+          "responsible": "Ville de Rivière-Rouge",
+          "file": "bilan-annuel-2025-de-la-qualite-de-leau-potable-riviere-rouge-lannonciation-x0009700.pdf",
+          "url": "https://www.riviere-rouge.ca/storage/app/media/citoyens_et_affaires/informations/travaux-publics/Eau%20potable/bilan-annuel-2025-de-la-qualite-de-leau-potable-riviere-rouge-lannonciation-x0009700.pdf",
+          "exceedances": 0,
+          "thm": "8,8 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 8,8 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "riviere-rouge-2-2025",
+          "network": "Sainte-Véronique",
+          "year": "2025",
+          "installation": "X0009733",
+          "population": "612",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "3 mars 2026",
+          "responsible": "Ville de Rivière-Rouge",
+          "file": "bilan-annuel-2025-de-la-qualite-de-leau-potable-riviere-rouge-sainte-veronique-x0009733.pdf",
+          "url": "https://www.riviere-rouge.ca/storage/app/media/citoyens_et_affaires/informations/travaux-publics/Eau%20potable/bilan-annuel-2025-de-la-qualite-de-leau-potable-riviere-rouge-sainte-veronique-x0009733.pdf",
+          "exceedances": 0,
+          "thm": "11,6 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 11,6 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009700",
+          "name": "L’Annonciation",
+          "sourceReport": "riviere-rouge-1-2025",
+          "production": "X0009702",
+          "source": "Puits tubulaire",
+          "populationDirectory": 2280
+        },
+        {
+          "distribution": "X0009733",
+          "name": "Sainte-Véronique",
+          "sourceReport": "riviere-rouge-2-2025",
+          "production": "X0009734",
+          "source": "Puits tubulaire",
+          "populationDirectory": 600
+        }
+      ],
+      "location": {
+        "latitude": 46.409167,
+        "longitude": -74.870278,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Rivi%C3%A8re-Rouge"
+      },
+      "populationRank": 199,
+      "municipalPopulation": 4883,
+      "municipalityCode": "79037"
+    },
+    {
+      "id": "roxton-pond",
+      "name": "Roxton Pond",
+      "region": "Estrie",
+      "map": {
+        "x": 311.3,
+        "y": 511
+      },
+      "reports": [
+        {
+          "id": "roxton-pond-1-2025",
+          "network": "Roxton Pond",
+          "year": "2025",
+          "installation": "X2064561",
+          "population": "Environ 3353",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Signé le 11 mars 2026",
+          "responsible": "Municipalité de Roxton Pond",
+          "file": "WEB-Bilan_annuel_2025_qualite_eau_potable.pdf",
+          "url": "https://www.roxtonpond.ca/wp-content/uploads/2026/03/WEB-Bilan_annuel_2025_qualite_eau_potable.pdf",
+          "exceedances": 0,
+          "thm": "18,6 µg/L",
+          "providerNote": "Le bilan 2025 porte la signature du 11 mars 2026 malgré une date de publication indiquant 2025. Nombre d’analyses de cuivre non indiqué.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": 0,
+              "note": "Aucun dépassement inscrit. Décompte des analyses absent."
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 18,6 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2064561",
+          "name": "Roxton Pond",
+          "sourceReport": "roxton-pond-1-2025",
+          "production": "X2064558",
+          "source": "Puits tubulaire",
+          "populationDirectory": 2000
+        }
+      ],
+      "location": {
+        "latitude": 45.483333,
+        "longitude": -72.666667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Roxton_Pond"
+      },
+      "populationRank": 200,
+      "municipalPopulation": 4881,
+      "municipalityCode": "47047"
     }
   ],
   "coverage": {
-    "scope": "Québec — 191 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 200 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 191,
-    "distributionSystems": 351,
-    "detailedLatestPublicReports": 269,
+    "municipalities": 200,
+    "distributionSystems": 370,
+    "detailedLatestPublicReports": 284,
     "reportYears": {
       "2020": 2,
       "2021": 5,
       "2022": 1,
-      "2023": 6,
-      "2024": 36,
-      "2025": 219
+      "2023": 7,
+      "2024": 42,
+      "2025": 227
     },
     "directoryOnlySystems": [
       {
@@ -27449,11 +28728,31 @@
         "municipality": "Montréal-Ouest",
         "distribution": "X0008899",
         "reason": "Aucun bilan propre au réseau local vérifié. Les résultats des usines montréalaises ne sont pas imputés à Montréal-Ouest."
+      },
+      {
+        "municipality": "Témiscouata-sur-le-Lac",
+        "distribution": "X0008812",
+        "reason": "Règlement sur l’utilisation de l’eau disponible. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Saint-Denis-de-Brompton",
+        "distribution": "X2007473",
+        "reason": "Aucun bilan distinct vérifié pour l’office municipal."
+      },
+      {
+        "municipality": "Saint-Germain-de-Grantham",
+        "distribution": "X0010799",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Montréal-Est",
+        "distribution": "X2084744",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
       }
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à cinq villes alimentées par cette installation; ce sont cinq associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 191,
+    "geographicLocations": 200,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
     "summaryOnlyReports": 27,
     "summaryOnlyReportYears": {
@@ -27465,7 +28764,7 @@
       "2026": 1
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 162,
+    "municipalitiesWithPublicReports": 168,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -27495,13 +28794,16 @@
       "Chertsey",
       "Saint-Jean-de-Matha",
       "Saint-Cyrille-de-Wendover",
-      "Montréal-Ouest"
+      "Montréal-Ouest",
+      "Témiscouata-sur-le-Lac",
+      "Saint-Germain-de-Grantham",
+      "Montréal-Est"
     ],
     "populationRanking": {
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 5204,
+      "minimumPopulation": 4881,
       "removedOutOfRank": [
         "Saint-Sulpice",
         "Crabtree",
