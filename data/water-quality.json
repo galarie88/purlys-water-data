@@ -25151,22 +25151,882 @@
       "municipalPopulation": 6060,
       "municipalityCode": "19068",
       "coverageUrl": "https://www.saint-henri.ca/usines-eaux-potable-et-usees/"
+    },
+    {
+      "id": "amqui",
+      "name": "Amqui",
+      "region": "Bas-Saint-Laurent",
+      "map": {
+        "x": 431.7,
+        "y": 400.8
+      },
+      "reports": [
+        {
+          "id": "amqui-1-2025",
+          "network": "Amqui",
+          "year": "2025",
+          "installation": "07047",
+          "population": "4941",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "6 février 2026",
+          "responsible": "Ville de Amqui",
+          "file": "Bilan-de-leau-2025.pdf",
+          "url": "https://amqui.ca/wp-content/uploads/2026/02/Bilan-de-leau-2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le bilan distingue 96 analyses de coliformes totaux et 12 pour les coliformes fécaux ou E. coli. Aucune valeur de THM inscrite.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010703",
+          "name": "Amqui",
+          "sourceReport": "amqui-1-2025",
+          "production": "X0010704",
+          "source": "Puits tubulaire",
+          "populationDirectory": 4952
+        }
+      ],
+      "location": {
+        "latitude": 48.4625,
+        "longitude": -67.433333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Amqui"
+      },
+      "populationRank": 173,
+      "municipalPopulation": 6056,
+      "municipalityCode": "07047"
+    },
+    {
+      "id": "lac-megantic",
+      "name": "Lac-Mégantic",
+      "region": "Estrie",
+      "map": {
+        "x": 352.3,
+        "y": 507.3
+      },
+      "reports": [
+        {
+          "id": "lac-megantic-1-2025",
+          "network": "Lac-Mégantic",
+          "year": "2025",
+          "installation": "X0008080",
+          "population": "5820",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Janvier 2026",
+          "responsible": "Ville de Lac-Mégantic",
+          "file": "Bilan-annuel (2025).pdf",
+          "url": "https://contenu.maruche.ca/Fichiers/b3dde24a-48cc-ef11-951c-00155d000503/Sites/0f457f04-d3dc-4a8d-8c82-38e537876270/Documents/Bilan-annuel%20%282025%29.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "104",
+              "analyzed": "123",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "104",
+              "analyzed": "123",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008080",
+          "name": "Lac-Mégantic",
+          "sourceReport": "lac-megantic-1-2025",
+          "production": "X0008081",
+          "source": "Puits tubulaire",
+          "populationDirectory": 6001
+        }
+      ],
+      "location": {
+        "latitude": 45.583333,
+        "longitude": -70.883333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Lac-M%C3%A9gantic"
+      },
+      "populationRank": 174,
+      "municipalPopulation": 5970,
+      "municipalityCode": "30030"
+    },
+    {
+      "id": "val-david",
+      "name": "Val-David",
+      "region": "Laurentides",
+      "map": {
+        "x": 275.7,
+        "y": 490.6
+      },
+      "reports": [
+        {
+          "id": "val-david-1-2025",
+          "network": "Continental",
+          "year": "2025",
+          "installation": "X0008834",
+          "population": "78",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "9 avril 2026",
+          "responsible": "Municipalité de Val-David",
+          "file": "bilan-annuel_original_continental_2025.pdf",
+          "url": "https://www.valdavid.com/static/media/uploads/documents/Travaux%20publics/bilan-annuel_original_continental_2025.pdf",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le tableau attribue un dépassement au plomb et le détail mentionne le cuivre pour une mesure de 0,007 mg/L le 30 juillet. Métal à confirmer. Le second prélèvement est décrit comme non conforme. Le bilan signale un oubli de prélèvements de substances inorganiques.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": null,
+              "note": "Attribution contradictoire dans le bilan."
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": null,
+              "note": "Attribution contradictoire dans le bilan."
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "val-david-2-2025",
+          "network": "Doncaster",
+          "year": "2025",
+          "installation": "X0008831",
+          "population": "3870",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "9 avril 2026",
+          "responsible": "Municipalité de Val-David",
+          "file": "bilan-annuel_original_doncaster_2025.pdf",
+          "url": "https://www.valdavid.com/static/media/uploads/documents/Travaux%20publics/bilan-annuel_original_doncaster_2025.pdf",
+          "exceedances": 1,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Un dépassement de plomb déclaré le 15 juillet. Le bilan imprime 0,0005 comme norme et 0,0011 comme résultat. Décimales à confirmer. Le second prélèvement est déclaré conforme. Le bilan signale un oubli de prélèvements de substances inorganiques.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "98",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "98",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": [
+            {
+              "date": "15 juillet 2025",
+              "parameter": "Plomb",
+              "place": "Rue Lavallée",
+              "standard": "0,0005 (valeur imprimée à confirmer)",
+              "result": "0,0011 (valeur imprimée à confirmer)",
+              "action": "Lettre au résident et second prélèvement conforme selon le bilan."
+            }
+          ]
+        },
+        {
+          "id": "val-david-3-2025",
+          "network": "Saint-Adolphe",
+          "year": "2025",
+          "installation": "X0008832",
+          "population": "1250",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "9 avril 2026",
+          "responsible": "Municipalité de Val-David",
+          "file": "bilan-annuel_original_st-adolphe_2025.pdf",
+          "url": "https://www.valdavid.com/static/media/uploads/documents/Travaux%20publics/bilan-annuel_original_st-adolphe_2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés. Le bilan signale un oubli de prélèvements de substances inorganiques.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008834",
+          "name": "Continental",
+          "sourceReport": "val-david-1-2025",
+          "production": "X0008835",
+          "source": "Puits tubulaire",
+          "populationDirectory": 44
+        },
+        {
+          "distribution": "X0008831",
+          "name": "Doncaster",
+          "sourceReport": "val-david-2-2025",
+          "production": "X2140689 / X0008838",
+          "source": "Puits tubulaire / Autre (souterraine)",
+          "populationDirectory": 4432
+        },
+        {
+          "distribution": "X0008832",
+          "name": "Saint-Adolphe",
+          "sourceReport": "val-david-3-2025",
+          "production": "X0008837",
+          "source": "Puits tubulaire",
+          "populationDirectory": 688
+        }
+      ],
+      "location": {
+        "latitude": 46.033333,
+        "longitude": -74.216667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Val-David"
+      },
+      "populationRank": 175,
+      "municipalPopulation": 5932,
+      "municipalityCode": "78010"
+    },
+    {
+      "id": "sainte-martine",
+      "name": "Sainte-Martine",
+      "region": "Montérégie",
+      "map": {
+        "x": 285.3,
+        "y": 519.6
+      },
+      "reports": [
+        {
+          "id": "sainte-martine-1-2025",
+          "network": "Sainte-Martine",
+          "year": "2025",
+          "installation": "X009637",
+          "population": "3800",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "15 avril 2026",
+          "responsible": "Municipalité de Sainte-Martine",
+          "file": "2025-bilan-annuel-qualite-eau-potable-signe.pdf",
+          "url": "https://sainte-martine.ca/wp-content/uploads/2026/04/2025-bilan-annuel-qualite-eau-potable-signe.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009637",
+          "name": "Sainte-Martine",
+          "sourceReport": "sainte-martine-1-2025",
+          "production": "X0010091",
+          "source": "Source à drains horizontaux / Puits tubulaire / Fleuve Saint-Laurent / Rivière",
+          "populationDirectory": 4803
+        }
+      ],
+      "location": {
+        "latitude": 45.25,
+        "longitude": -73.8,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Sainte-Martine"
+      },
+      "populationRank": 176,
+      "municipalPopulation": 5891,
+      "municipalityCode": "70012"
+    },
+    {
+      "id": "vercheres",
+      "name": "Verchères",
+      "region": "Montérégie",
+      "map": {
+        "x": 295.6,
+        "y": 499.9
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Verchères",
+          "distribution": "X0008623",
+          "production": "X0008624",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 5844
+        }
+      ],
+      "location": {
+        "latitude": 45.783333,
+        "longitude": -73.35,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Verch%C3%A8res"
+      },
+      "populationRank": 177,
+      "municipalPopulation": 5823,
+      "municipalityCode": "59025",
+      "coverageUrl": "https://ville.vercheres.qc.ca/wp-content/uploads/2025/05/2025-05-05-pv.pdf",
+      "coverageNote": "Le procès-verbal mentionne le dépôt du bilan 2024. Aucun tableau annuel vérifié."
+    },
+    {
+      "id": "waterloo",
+      "name": "Waterloo",
+      "region": "Estrie",
+      "map": {
+        "x": 314.8,
+        "y": 516.1
+      },
+      "reports": [
+        {
+          "id": "waterloo-1-2025",
+          "network": "Waterloo",
+          "year": "2025",
+          "installation": "X0008333",
+          "population": "5333",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "7 janvier 2026",
+          "responsible": "Ville de Waterloo",
+          "file": "RQEP-Bilan-annuel-2025-Waterloo.pdf",
+          "url": "https://ville.waterloo.qc.ca/wp-content/uploads/2026/01/RQEP-Bilan-annuel-2025-Waterloo.pdf",
+          "exceedances": 0,
+          "thm": "26,15 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "103",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "103",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 26,15 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008333",
+          "name": "Waterloo",
+          "sourceReport": "waterloo-1-2025",
+          "production": "X0008334",
+          "source": "Puits tubulaire",
+          "populationDirectory": 4100
+        }
+      ],
+      "location": {
+        "latitude": 45.344722,
+        "longitude": -72.515278,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Waterloo_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 178,
+      "municipalPopulation": 5713,
+      "municipalityCode": "47025"
+    },
+    {
+      "id": "lanoraie",
+      "name": "Lanoraie",
+      "region": "Lanaudière",
+      "map": {
+        "x": 298.6,
+        "y": 493.3
+      },
+      "reports": [
+        {
+          "id": "lanoraie-1-2025",
+          "network": "Réseau municipal",
+          "year": "2025",
+          "installation": "X0008662",
+          "population": "4268",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "29 janvier 2026",
+          "responsible": "Municipalité de Lanoraie",
+          "file": "bilan-eaupotable-2025.pdf",
+          "url": "https://www.lanoraie.ca/storage/app/media/services/citoyens/eau-potable/bilan-eaupotable-2025.pdf",
+          "exceedances": 0,
+          "thm": "5,025 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "105",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "105",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 5,025 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008662",
+          "name": "Réseau municipal",
+          "sourceReport": "lanoraie-1-2025",
+          "production": "X0008663",
+          "source": "Puits à pointe filtrante / Autre (souterraine)",
+          "populationDirectory": 3912
+        }
+      ],
+      "location": {
+        "latitude": 45.961667,
+        "longitude": -73.221389,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Lanoraie"
+      },
+      "populationRank": 179,
+      "municipalPopulation": 5699,
+      "municipalityCode": "52017"
+    },
+    {
+      "id": "saint-roch-de-l-achigan",
+      "name": "Saint-Roch-de-l’Achigan",
+      "region": "Lanaudière",
+      "map": {
+        "x": 289.9,
+        "y": 497.4
+      },
+      "reports": [
+        {
+          "id": "saint-roch-de-l-achigan-1-2025",
+          "network": "Saint-Roch-de-l’Achigan",
+          "year": "2025",
+          "installation": "134266060701",
+          "population": "3225",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Premier trimestre 2026",
+          "responsible": "Municipalité de Saint-Roch-de-l’Achigan",
+          "file": "Bilan-annuel-de-la-qualite-de-l-eau-potable-2025.pdf",
+          "url": "https://sra.quebec/storage/app/media/services/environnement/eau-potable-et-eaux-usees/Bilan-annuel-de-la-qualite-de-l-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le bilan rapporte E. coli dans l’eau brute des puits et une augmentation préventive du chlore. Les 107 analyses microbiologiques de l’eau distribuée n’indiquent aucun dépassement pour les deux paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "107",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "107",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "4",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "4",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008723",
+          "name": "Saint-Roch-de-l’Achigan",
+          "sourceReport": "saint-roch-de-l-achigan-1-2025",
+          "production": "X0008724",
+          "source": "Puits tubulaire",
+          "populationDirectory": 3416
+        }
+      ],
+      "location": {
+        "latitude": 45.85,
+        "longitude": -73.6,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Roch-de-l%27Achigan"
+      },
+      "populationRank": 180,
+      "municipalPopulation": 5685,
+      "municipalityCode": "63035"
+    },
+    {
+      "id": "chertsey",
+      "name": "Chertsey",
+      "region": "Lanaudière",
+      "map": {
+        "x": 282.6,
+        "y": 485.7
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Chertsey – municipal",
+          "distribution": "X0008547",
+          "production": "X0008548",
+          "source": "Puits tubulaire",
+          "populationDirectory": 675
+        },
+        {
+          "name": "Lac Clermoustier",
+          "distribution": "X2094241",
+          "production": "X2100362",
+          "source": "Puits tubulaire",
+          "populationDirectory": 53
+        }
+      ],
+      "location": {
+        "latitude": 46.166667,
+        "longitude": -73.916667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Chertsey_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 181,
+      "municipalPopulation": 5683,
+      "municipalityCode": "62047",
+      "coverageUrl": "https://chertsey.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
     }
   ],
   "coverage": {
-    "scope": "Québec — 172 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 181 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 172,
-    "distributionSystems": 323,
-    "detailedLatestPublicReports": 250,
+    "municipalities": 181,
+    "distributionSystems": 335,
+    "detailedLatestPublicReports": 258,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
       "2024": 36,
-      "2025": 201
+      "2025": 209
     },
     "directoryOnlySystems": [
       {
@@ -25423,23 +26283,38 @@
         "municipality": "Richelieu",
         "distribution": "X0008938",
         "reason": "Eau fournie par la régie SECTEAU. Aucun bilan annuel local vérifié pour Richelieu."
+      },
+      {
+        "municipality": "Verchères",
+        "distribution": "X0008623",
+        "reason": "Le procès-verbal mentionne le dépôt du bilan 2024. Aucun tableau annuel vérifié."
+      },
+      {
+        "municipality": "Chertsey",
+        "distribution": "X0008547",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Chertsey",
+        "distribution": "X2094241",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
       }
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à cinq villes alimentées par cette installation; ce sont cinq associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 172,
+    "geographicLocations": 181,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
-    "summaryOnlyReports": 25,
+    "summaryOnlyReports": 26,
     "summaryOnlyReportYears": {
       "2020": 1,
       "2022": 1,
       "2023": 2,
       "2024": 4,
-      "2025": 16,
+      "2025": 17,
       "2026": 1
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 148,
+    "municipalitiesWithPublicReports": 155,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -25464,13 +26339,15 @@
       "Lac-Brome",
       "Beauceville",
       "Oka",
-      "Richelieu"
+      "Richelieu",
+      "Verchères",
+      "Chertsey"
     ],
     "populationRanking": {
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 6060,
+      "minimumPopulation": 5683,
       "removedOutOfRank": [
         "Saint-Sulpice",
         "Crabtree",
