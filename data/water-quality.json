@@ -22075,22 +22075,777 @@
       "municipalityCode": "66062",
       "coverageUrl": "https://www.hampstead.qc.ca/fr/environnement/eau/plomb-dans-leau-potable/",
       "coverageNote": "Information municipale sur le plomb disponible. Aucun bilan annuel complet vérifié."
+    },
+    {
+      "id": "saint-joseph-du-lac",
+      "name": "Saint-Joseph-du-Lac",
+      "region": "Laurentides",
+      "map": {
+        "x": 278.9,
+        "y": 500.2
+      },
+      "systems": [
+        {
+          "distribution": "X0009507",
+          "name": "Saint-Joseph-du-Lac",
+          "production": "X2045657",
+          "supplier": "Municipalité de Saint-Joseph-du-Lac",
+          "source": "Eau souterraine – puits du parc d’Oka",
+          "sourceReport": "saint-joseph-du-lac-2025",
+          "populationDirectory": 5123
+        }
+      ],
+      "reports": [
+        {
+          "id": "saint-joseph-du-lac-2025",
+          "network": "Saint-Joseph-du-Lac / installation partagée",
+          "year": "2025",
+          "installation": "X0009507 (distribution) / X2045657 (production partagée)",
+          "population": "13 530",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "janvier 2026 (rapport signé; en-tête erroné « avril 2025 »)",
+          "responsible": "Municipalité de Saint-Joseph-du-Lac",
+          "file": "bilan_annuel_de_la_qualite_de_leau_2025.pdf",
+          "url": "https://www.sjdl.qc.ca/static/media/uploads/bilan_annuel_de_la_qualit%C3%A9_de_leau_2025.pdf",
+          "exceedances": 1,
+          "thm": "30,39 µg/L",
+          "providerNote": "Le bilan de l’installation partagée contient plusieurs erreurs de modèle : publication « avril 2025 » malgré une signature en janvier 2026 et pied de page 2023. Il mentionne aussi des plaintes d’eau brune ou jaune, deux avis d’ébullition en décembre et un suivi mensuel du manganèse demeuré sous la norme.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "114",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "114",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "18",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "18",
+              "exceedances": 1,
+              "note": "Reprises sous 1 mg/L"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moy. 30,39 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Cuivre",
+              "date": "2025 (date non précisée)",
+              "place": "Non précisé",
+              "standard": "1 mg/L",
+              "result": "Non précisé",
+              "action": "Analyses reprises deux jours consécutifs; tous les résultats étaient sous 1 mg/L."
+            }
+          ]
+        }
+      ],
+      "location": {
+        "latitude": 45.5333333,
+        "longitude": -74,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search"
+      },
+      "populationRank": 145,
+      "municipalityCode": "72025",
+      "municipalPopulation": 7368
+    },
+    {
+      "id": "val-des-sources",
+      "name": "Val-des-Sources",
+      "region": "Estrie",
+      "map": {
+        "x": 328.2,
+        "y": 500.5
+      },
+      "reports": [
+        {
+          "id": "val-des-sources-1-2025",
+          "network": "Val-des-Sources",
+          "year": "2025",
+          "installation": "X0008197",
+          "population": "6550",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Janvier 2026",
+          "responsible": "Ville de Val-des-Sources",
+          "file": "Bilan-annuel-2025.pdf",
+          "url": "https://valdessources.ca/wp-content/uploads/2026/02/Bilan-annuel-2025.pdf",
+          "exceedances": 0,
+          "thm": "40,2 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "140",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "140",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne de 40,2 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008197",
+          "name": "Val-des-Sources",
+          "sourceReport": "val-des-sources-1-2025",
+          "production": "X0008198",
+          "source": "Rivière / Lac",
+          "populationDirectory": 6938
+        }
+      ],
+      "location": {
+        "latitude": 45.766667,
+        "longitude": -71.933333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Val-des-Sources"
+      },
+      "populationRank": 146,
+      "municipalPopulation": 7327,
+      "municipalityCode": "40043"
+    },
+    {
+      "id": "chandler",
+      "name": "Chandler",
+      "region": "Gaspésie–Îles-de-la-Madeleine",
+      "map": {
+        "x": 494.9,
+        "y": 404.9
+      },
+      "reports": [
+        {
+          "id": "chandler-1-2025",
+          "network": "Chandler – Pabos",
+          "year": "2025",
+          "installation": "X0009072",
+          "population": "4700",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "10 février 2026",
+          "responsible": "Ville de Chandler",
+          "file": "Bilan-echantillonnage-Chandler-2025_.pdf",
+          "url": "https://www.villedechandler.com/wp-content/uploads/2026/04/Bilan-echantillonnage-Chandler-2025_.pdf",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "La section 4.2 indique quatre dépassements de THM, mais la section 4.3 coche « Aucun dépassement ». Moyenne et conformité indéterminées.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "8",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "Minimum de 8 reproduit tel qu’imprimé dans le bilan."
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "8",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "Minimum de 8 reproduit tel qu’imprimé dans le bilan."
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": null,
+              "note": "Sections 4.2 et 4.3 contradictoires."
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "chandler-2-2025",
+          "network": "Newport – Pabos Mills",
+          "year": "2025",
+          "installation": "X0009076",
+          "population": "Environ 3000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "10 février 2025 (date imprimée incohérente)",
+          "responsible": "Ville de Chandler",
+          "file": "bilan-echantillonage-newport-2025_.pdf",
+          "url": "https://www.villedechandler.com/wp-content/uploads/2026/04/bilan-echantillonage-newport-2025_.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "8",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "Minimum de 8 reproduit tel qu’imprimé dans le bilan."
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "8",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "Minimum de 8 reproduit tel qu’imprimé dans le bilan."
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009072",
+          "name": "Chandler – Pabos",
+          "sourceReport": "chandler-1-2025",
+          "production": "X0009073",
+          "source": "Puits tubulaire",
+          "populationDirectory": 4616
+        },
+        {
+          "distribution": "X0009076",
+          "name": "Newport – Pabos Mills",
+          "sourceReport": "chandler-2-2025",
+          "production": "X0009077",
+          "source": "Rivière",
+          "populationDirectory": 2994
+        }
+      ],
+      "location": {
+        "latitude": 48.35,
+        "longitude": -64.683333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Chandler_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 147,
+      "municipalPopulation": 7299,
+      "municipalityCode": "02028"
+    },
+    {
+      "id": "chibougamau",
+      "name": "Chibougamau",
+      "region": "Nord-du-Québec",
+      "map": {
+        "x": 272.2,
+        "y": 347
+      },
+      "reports": [
+        {
+          "id": "chibougamau-1-2025",
+          "network": "Chibougamau",
+          "year": "2025",
+          "installation": "X008262",
+          "population": "7244",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "19 mars 2026",
+          "responsible": "Ville de Chibougamau",
+          "file": "Bilan annuel 2025 sur la qualit de leau.pdf",
+          "url": "https://vplus-documents.s3.ca-central-1.amazonaws.com/chibougamau/_publication/fichiers/Bilan%20annuel%202025%20sur%20la%20qualit%20de%20leau.pdf",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le bilan présente six résultats individuels de THM au-dessus de 80 µg/L en 2025 et trois autres datés du 6 octobre 2026, exclus des événements 2025. Ces valeurs ne permettent pas de conclure sur la moyenne réglementaire.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "109",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "109",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": null,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": [
+            {
+              "date": "4 février 2025",
+              "place": "Poste pompage P2",
+              "result": "120 µg/L",
+              "parameter": "THM",
+              "standard": "80 µg/L sur quatre trimestres",
+              "action": "Information sur Facebook et sur le site de la Ville. Étude en cours."
+            },
+            {
+              "date": "4 février 2025",
+              "place": "127 Rue Bidgood",
+              "result": "86 µg/L",
+              "parameter": "THM",
+              "standard": "80 µg/L sur quatre trimestres",
+              "action": "Information sur Facebook et sur le site de la Ville. Étude en cours."
+            },
+            {
+              "date": "13 mai 2025",
+              "place": "Usine traitement eau usée",
+              "result": "105 µg/L",
+              "parameter": "THM",
+              "standard": "80 µg/L sur quatre trimestres",
+              "action": "Information sur Facebook et sur le site de la Ville. Étude en cours."
+            },
+            {
+              "date": "7 juillet 2025",
+              "place": "127 Rue Bidgood",
+              "result": "110 µg/L",
+              "parameter": "THM",
+              "standard": "80 µg/L sur quatre trimestres",
+              "action": "Information sur Facebook et sur le site de la Ville. Étude en cours."
+            },
+            {
+              "date": "7 juillet 2025",
+              "place": "Station d’essence Nutrinor",
+              "result": "110 µg/L",
+              "parameter": "THM",
+              "standard": "80 µg/L sur quatre trimestres",
+              "action": "Information sur Facebook et sur le site de la Ville. Étude en cours."
+            },
+            {
+              "date": "7 juillet 2025",
+              "place": "Usine traitement eau usée",
+              "result": "110 µg/L",
+              "parameter": "THM",
+              "standard": "80 µg/L sur quatre trimestres",
+              "action": "Information sur Facebook et sur le site de la Ville. Étude en cours."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008262",
+          "name": "Chibougamau",
+          "sourceReport": "chibougamau-1-2025",
+          "production": "X2114560",
+          "source": "Lac",
+          "populationDirectory": 7559
+        }
+      ],
+      "location": {
+        "latitude": 49.916667,
+        "longitude": -74.366667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Chibougamau"
+      },
+      "populationRank": 148,
+      "municipalPopulation": 7244,
+      "municipalityCode": "99025"
+    },
+    {
+      "id": "saint-paul",
+      "name": "Saint-Paul",
+      "region": "Lanaudière",
+      "map": {
+        "x": 293.3,
+        "y": 492.5
+      },
+      "reports": [
+        {
+          "id": "saint-paul-1-2025",
+          "network": "Curé-Valois",
+          "year": "2025",
+          "installation": "X2154897",
+          "population": "221",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 février 2026",
+          "responsible": "Municipalité de Saint-Paul",
+          "file": "bilan-qualite-eau-potable-2025.pdf",
+          "url": "https://saintpaul.quebec/storage/app/media/services/environnement/eau-potable/bilan-qualite-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "33 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 33 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-paul-2-2025",
+          "network": "Île Vessot",
+          "year": "2025",
+          "installation": "X2145314",
+          "population": "Environ 270",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 février 2026",
+          "responsible": "Municipalité de Saint-Paul",
+          "file": "bilan-qualite-eau-potable-2025.pdf",
+          "url": "https://saintpaul.quebec/storage/app/media/services/environnement/eau-potable/bilan-qualite-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "16 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 16 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-paul-3-2025",
+          "network": "Principal",
+          "year": "2025",
+          "installation": "X0008661",
+          "population": "4985",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 février 2026",
+          "responsible": "Municipalité de Saint-Paul",
+          "file": "bilan-qualite-eau-potable-2025.pdf",
+          "url": "https://saintpaul.quebec/storage/app/media/services/environnement/eau-potable/bilan-qualite-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "20,9 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 20,9 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2154897",
+          "name": "Curé-Valois",
+          "sourceReport": "saint-paul-1-2025",
+          "production": "X0008098",
+          "source": "Rivière",
+          "populationDirectory": 100
+        },
+        {
+          "distribution": "X2145314",
+          "name": "Île Vessot",
+          "sourceReport": "saint-paul-2-2025",
+          "production": "X0008098",
+          "source": "Rivière",
+          "populationDirectory": 50
+        },
+        {
+          "distribution": "X0008661",
+          "name": "Principal",
+          "sourceReport": "saint-paul-3-2025",
+          "production": "X0008098",
+          "source": "Rivière",
+          "populationDirectory": 3500
+        }
+      ],
+      "location": {
+        "latitude": 45.983333,
+        "longitude": -73.45,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Paul_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 149,
+      "municipalPopulation": 7205,
+      "municipalityCode": "61005"
+    },
+    {
+      "id": "la-sarre",
+      "name": "La Sarre",
+      "region": "Abitibi-Témiscamingue",
+      "map": {
+        "x": 165.6,
+        "y": 388.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "La Sarre",
+          "distribution": "X0010292",
+          "production": "X0010293",
+          "source": "Puits tubulaire",
+          "populationDirectory": 7200
+        }
+      ],
+      "location": {
+        "latitude": 48.8,
+        "longitude": -79,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/La_Sarre"
+      },
+      "populationRank": 150,
+      "municipalPopulation": 7186,
+      "municipalityCode": "87090",
+      "coverageUrl": "https://www.lasarre.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
     }
   ],
   "coverage": {
-    "scope": "Québec — 144 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 150 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 144,
-    "distributionSystems": 279,
-    "detailedLatestPublicReports": 227,
+    "municipalities": 150,
+    "distributionSystems": 288,
+    "detailedLatestPublicReports": 233,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
       "2024": 33,
-      "2025": 181
+      "2025": 187
     },
     "directoryOnlySystems": [
       {
@@ -22282,22 +23037,27 @@
         "municipality": "Hampstead",
         "distribution": "X0008962",
         "reason": "Information municipale sur le plomb disponible. Aucun bilan annuel complet vérifié."
+      },
+      {
+        "municipality": "La Sarre",
+        "distribution": "X0010292",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
       }
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à quatre villes alimentées par cette installation; ce sont quatre associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 144,
+    "geographicLocations": 150,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
-    "summaryOnlyReports": 17,
+    "summaryOnlyReports": 19,
     "summaryOnlyReportYears": {
       "2020": 1,
       "2022": 1,
       "2023": 1,
       "2024": 3,
-      "2025": 11
+      "2025": 13
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 128,
+    "municipalitiesWithPublicReports": 133,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -22314,18 +23074,18 @@
       "La Pêche",
       "Coaticook",
       "Delson",
-      "Hampstead"
+      "Hampstead",
+      "La Sarre"
     ],
     "populationRanking": {
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 7466,
+      "minimumPopulation": 7186,
       "removedOutOfRank": [
         "Charlemagne",
         "Oka",
         "Pointe-Calumet",
-        "Saint-Joseph-du-Lac",
         "Saint-Sulpice",
         "Crabtree",
         "Berthierville",
