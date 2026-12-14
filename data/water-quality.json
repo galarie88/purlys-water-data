@@ -22830,22 +22830,567 @@
       "municipalityCode": "87090",
       "coverageUrl": "https://www.lasarre.ca/",
       "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "les-cedres",
+      "name": "Les Cèdres",
+      "region": "Montérégie",
+      "map": {
+        "x": 279.5,
+        "y": 517.8
+      },
+      "reports": [
+        {
+          "id": "les-cedres-1-2025",
+          "network": "Les Cèdres",
+          "year": "2025",
+          "installation": "X0010505",
+          "population": "5234",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2 février 2026",
+          "responsible": "Municipalité Les Cèdres",
+          "file": "bilan-annuel-de-la-qualite-de-leau-potable-les-cedres-2025.pdf",
+          "url": "https://www.ville.lescedres.qc.ca/storage/app/media/services/environnement/eau-potable/bilan-annuel-de-la-qualite-de-leau-potable-les-cedres-2025.pdf",
+          "exceedances": 0,
+          "thm": "58,8 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "17",
+              "exceedances": 0,
+              "note": "Moyenne de 58,8 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010505",
+          "name": "Les Cèdres",
+          "sourceReport": "les-cedres-1-2025",
+          "production": "X0010506 / X0010507",
+          "source": "Puits tubulaire",
+          "populationDirectory": 4307
+        },
+        {
+          "distribution": "X0010632",
+          "name": "Les Boisés du Domaine Lucerne",
+          "production": "X0010633",
+          "source": "Autre (souterraine)",
+          "populationDirectory": 485
+        }
+      ],
+      "location": {
+        "latitude": 45.3,
+        "longitude": -74.05,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Les_C%C3%A8dres_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 151,
+      "municipalPopulation": 7150,
+      "municipalityCode": "71050",
+      "coverageNote": "Aucun bilan distinct vérifié pour Les Boisés du Domaine Lucerne."
+    },
+    {
+      "id": "l-ange-gardien-outaouais",
+      "name": "L’Ange-Gardien",
+      "region": "Outaouais",
+      "map": {
+        "x": 247.3,
+        "y": 507.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Quartier de l’Orée des Bois",
+          "distribution": "X2167226",
+          "production": "X2195222",
+          "source": "Puits tubulaire",
+          "populationDirectory": 225
+        }
+      ],
+      "location": {
+        "latitude": 45.583333,
+        "longitude": -75.45,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/L%27Ange-Gardien_%28Les_Collines-de-l%27Outaouais%29"
+      },
+      "populationRank": 152,
+      "municipalPopulation": 7122,
+      "municipalityCode": "82005",
+      "coverageUrl": "https://municipalitedelangegardien.com/",
+      "coverageNote": "Réseau du quartier de l’Orée des Bois. Aucun bilan annuel local vérifié. Le réseau X0009004 alimenté par Boischatel dessert la municipalité homonyme de la Côte-de-Beaupré."
+    },
+    {
+      "id": "shannon",
+      "name": "Shannon",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 337.8,
+        "y": 459.2
+      },
+      "reports": [
+        {
+          "id": "shannon-1-2025",
+          "network": "Réseau municipal",
+          "year": "2025",
+          "installation": "X2124583",
+          "population": "4182",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "18 février 2026",
+          "responsible": "Ville de Shannon",
+          "file": "Bilan-annuel-de-la-qualite-de-leau-potable-2025-Reseau-municipal.pdf",
+          "url": "https://shannon.ca/wp-content/uploads/2026/02/Bilan-annuel-de-la-qualite-de-leau-potable-2025-Reseau-municipal.pdf",
+          "exceedances": 0,
+          "thm": "5,7 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "6",
+              "analyzed": "6",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "6",
+              "analyzed": "6",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 5,7 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2124583",
+          "name": "Réseau municipal",
+          "sourceReport": "shannon-1-2025",
+          "production": "X2101540",
+          "source": "Puits tubulaire",
+          "populationDirectory": 1500
+        },
+        {
+          "name": "Quartier militaire",
+          "distribution": "X0009240",
+          "production": "X2092966",
+          "source": "Puits tubulaire",
+          "populationDirectory": 2400
+        }
+      ],
+      "location": {
+        "latitude": 46.883333,
+        "longitude": -71.516667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Shannon_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 153,
+      "municipalPopulation": 7088,
+      "municipalityCode": "22020",
+      "coverageNote": "Bilan municipal uniquement. Aucun bilan distinct vérifié pour le quartier militaire."
+    },
+    {
+      "id": "saint-honore",
+      "name": "Saint-Honoré",
+      "region": "Saguenay–Lac-Saint-Jean",
+      "map": {
+        "x": 347.7,
+        "y": 398.1
+      },
+      "reports": [
+        {
+          "id": "saint-honore-1-2025",
+          "network": "Saint-Honoré",
+          "year": "2025",
+          "installation": "134357970701",
+          "population": "6490",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "13 janvier 2026",
+          "responsible": "Ville de Saint-Honoré",
+          "file": "BilanannuelSt-Ho2025.pdf",
+          "url": "https://www.ville.sthonore.qc.ca/wp-content/uploads/2026/02/BilanannuelSt-Ho2025.pdf",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan partiellement lisible. Les décomptes microbiologiques et de THM ne sont pas vérifiés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "Non vérifié",
+              "analyzed": "Non vérifié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "Non vérifié",
+              "analyzed": "Non vérifié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non vérifié",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non vérifié",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non vérifié",
+              "analyzed": "Non vérifié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-honore-2-2025",
+          "network": "Lac Caribou et boulevard Martel Nord",
+          "year": "2025",
+          "installation": "X2182923",
+          "population": "40",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Signé le 13 janvier 2026",
+          "responsible": "Ville de Saint-Honoré",
+          "file": "BilanannuelCaribou2025.pdf",
+          "url": "https://www.ville.sthonore.qc.ca/wp-content/uploads/2026/02/BilanannuelCaribou2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009641",
+          "name": "Saint-Honoré",
+          "sourceReport": "saint-honore-1-2025",
+          "production": "X0009642",
+          "source": "Puits tubulaire / Autre (souterraine)",
+          "populationDirectory": 5533
+        },
+        {
+          "distribution": "X2182923",
+          "name": "Lac Caribou et boulevard Martel Nord",
+          "sourceReport": "saint-honore-2-2025",
+          "production": "X0009612",
+          "source": "Puits tubulaire",
+          "populationDirectory": 40
+        }
+      ],
+      "location": {
+        "latitude": 48.533333,
+        "longitude": -71.083333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Honor%C3%A9_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 154,
+      "municipalPopulation": 6989,
+      "municipalityCode": "94240"
+    },
+    {
+      "id": "charlemagne",
+      "name": "Charlemagne",
+      "region": "Lanaudière",
+      "map": {
+        "x": 292.5,
+        "y": 502.4
+      },
+      "reports": [
+        {
+          "id": "charlemagne-1-2025",
+          "network": "Charlemagne",
+          "year": "2025",
+          "installation": "134254420701",
+          "population": "6357",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 mars 2026",
+          "responsible": "Ville de Charlemagne",
+          "file": "bilan-annuel-qualite-de-leau2025.pdf",
+          "url": "https://www.charlemagne.ca/storage/app/media/uploaded-files/bilan-annuel-qualite-de-leau2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "134254420701",
+          "name": "Charlemagne",
+          "sourceReport": "charlemagne-1-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.716667,
+        "longitude": -73.483333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Charlemagne_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 155,
+      "municipalPopulation": 6658,
+      "municipalityCode": "60005"
+    },
+    {
+      "id": "notre-dame-du-mont-carmel",
+      "name": "Notre-Dame-du-Mont-Carmel",
+      "region": "Mauricie",
+      "map": {
+        "x": 311.7,
+        "y": 474
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Notre-Dame-du-Mont-Carmel",
+          "distribution": "X0009475",
+          "production": "X0009483 / X0009479",
+          "source": "Source à drains horizontaux / Puits tubulaire",
+          "populationDirectory": 6413
+        }
+      ],
+      "location": {
+        "latitude": 46.483333,
+        "longitude": -72.65,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Notre-Dame-du-Mont-Carmel"
+      },
+      "populationRank": 156,
+      "municipalPopulation": 6634,
+      "municipalityCode": "37235",
+      "coverageUrl": "https://www.mont-carmel.org/eau-potable",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "pontiac",
+      "name": "Pontiac",
+      "region": "Outaouais",
+      "map": {
+        "x": 231.6,
+        "y": 507.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Quyon",
+          "distribution": "X0009982",
+          "production": "X0009983",
+          "source": "Rivière",
+          "populationDirectory": 600
+        }
+      ],
+      "location": {
+        "latitude": 45.583333,
+        "longitude": -76.133333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Pontiac_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 157,
+      "municipalPopulation": 6541,
+      "municipalityCode": "82030",
+      "coverageUrl": "https://municipalitepontiac.com/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
     }
   ],
   "coverage": {
-    "scope": "Québec — 150 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 157 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 150,
-    "distributionSystems": 288,
-    "detailedLatestPublicReports": 233,
+    "municipalities": 157,
+    "distributionSystems": 298,
+    "detailedLatestPublicReports": 237,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
       "2024": 33,
-      "2025": 187
+      "2025": 191
     },
     "directoryOnlySystems": [
       {
@@ -23042,22 +23587,47 @@
         "municipality": "La Sarre",
         "distribution": "X0010292",
         "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Les Cèdres",
+        "distribution": "X0010632",
+        "reason": "Aucun bilan distinct vérifié pour Les Boisés du Domaine Lucerne."
+      },
+      {
+        "municipality": "L’Ange-Gardien",
+        "distribution": "X2167226",
+        "reason": "Réseau du quartier de l’Orée des Bois. Aucun bilan annuel local vérifié. Le réseau X0009004 alimenté par Boischatel dessert la municipalité homonyme de la Côte-de-Beaupré."
+      },
+      {
+        "municipality": "Shannon",
+        "distribution": "X0009240",
+        "reason": "Bilan municipal uniquement. Aucun bilan distinct vérifié pour le quartier militaire."
+      },
+      {
+        "municipality": "Notre-Dame-du-Mont-Carmel",
+        "distribution": "X0009475",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Pontiac",
+        "distribution": "X0009982",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
       }
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à quatre villes alimentées par cette installation; ce sont quatre associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 150,
+    "geographicLocations": 157,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
-    "summaryOnlyReports": 19,
+    "summaryOnlyReports": 20,
     "summaryOnlyReportYears": {
       "2020": 1,
       "2022": 1,
       "2023": 1,
       "2024": 3,
-      "2025": 13
+      "2025": 14
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 133,
+    "municipalitiesWithPublicReports": 137,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -23075,15 +23645,17 @@
       "Coaticook",
       "Delson",
       "Hampstead",
-      "La Sarre"
+      "La Sarre",
+      "L’Ange-Gardien",
+      "Notre-Dame-du-Mont-Carmel",
+      "Pontiac"
     ],
     "populationRanking": {
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 7186,
+      "minimumPopulation": 6541,
       "removedOutOfRank": [
-        "Charlemagne",
         "Oka",
         "Pointe-Calumet",
         "Saint-Sulpice",
