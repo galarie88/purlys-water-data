@@ -23061,7 +23061,8 @@
       "populationRank": 153,
       "municipalPopulation": 7088,
       "municipalityCode": "22020",
-      "coverageNote": "Bilan municipal uniquement. Aucun bilan distinct vérifié pour le quartier militaire."
+      "coverageNote": "Résultats du réseau municipal uniquement. Le bilan 2025 du quartier militaire est publié séparément. Ses chiffres restent à vérifier.",
+      "additionalReportUrl": "https://shannon.ca/wp-content/uploads/2026/02/Bilan-annuel-de-la-qualite-de-leau-potable-2025-Quartier-militaire.pdf"
     },
     {
       "id": "saint-honore",
@@ -23085,7 +23086,7 @@
           "url": "https://www.ville.sthonore.qc.ca/wp-content/uploads/2026/02/BilanannuelSt-Ho2025.pdf",
           "exceedances": null,
           "thm": "Moyenne annuelle non publiée",
-          "providerNote": "Bilan partiellement lisible. Les décomptes microbiologiques et de THM ne sont pas vérifiés.",
+          "providerNote": "Le fichier municipal contient les pages impaires seulement. Les tableaux de microbiologie et de trihalométhanes manquent. Aucun dépassement pour le plomb, le cuivre et la turbidité. Total annuel indéterminé.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
@@ -24441,7 +24442,7 @@
           "file": "bilan_annuel_qualite_eau_2024.pdf",
           "url": "https://les-coteaux.qc.ca/wp-content/uploads/2025/04/bilan_annuel_qualite_eau_2024.pdf",
           "exceedances": 0,
-          "thm": "38 µg/L",
+          "thm": "38 (unité à confirmer)",
           "providerNote": "Bilan 2024. La date de publication inscrite précède la fin de la période.",
           "rows": [
             {
@@ -24484,7 +24485,7 @@
               "minimum": "16",
               "analyzed": "16",
               "exceedances": 0,
-              "note": "Moyenne de 38 µg/L"
+              "note": "Unité ambiguë dans le bilan municipal."
             }
           ],
           "events": []
@@ -25051,22 +25052,121 @@
       "municipalityCode": "55057",
       "coverageUrl": "https://ville.richelieu.qc.ca/avis-aux-citoyen-nes-analyse-deau/",
       "coverageNote": "Eau fournie par la régie SECTEAU. Aucun bilan annuel local vérifié pour Richelieu."
+    },
+    {
+      "id": "saint-henri",
+      "name": "Saint-Henri",
+      "region": "Chaudière-Appalaches",
+      "map": {
+        "x": 348.1,
+        "y": 466
+      },
+      "reports": [
+        {
+          "id": "saint-henri-1-2025",
+          "network": "Saint-Henri",
+          "year": "2025",
+          "installation": "155900860701",
+          "population": "4 575",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Signé le 2 mars 2026",
+          "responsible": "Municipalité de Saint-Henri",
+          "file": "Bilan-annuel-de-la-qualite-de-leau-potable-2025-final.pdf",
+          "url": "https://www.saint-henri.ca/wp-content/uploads/2026/03/Bilan-annuel-de-la-qualite-de-leau-potable-2025-final.pdf",
+          "exceedances": 0,
+          "thm": "54,2 µg/L",
+          "providerNote": "La municipalité signale une mesure ponctuelle de THM de 87 µg/L à la limite de Pintendre. La moyenne annuelle publiée de 54,2 µg/L demeure sous la norme de 80 µg/L. Le tableau compte 12 analyses de turbidité, mais le bilan précise que juillet et octobre ont été omis par erreur administrative.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "120",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "120",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "17",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "17",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "Aucune analyse en juillet et en octobre selon la note municipale."
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "Moyenne de 54,2 µg/L. Mesure ponctuelle de 87 µg/L."
+            }
+          ],
+          "events": [
+            {
+              "date": "2 juillet 2025",
+              "parameter": "Trihalométhanes totaux",
+              "place": "Limite de Pintendre",
+              "standard": "80 µg/L (moyenne annuelle)",
+              "result": "87 µg/L (mesure ponctuelle)",
+              "action": "La municipalité a accru la purge, ajusté le dosage d’hypochlorite de sodium et procédé au curage du réseau."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "name": "Saint-Henri",
+          "distribution": "155900860701",
+          "sourceReport": "saint-henri-1-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.7,
+        "longitude": -71.066667,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/recherche-de-noms-de-lieux/unique?id=EITSV"
+      },
+      "populationRank": 172,
+      "municipalPopulation": 6060,
+      "municipalityCode": "19068",
+      "coverageUrl": "https://www.saint-henri.ca/usines-eaux-potable-et-usees/"
     }
   ],
   "coverage": {
-    "scope": "Québec — 171 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 172 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 171,
-    "distributionSystems": 322,
-    "detailedLatestPublicReports": 249,
+    "municipalities": 172,
+    "distributionSystems": 323,
+    "detailedLatestPublicReports": 250,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
       "2024": 36,
-      "2025": 200
+      "2025": 201
     },
     "directoryOnlySystems": [
       {
@@ -25327,7 +25427,7 @@
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à cinq villes alimentées par cette installation; ce sont cinq associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 171,
+    "geographicLocations": 172,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
     "summaryOnlyReports": 25,
     "summaryOnlyReportYears": {
@@ -25339,7 +25439,7 @@
       "2026": 1
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 147,
+    "municipalitiesWithPublicReports": 148,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -25370,7 +25470,7 @@
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 6070,
+      "minimumPopulation": 6060,
       "removedOutOfRank": [
         "Saint-Sulpice",
         "Crabtree",
