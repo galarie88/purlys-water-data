@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "municipalities": [
     {
       "id": "montreal",
@@ -3454,91 +3454,6 @@
           ]
         },
         {
-          "id": "terrebonne-2024",
-          "network": "Terrebonne + La Plaine",
-          "year": "2024",
-          "installation": "X0010510",
-          "population": "109 811",
-          "period": "1er janv. – 31 déc. 2024",
-          "publication": "31 mars 2025",
-          "responsible": "Ville de Terrebonne",
-          "file": "Bilan_qualite_EP_2024_Reseau-Terrebonne_VF.pdf",
-          "url": "https://terrebonne.ca/wp-content/uploads/2025/03/Bilan_qualite_EP_2024_Reseau-Terrebonne_VF.pdf",
-          "exceedances": 3,
-          "thm": "40,8 µg/L",
-          "providerNote": "",
-          "rows": [
-            {
-              "parameter": "Coliformes totaux",
-              "minimum": "1 212",
-              "analyzed": "1 248",
-              "exceedances": 1,
-              "note": "Norme : < 10"
-            },
-            {
-              "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "1 212",
-              "analyzed": "1 248",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Plomb",
-              "minimum": "50",
-              "analyzed": "52",
-              "exceedances": 2,
-              "note": "Norme : 0,005 mg/L"
-            },
-            {
-              "parameter": "Cuivre",
-              "minimum": "50",
-              "analyzed": "52",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Turbidité",
-              "minimum": "12",
-              "analyzed": "13",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Trihalométhanes totaux",
-              "minimum": "32",
-              "analyzed": "34",
-              "exceedances": 0,
-              "note": "Moy. 40,8 µg/L · norme 80 µg/L"
-            }
-          ],
-          "events": [
-            {
-              "parameter": "Coliformes totaux",
-              "date": "21 août 2024",
-              "place": "7700, Laurier",
-              "standard": "< 10",
-              "result": "28",
-              "action": "Drainage du réseau le 26 août. Les 5 et 6 septembre, 40 échantillons ont été repris sur deux jours; tous étaient conformes."
-            },
-            {
-              "parameter": "Plomb",
-              "date": "3 juillet 2024",
-              "place": "3677, montée Gagnon",
-              "standard": "0,005 mg/L",
-              "result": "0,0108 mg/L",
-              "action": "Échantillonnage séquentiel. Le rapport indique du plomb au-dessus de la norme dans les quatre litres, le remplacement du boîtier de service par la Ville et une recommandation de consulter un plombier pour la partie privée."
-            },
-            {
-              "parameter": "Plomb",
-              "date": "9 juillet 2024",
-              "place": "400, montée Dumais",
-              "standard": "0,005 mg/L",
-              "result": "0,0056 mg/L",
-              "action": "Lors de la reprise séquentielle, le laboratoire a mélangé les quatre bouteilles; le résultat combiné était conforme à 0,0011 mg/L. La date limite étant passée, l’adresse devait être remise sur la liste de visite 2025."
-            }
-          ]
-        },
-        {
           "id": "carrefour-2025",
           "network": "Carrefour des Fleurs",
           "year": "2025",
@@ -3789,7 +3704,7 @@
           "year": "2024",
           "installation": "X2109413",
           "population": "91 525",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "12 févr. 2025",
           "responsible": "Ville de Brossard",
           "file": "bilan-annuel-qualite-eau-brossard-2024.pdf",
@@ -3841,7 +3756,8 @@
               "note": "Aucun dépassement; moyenne non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "location": {
@@ -6125,72 +6041,12 @@
       },
       "reports": [
         {
-          "id": "dollard-des-ormeaux-pierrefonds-2023",
-          "network": "Dollard-des-Ormeaux — alimentation Pierrefonds",
-          "year": "2023",
-          "installation": "X0008973",
-          "population": "46 801 (répertoire provincial, non daté 2023)",
-          "period": "Année 2023",
-          "publication": "2024 (date exacte non indiquée)",
-          "responsible": "Ville de Montréal — Division de l’expertise technique",
-          "file": "2023_Rapport_annuel_Pierrefonds_Dollard-Des-Ormeaux_Sainte-Anne-de-Bellevue_et_Senneville.pdf",
-          "url": "https://ville.ddo.qc.ca/wp-content/uploads/2024/03/2023_Rapport_annuel_Pierrefonds_Dollard-Des-Ormeaux_Sainte-Anne-de-Bellevue_et_Senneville.pdf",
-          "exceedances": null,
-          "thm": "55,58 µg/L",
-          "providerNote": "Sommaire annuel officiel, pas le bilan réglementaire détaillé. Les nombres de prélèvements et de dépassements ne sont pas publiés; le total est inconnu. Les résultats de plomb et de cuivre de l’usine ne sont pas assimilés aux analyses résidentielles de ce réseau. Données historiques, non représentatives de la situation actuelle; tableaux locaux vérifiés visuellement. ",
-          "rows": [
-            {
-              "parameter": "Coliformes totaux",
-              "minimum": "Non publié",
-              "analyzed": "Non publié",
-              "exceedances": null,
-              "note": "99,30 % d’absence en moyenne annuelle; conformité mensuelle non déterminable"
-            },
-            {
-              "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "Non publié",
-              "analyzed": "Non publié",
-              "exceedances": 0,
-              "note": "100 % d’absence selon le sommaire"
-            },
-            {
-              "parameter": "Plomb",
-              "minimum": "Non publié",
-              "analyzed": "Non publié",
-              "exceedances": null,
-              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
-            },
-            {
-              "parameter": "Cuivre",
-              "minimum": "Non publié",
-              "analyzed": "Non publié",
-              "exceedances": null,
-              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
-            },
-            {
-              "parameter": "Turbidité",
-              "minimum": "Non publié",
-              "analyzed": "Non publié",
-              "exceedances": 0,
-              "note": "Moyenne 0,19 UTN; maximum 0,39 UTN"
-            },
-            {
-              "parameter": "Trihalométhanes totaux",
-              "minimum": "Non publié",
-              "analyzed": "Non publié",
-              "exceedances": null,
-              "note": "Moyenne annuelle 55,58 µg/L; maximum individuel 73,00 µg/L; nombre de dépassements réglementaires non publié"
-            }
-          ],
-          "events": []
-        },
-        {
           "id": "dollard-des-ormeaux-pointe-claire-2024",
           "network": "Dollard-des-Ormeaux — alimentation Pointe-Claire",
           "year": "2024",
           "installation": "X2146082",
           "population": "3 490 (répertoire provincial, année de référence non précisée)",
-          "period": "Année 2024",
+          "period": "Archive · Année 2024",
           "publication": "2025 (date exacte non indiquée)",
           "responsible": "Ville de Montréal — Division de l’expertise technique",
           "file": "2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
@@ -6242,7 +6098,69 @@
               "note": "Moyenne annuelle 63,25 µg/L; maximum individuel 76,60 µg/L; total des dépassements sur quatre trimestres glissants non publié"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
+        },
+        {
+          "id": "dollard-des-ormeaux-pierrefonds-2023",
+          "network": "Dollard-des-Ormeaux — alimentation Pierrefonds",
+          "year": "2023",
+          "installation": "X0008973",
+          "population": "46 801 (répertoire provincial, non daté 2023)",
+          "period": "Archive · Année 2023",
+          "publication": "2024 (date exacte non indiquée)",
+          "responsible": "Ville de Montréal — Division de l’expertise technique",
+          "file": "2023_Rapport_annuel_Pierrefonds_Dollard-Des-Ormeaux_Sainte-Anne-de-Bellevue_et_Senneville.pdf",
+          "url": "https://ville.ddo.qc.ca/wp-content/uploads/2024/03/2023_Rapport_annuel_Pierrefonds_Dollard-Des-Ormeaux_Sainte-Anne-de-Bellevue_et_Senneville.pdf",
+          "exceedances": null,
+          "thm": "55,58 µg/L",
+          "providerNote": "Sommaire annuel officiel, pas le bilan réglementaire détaillé. Les nombres de prélèvements et de dépassements ne sont pas publiés; le total est inconnu. Les résultats de plomb et de cuivre de l’usine ne sont pas assimilés aux analyses résidentielles de ce réseau. Données historiques, non représentatives de la situation actuelle; tableaux locaux vérifiés visuellement. ",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "99,30 % d’absence en moyenne annuelle; conformité mensuelle non déterminable"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": 0,
+              "note": "100 % d’absence selon le sommaire"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Résultats résidentiels locaux non publiés dans ce sommaire"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": 0,
+              "note": "Moyenne 0,19 UTN; maximum 0,39 UTN"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Moyenne annuelle 55,58 µg/L; maximum individuel 73,00 µg/L; nombre de dépassements réglementaires non publié"
+            }
+          ],
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -6489,45 +6407,45 @@
       },
       "reports": [
         {
-          "id": "saint-eustache-2024",
+          "id": "saint-eustache-2025",
           "network": "Usine de production d’eau potable",
-          "year": "2024",
+          "year": "2025",
           "installation": "113 844 430 701",
-          "population": "46 506",
-          "period": "1er janv. – 31 déc. 2024",
-          "publication": "6 janv. 2025",
-          "responsible": "Ville de Saint-Eustache",
-          "file": "bilan-annuel-qualite-de-leau-potable-2024-signe.pdf",
-          "url": "https://www.saint-eustache.ca/storage/app/media/services-aux-citoyens/eaux-et-arrosage/qualite-de-leau/bilan-annuel-qualite-de-leau-potable-2024-signe.pdf",
-          "exceedances": 2,
-          "thm": "38,1 µg/L",
-          "providerNote": "Deux dépassements de plomb ont été observés. Les citoyens ont été joints et les seconds prélèvements aux deux adresses étaient conformes. La campagne plomb est doublée en 2025 et 2026.",
+          "population": "47 499",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "7 janvier 2026",
+          "responsible": "Yanick Fortier",
+          "file": "bilan-annuel-qualite-eau-potable-2025.pdf",
+          "url": "https://www.saint-eustache.ca/storage/app/media/services-aux-citoyens/eaux-et-arrosage/qualite-de-leau/bilan-annuel-qualite-eau-potable-2025.pdf",
+          "exceedances": 3,
+          "thm": "34,2 µg/L",
+          "providerNote": "Les trois résultats de plomb concernent deux lieux de prélèvement. Deux résultats proviennent de la même adresse.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
-              "minimum": "552",
-              "analyzed": "555",
+              "minimum": "564",
+              "analyzed": "571",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "552",
-              "analyzed": "555",
+              "minimum": "564",
+              "analyzed": "571",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Plomb",
-              "minimum": "20",
-              "analyzed": "29",
-              "exceedances": 2,
-              "note": "Norme : 0,005 mg/L"
+              "minimum": "40",
+              "analyzed": "42",
+              "exceedances": 3,
+              "note": "Seuil du bilan : 0,005 mg/L"
             },
             {
               "parameter": "Cuivre",
-              "minimum": "20",
-              "analyzed": "29",
+              "minimum": "40",
+              "analyzed": "40",
               "exceedances": 0,
               "note": "—"
             },
@@ -6543,25 +6461,33 @@
               "minimum": "16",
               "analyzed": "16",
               "exceedances": 0,
-              "note": "Moy. 38,1 µg/L · norme 80 µg/L"
+              "note": "Moyenne de 34,2 µg/L"
             }
           ],
           "events": [
             {
-              "date": "29 août 2024",
+              "date": "2 juillet 2025",
               "parameter": "Plomb",
-              "place": "80, rue Chayer",
+              "place": "36e Avenue",
               "standard": "0,005 mg/L",
-              "result": "0,0069 mg/L",
-              "action": "Citoyen appelé; second prélèvement 4 × 1 L conforme."
+              "result": "0,0578 mg/L",
+              "action": "Résident contacté et second prélèvement."
             },
             {
-              "date": "5 sept. 2024",
+              "date": "8 juillet 2025",
               "parameter": "Plomb",
-              "place": "126, 55e Avenue",
+              "place": "42e Avenue",
               "standard": "0,005 mg/L",
-              "result": "0,0122 mg/L",
-              "action": "Citoyen appelé; second prélèvement 4 × 1 L conforme."
+              "result": "0,0066 mg/L",
+              "action": "Résident contacté et second prélèvement."
+            },
+            {
+              "date": "29 juillet 2025",
+              "parameter": "Plomb",
+              "place": "36e Avenue",
+              "standard": "0,005 mg/L",
+              "result": "0,0840 mg/L",
+              "action": "Conseils sur la plomberie intérieure transmis au résident."
             }
           ]
         }
@@ -6570,7 +6496,7 @@
         {
           "distribution": "113 844 430 701",
           "name": "Usine de production d’eau potable",
-          "sourceReport": "saint-eustache-2024"
+          "sourceReport": "saint-eustache-2025"
         }
       ],
       "location": {
@@ -6583,39 +6509,9 @@
       },
       "populationRank": 26,
       "municipalPopulation": 47448,
-      "municipalityCode": "72005"
-    },
-    {
-      "id": "salaberry-de-valleyfield",
-      "name": "Salaberry-de-Valleyfield",
-      "region": "Montérégie",
-      "map": {
-        "x": 279.7,
-        "y": 511.6
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0008094",
-          "name": "Valleyfield",
-          "production": "X0008095",
-          "source": "Fleuve Saint-Laurent",
-          "populationDirectory": 34772
-        }
-      ],
-      "coverageUrl": "https://www.ville.valleyfield.qc.ca/usine-de-filtration",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
-      "location": {
-        "latitude": 45.25,
-        "longitude": -74.13333,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Commission de toponymie du Québec",
-        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=377717"
-      },
-      "populationRank": 27,
-      "municipalPopulation": 47098,
-      "municipalityCode": "70052"
+      "municipalityCode": "72005",
+      "coverageUrl": "https://www.saint-eustache.ca/storage/app/media/services-aux-citoyens/eaux-et-arrosage/qualite-de-leau/bilan-annuel-qualite-eau-potable-2025.pdf",
+      "coverageNote": "Bilan 2025 vérifié le 14 décembre 2026."
     },
     {
       "id": "vaudreuil-dorion",
@@ -7479,7 +7375,7 @@
           "year": "2024",
           "installation": "X2109411",
           "population": "41 726",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "8 avril 2025",
           "responsible": "Ville de Boucherville",
           "file": "Bilan_eau_potable_2024.pdf",
@@ -7540,7 +7436,10 @@
               "result": "Présence",
               "action": "Non indiquée dans le tableau."
             }
-          ]
+          ],
+          "newerReportNotice": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2024 tant que le nouveau document n’a pas été vérifié.",
+          "newerReportUrl": "https://www.boucherville.ca/medias-publications/publications/bilan-annuel-de-la-qualite-de-leau-potable-pour-la-periode-du-1er-janvier-au-31-decembre-2025/",
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -7582,7 +7481,7 @@
           "year": "2024",
           "installation": "X2084741",
           "population": "37 833",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "27 mars 2024 (date imprimée; signature 26 mars 2025)",
           "responsible": "Ville de Côte-Saint-Luc",
           "file": "BilanAnnuelQEP_2024.pdf",
@@ -7659,7 +7558,8 @@
               "result": "1 UFC/100 mL (présence, non-dépassement)",
               "action": "Rinçage des conduites et reprises sans détection; présence signalée aux autorités."
             }
-          ]
+          ],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -8352,38 +8252,6 @@
       "municipalityCode": "89008"
     },
     {
-      "id": "saint-constant",
-      "name": "Saint-Constant",
-      "region": "Montérégie",
-      "map": {
-        "x": 292.4,
-        "y": 518.8
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0009093",
-          "name": "Saint-Constant",
-          "production": "X0008160",
-          "source": "Fleuve Saint-Laurent",
-          "populationDirectory": 26000
-        }
-      ],
-      "coverageUrl": "https://saint-constant.ca/fr/actualites/tests-d-eau-potable-certains-citoyens-seront-contactes-par-la-ville",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
-      "location": {
-        "latitude": 45.37162,
-        "longitude": -73.57098,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Commission de toponymie du Québec",
-        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=55854"
-      },
-      "populationRank": 36,
-      "municipalPopulation": 32108,
-      "municipalityCode": "67035"
-    },
-    {
       "id": "chambly",
       "name": "Chambly",
       "region": "Montérégie",
@@ -8576,44 +8444,135 @@
       },
       "reports": [
         {
-          "id": "alma-2024",
+          "id": "alma-2025",
           "network": "Usine de filtration d’Alma",
-          "year": "2024",
+          "year": "2025",
           "installation": "151978820701",
           "population": "30 831",
-          "period": "1er janv. – 31 déc. 2024",
-          "publication": "31 mars 2025",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
           "responsible": "Ville d’Alma",
-          "file": "Bilan-eau-potable-2024.pdf",
-          "url": "https://www.ville.alma.qc.ca/wp-content/uploads/2025/03/Bilan-eau-potable-2024.pdf",
-          "exceedances": 2,
-          "thm": "Moyenne annuelle non publiée",
-          "providerNote": "Le bilan 2024 est le plus récent document public repéré. Il compte une occasion pour E. coli et une mesure individuelle de THM au-dessus de 80 µg/L; pour les THM, le rapport précise que la norme annuelle demeure respectée.",
+          "file": "Classeur1-003.pdf",
+          "url": "https://www.ville.alma.qc.ca/wp-content/uploads/2026/09/Classeur1-003.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Le bilan porte sur 2025. La date de signature inscrite au document précède la fin de la période.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
               "minimum": "384",
-              "analyzed": "409",
+              "analyzed": "390",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Coliformes fécaux / E. coli",
               "minimum": "384",
-              "analyzed": "409",
-              "exceedances": 1,
-              "note": "1 résultat positif; retour à la conformité après avis d’ébullition"
+              "analyzed": "390",
+              "exceedances": 0,
+              "note": "—"
             },
             {
               "parameter": "Plomb",
               "minimum": "20",
-              "analyzed": "20",
+              "analyzed": "22",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Cuivre",
               "minimum": "20",
+              "analyzed": "22",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "18",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "151978820701",
+          "name": "Usine de filtration d’Alma",
+          "sourceReport": "alma-2025"
+        }
+      ],
+      "location": {
+        "latitude": 48.549702,
+        "longitude": -71.653425,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search"
+      },
+      "populationRank": 39,
+      "municipalPopulation": 30734,
+      "municipalityCode": "93042",
+      "coverageUrl": "https://www.ville.alma.qc.ca/wp-content/uploads/2026/09/Classeur1-003.pdf",
+      "coverageNote": "Bilan 2025 vérifié le 14 décembre 2026."
+    },
+    {
+      "id": "magog",
+      "name": "Magog",
+      "region": "Estrie",
+      "map": {
+        "x": 333.5,
+        "y": 527.2
+      },
+      "reports": [
+        {
+          "id": "magog-2025",
+          "network": "Usine d’eau potable de Magog",
+          "year": "2025",
+          "installation": "X000895",
+          "population": "31 647",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 janvier 2026",
+          "responsible": "Myriène Benoît",
+          "file": "2025-Bilan-annuel-eau-potable-Magog.pdf",
+          "url": "https://www.ville.magog.qc.ca/wp-content/uploads/2023/04/2025-Bilan-annuel-eau-potable-Magog.pdf",
+          "exceedances": 2,
+          "thm": "Non indiquée",
+          "providerNote": "Deux décomptes microbiologiques, un seul incident décrit. Le tableau indique aussi 1 pour le sélénium et 1 pour l’uranium, mais la section des précisions ne signale aucun dépassement inorganique. Ces deux valeurs contradictoires sont exclues du décompte présenté, en attente de clarification.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "372",
+              "analyzed": "372",
+              "exceedances": 1,
+              "note": "Une occurrence au tableau"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "272",
+              "analyzed": "372",
+              "exceedances": 1,
+              "note": "Minimum reproduit tel que publié"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non précisé",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non précisé",
               "analyzed": "20",
               "exceedances": 0,
               "note": "—"
@@ -8629,124 +8588,28 @@
               "parameter": "Trihalométhanes totaux",
               "minimum": "16",
               "analyzed": "16",
-              "exceedances": 1,
-              "note": "1 valeur individuelle à 92,6 µg/L; norme annuelle indiquée comme respectée"
+              "exceedances": 0,
+              "note": "—"
             }
           ],
           "events": [
             {
-              "date": "31 juillet 2024",
+              "date": "28 juillet 2025",
               "parameter": "E. coli",
-              "place": "Station des Agates",
+              "place": "Entrée du réservoir d’Omerville",
               "standard": "Absence",
-              "result": "1 UFC/100 mL",
-              "action": "Avis d’ébullition, augmentation de la chloration et campagne d’échantillonnage; retour à la normale confirmé."
-            },
-            {
-              "date": "21 février 2024",
-              "parameter": "Trihalométhanes totaux",
-              "place": "Centre communautaire",
-              "standard": "80 µg/L (moyenne annuelle)",
-              "result": "92,6 µg/L (valeur individuelle)",
-              "action": "Aucune mesure corrective indiquée, puisque le bilan précise que la norme annuelle était respectée."
-            }
-          ]
-        }
-      ],
-      "systems": [
-        {
-          "distribution": "151978820701",
-          "name": "Usine de filtration d’Alma",
-          "sourceReport": "alma-2024"
-        }
-      ],
-      "location": {
-        "latitude": 48.549702,
-        "longitude": -71.653425,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
-        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search"
-      },
-      "populationRank": 39,
-      "municipalPopulation": 30734,
-      "municipalityCode": "93042"
-    },
-    {
-      "id": "magog",
-      "name": "Magog",
-      "region": "Estrie",
-      "map": {
-        "x": 333.5,
-        "y": 527.2
-      },
-      "reports": [
-        {
-          "id": "magog-2024",
-          "network": "Usine d’eau potable de Magog",
-          "year": "2024",
-          "installation": "X000895",
-          "population": "30 825",
-          "period": "1er janv. – 31 déc. 2024",
-          "publication": "16 janv. 2025",
-          "responsible": "Ville de Magog",
-          "file": "2024-Bilan-annuel-eau-potable-Magog.pdf",
-          "url": "https://www.ville.magog.qc.ca/wp-content/uploads/2025/01/2024-Bilan-annuel-eau-potable-Magog.pdf",
-          "exceedances": 1,
-          "thm": "Moyenne annuelle non publiée",
-          "providerNote": "Le bilan 2024 est le plus récent document public repéré. Le tableau compte une occasion pour le cuivre, mais la case « Aucun dépassement de norme » est cochée et aucun événement détaillé n’est fourni; le décompte du tableau est conservé.",
-          "rows": [
-            {
-              "parameter": "Coliformes totaux",
-              "minimum": "372",
-              "analyzed": "372",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "372",
-              "analyzed": "372",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Plomb",
-              "minimum": "20",
-              "analyzed": "20",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Cuivre",
-              "minimum": "20",
-              "analyzed": "20",
-              "exceedances": 1,
-              "note": "1 occasion comptée dans le tableau; aucun détail publié"
-            },
-            {
-              "parameter": "Turbidité",
-              "minimum": "12",
-              "analyzed": "12",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Trihalométhanes totaux",
-              "minimum": "12",
-              "analyzed": "12",
-              "exceedances": 0,
-              "note": "Moyenne annuelle non indiquée"
+              "result": "Présence",
+              "action": "Avis d’ébullition du 28 juillet au 1er août 2025 selon le bilan."
             }
           ],
-          "events": []
+          "countScope": "Décomptes microbiologiques uniquement. Deux paramètres inorganiques présentent des données contradictoires."
         }
       ],
       "systems": [
         {
           "distribution": "X000895",
           "name": "Usine d’eau potable de Magog",
-          "sourceReport": "magog-2024"
+          "sourceReport": "magog-2025"
         }
       ],
       "location": {
@@ -8759,7 +8622,9 @@
       },
       "populationRank": 40,
       "municipalPopulation": 30644,
-      "municipalityCode": "45072"
+      "municipalityCode": "45072",
+      "coverageUrl": "https://www.ville.magog.qc.ca/wp-content/uploads/2023/04/2025-Bilan-annuel-eau-potable-Magog.pdf",
+      "coverageNote": "Bilan 2025 vérifié le 14 décembre 2026."
     },
     {
       "id": "boisbriand",
@@ -9049,14 +8914,14 @@
           "year": "2023",
           "installation": "X2091340",
           "population": "Plus de 20",
-          "period": "1er janv. – 31 déc. 2023",
+          "period": "Archive · 1er janv. – 31 déc. 2023",
           "publication": "30 janvier 2024",
           "responsible": "Ville de Thetford Mines",
           "file": "Bilan-2023-Qualite-de-leau-potable.pdf",
           "url": "https://www.villethetford.ca/wp-content/uploads/2024/01/Bilan-2023-Qualite-de-leau-potable.pdf",
           "exceedances": 0,
           "thm": "Non applicable",
-          "providerNote": "Bilan historique 2023; réseau non chloré.",
+          "providerNote": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2023 tant que le nouveau document n’a pas été vérifié. Bilan historique 2023; réseau non chloré.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
@@ -9101,7 +8966,10 @@
               "note": "Réseau non chloré selon le bilan"
             }
           ],
-          "events": []
+          "events": [],
+          "newerReportNotice": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2023 tant que le nouveau document n’a pas été vérifié.",
+          "newerReportUrl": "https://www.villethetford.ca/environnement/eau-potable/",
+          "isHistorical": true
         },
         {
           "id": "thetford-mines-black-lake-2023",
@@ -9109,14 +8977,14 @@
           "year": "2023",
           "installation": "X0008215",
           "population": "4 370",
-          "period": "1er janv. – 31 déc. 2023",
+          "period": "Archive · 1er janv. – 31 déc. 2023",
           "publication": "30 janvier 2024",
           "responsible": "Ville de Thetford Mines",
           "file": "Bilan-2023-Qualite-de-leau-potable.pdf",
           "url": "https://www.villethetford.ca/wp-content/uploads/2024/01/Bilan-2023-Qualite-de-leau-potable.pdf",
           "exceedances": 0,
           "thm": "5,3 µg/L",
-          "providerNote": "Bilan historique 2023.",
+          "providerNote": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2023 tant que le nouveau document n’a pas été vérifié. Bilan historique 2023.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
@@ -9161,7 +9029,10 @@
               "note": "Moy. 5,3 µg/L · norme annuelle 80 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "newerReportNotice": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2023 tant que le nouveau document n’a pas été vérifié.",
+          "newerReportUrl": "https://www.villethetford.ca/environnement/eau-potable/",
+          "isHistorical": true
         },
         {
           "id": "thetford-mines-principal-2023",
@@ -9169,14 +9040,14 @@
           "year": "2023",
           "installation": "X0010785",
           "population": "21 947",
-          "period": "1er janv. – 31 déc. 2023",
+          "period": "Archive · 1er janv. – 31 déc. 2023",
           "publication": "30 janvier 2024",
           "responsible": "Ville de Thetford Mines",
           "file": "Bilan-2023-Qualite-de-leau-potable.pdf",
           "url": "https://www.villethetford.ca/wp-content/uploads/2024/01/Bilan-2023-Qualite-de-leau-potable.pdf",
           "exceedances": 2,
           "thm": "77,38 µg/L",
-          "providerNote": "Bilan historique 2023. Deux présences de coliformes à 1/100 mL sont consignées dans le compteur de dépassements du bilan, malgré la norme individuelle de 10/100 mL. Chiffres conservés tels que publiés.",
+          "providerNote": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2023 tant que le nouveau document n’a pas été vérifié. Bilan historique 2023. Deux présences de coliformes à 1/100 mL sont consignées dans le compteur de dépassements du bilan, malgré la norme individuelle de 10/100 mL. Chiffres conservés tels que publiés.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
@@ -9238,7 +9109,10 @@
               "result": "1/100 mL",
               "action": "Rinçage."
             }
-          ]
+          ],
+          "newerReportNotice": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2023 tant que le nouveau document n’a pas été vérifié.",
+          "newerReportUrl": "https://www.villethetford.ca/environnement/eau-potable/",
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -9385,7 +9259,7 @@
           "year": "2024",
           "installation": "X1402344",
           "population": "6 555",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "18 févr. 2025",
           "responsible": "Ville de Saint-Lin–Laurentides",
           "file": "Bilan-annuel-qualite-eau-potable-St-Lin-Laurentides-reseau-municipal-2024.pdf",
@@ -9446,7 +9320,8 @@
               "result": "1,76 mg/L",
               "action": "Non-conformité émise le 3 octobre et levée le 20 novembre 2024 après des résultats conformes les 5 et 6 novembre. MELCCFP et DSP avisés; situation limitée à cette adresse."
             }
-          ]
+          ],
+          "isHistorical": true
         },
         {
           "id": "saint-lin-laurentides-domaine-des-reves-2024",
@@ -9454,7 +9329,7 @@
           "year": "2024",
           "installation": "X1402521",
           "population": "60",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "19 févr. 2025",
           "responsible": "Ville de Saint-Lin–Laurentides",
           "file": "Bilan-annuel-qualite-eau-potable-St-Lin-Laurentides-Domaine-des-Rêves-2024.pdf",
@@ -9579,7 +9454,8 @@
               "result": "13 UTN",
               "action": "Avis d’ébullition préventif en vigueur durant toute l’année en raison de la mauvaise qualité de l’eau; étude de raccordement au réseau municipal en cours."
             }
-          ]
+          ],
+          "isHistorical": true
         },
         {
           "id": "saint-lin-laurentides-eden-1-2024",
@@ -9587,7 +9463,7 @@
           "year": "2024",
           "installation": "X2062828",
           "population": "80",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "19 févr. 2025",
           "responsible": "Ville de Saint-Lin–Laurentides",
           "file": "Bilan-annuel-qualite-eau-potable-St-Lin-Laurentides-Eden-1-2024.pdf",
@@ -9639,7 +9515,8 @@
               "note": "Réseau non chloré; exigence non applicable"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "saint-lin-laurentides-eden-2-2024",
@@ -9647,7 +9524,7 @@
           "year": "2024",
           "installation": "X2062956",
           "population": "80",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "19 févr. 2025",
           "responsible": "Ville de Saint-Lin–Laurentides",
           "file": "Bilan-annuel-qualite-eau-potable-St-Lin-Laurentides-Eden-2-2024.pdf",
@@ -9699,7 +9576,8 @@
               "note": "Réseau non chloré; exigence non applicable"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "saint-lin-laurentides-eden-3-2024",
@@ -9707,7 +9585,7 @@
           "year": "2024",
           "installation": "X2095588",
           "population": "80",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "19 févr. 2025",
           "responsible": "Ville de Saint-Lin–Laurentides",
           "file": "Bilan-annuel-qualite-eau-potable-St-Lin-Laurentides-Eden-3-2024.pdf",
@@ -9759,7 +9637,8 @@
               "note": "Réseau non chloré; exigence non applicable"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "saint-lin-laurentides-eden-4-2024",
@@ -9767,7 +9646,7 @@
           "year": "2024",
           "installation": "X2095590",
           "population": "80",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "19 févr. 2025",
           "responsible": "Ville de Saint-Lin–Laurentides",
           "file": "Bilan-annuel-qualite-eau-potable-St-Lin-Laurentides-Eden-4-20242024.pdf",
@@ -9819,7 +9698,8 @@
               "note": "Réseau non chloré; exigence non applicable"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "location": {
@@ -10488,44 +10368,44 @@
       },
       "reports": [
         {
-          "id": "saint-lambert-2024",
-          "network": "Système de distribution d’eau potable de Saint-Lambert",
-          "year": "2024",
+          "id": "saint-lambert-2025",
+          "network": "Saint-Lambert",
+          "year": "2025",
           "installation": "X0008135",
-          "population": "22 789",
-          "period": "1er janv. – 31 déc. 2024",
-          "publication": "3 février 2025",
+          "population": "23 270",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "6 mars 2026",
           "responsible": "Ville de Saint-Lambert",
-          "file": "bilan_annuel_qualite_eau_potable_2024-_st-lambert.pdf",
-          "url": "https://www.saint-lambert.ca/files/upload/bilan_annuel_qualite_eau_potable_2024-_st-lambert.pdf",
+          "file": "SLB-Bilan-RQEP-annuel-2025.pdf",
+          "url": "https://www.saint-lambert.ca/wp-content/uploads/2026/03/SLB-Bilan-RQEP-annuel-2025.pdf",
           "exceedances": 0,
-          "thm": "29,5 µg/L",
-          "providerNote": "Aucun dépassement des six paramètres principaux. Le tableau des événements mentionne toutefois des bactéries atypiques >200 UFC/100 mL le 8 octobre, avec reprise d’échantillons. Le rapport 2025 est inaccessible lors de cette vérification. Les résultats 2024 proviennent du texte structuré du PDF officiel; capture visuelle indisponible. Population du répertoire provincial : 21 598.",
+          "thm": "17,38 µg/L",
+          "providerNote": "Le bilan rapporte 40 analyses de plomb et 40 de cuivre pour le réseau de Saint-Lambert.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
-              "minimum": "312",
-              "analyzed": "352",
+              "minimum": "288",
+              "analyzed": "348",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "312",
-              "analyzed": "352",
+              "minimum": "288",
+              "analyzed": "348",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Plomb",
-              "minimum": "40",
+              "minimum": "20",
               "analyzed": "40",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Cuivre",
-              "minimum": "40",
+              "minimum": "20",
               "analyzed": "40",
               "exceedances": 0,
               "note": "—"
@@ -10542,19 +10422,10 @@
               "minimum": "16",
               "analyzed": "16",
               "exceedances": 0,
-              "note": "Moyenne annuelle 29,5 µg/L; norme 80 µg/L"
+              "note": "Moyenne de 17,38 µg/L"
             }
           ],
-          "events": [
-            {
-              "parameter": "Bactéries atypiques",
-              "date": "8 octobre 2024",
-              "place": "avenue Victoria",
-              "standard": "200 UFC/100 mL",
-              "result": ">200 UFC/100 mL",
-              "action": "Reprise d’échantillons (selon le bilan)."
-            }
-          ]
+          "events": []
         }
       ],
       "systems": [
@@ -10564,10 +10435,10 @@
           "production": "X0008136",
           "source": "Fleuve Saint-Laurent",
           "supplier": "Station Le Royer (Longueuil)",
-          "sourceReport": "saint-lambert-2024"
+          "sourceReport": "saint-lambert-2025"
         }
       ],
-      "coverageNote": "Bilan 2025 identifié mais inaccessible; dernier bilan analysable : 2024. Repère schématique approximatif.",
+      "coverageNote": "Bilan 2025 vérifié le 14 décembre 2026.",
       "location": {
         "latitude": 45.50158,
         "longitude": -73.51311,
@@ -10578,7 +10449,8 @@
       },
       "populationRank": 51,
       "municipalPopulation": 23472,
-      "municipalityCode": "58012"
+      "municipalityCode": "58012",
+      "coverageUrl": "https://www.saint-lambert.ca/wp-content/uploads/2026/03/SLB-Bilan-RQEP-annuel-2025.pdf"
     },
     {
       "id": "saint-lazare",
@@ -10590,45 +10462,45 @@
       },
       "reports": [
         {
-          "id": "saint-lazare-ste-angelique-2022",
-          "network": "Sainte-Angélique",
-          "year": "2022",
-          "installation": "X0009413",
-          "population": "17 850",
-          "period": "1er janv. – 31 déc. 2022",
-          "publication": "Mars 2023",
-          "responsible": "Ville de Saint-Lazare",
-          "file": "bilan-annuel-2022-St-Angélique.pdf",
-          "url": "https://contenu.maruche.ca/Fichiers/228290ed-49b5-4dff-af87-e59de42eefd0/Sites/22d38d6f-ef7d-ec11-81d5-00155d000708/Documents/Etudes/bilan-annuel-2022-St-Ang%C3%A9lique.pdf",
+          "id": "saint-lazare-saddlebrook-2025",
+          "network": "Saddlebrook",
+          "year": "2025",
+          "installation": "X0009412",
+          "population": "3 587",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Février 2026",
+          "responsible": "Hervé Rivet",
+          "file": "bilan-annuel-2025-Saddlebrook.pdf",
+          "url": "https://contenu.maruche.ca/Fichiers/228290ed-49b5-4dff-af87-e59de42eefd0/Sites/22d38d6f-ef7d-ec11-81d5-00155d000708/Documents/bilan-annuel-2025-Saddlebrook.pdf",
           "exceedances": 0,
           "thm": "Non indiquée",
-          "providerNote": "Bilan historique uniquement, aucun bilan récent vérifié pour ce réseau. Aucun dépassement déclaré dans les paramètres mesurés, mais zéro analyse de plomb sur dix requises. La population du répertoire provincial est de 10 500, différente de celle du bilan. Tableau des métaux vérifié visuellement.",
+          "providerNote": "Les résultats concernent le secteur Saddlebrook uniquement. La population indiquée est celle du bilan.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
-              "minimum": "192",
-              "analyzed": "218",
+              "minimum": "96",
+              "analyzed": "99",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "192",
-              "analyzed": "218",
+              "minimum": "96",
+              "analyzed": "99",
               "exceedances": 0,
               "note": "—"
             },
             {
               "parameter": "Plomb",
-              "minimum": "10",
-              "analyzed": "0",
+              "minimum": "5",
+              "analyzed": "5",
               "exceedances": 0,
-              "note": "Aucune analyse; conformité non démontrée"
+              "note": "—"
             },
             {
               "parameter": "Cuivre",
-              "minimum": "10",
-              "analyzed": "10",
+              "minimum": "5",
+              "analyzed": "5",
               "exceedances": 0,
               "note": "—"
             },
@@ -10641,10 +10513,70 @@
             },
             {
               "parameter": "Trihalométhanes totaux",
-              "minimum": "16",
-              "analyzed": "16",
+              "minimum": "4",
+              "analyzed": "4",
               "exceedances": 0,
-              "note": "Moyenne non publiée"
+              "note": "—"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-lazare-saint-louis-2025",
+          "network": "Saint-Louis",
+          "year": "2025",
+          "installation": "X0009414",
+          "population": "3 587",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "Février 2026",
+          "responsible": "Hervé Rivet",
+          "file": "bilan-annuel-2025-St-Louis.pdf",
+          "url": "https://contenu.maruche.ca/Fichiers/228290ed-49b5-4dff-af87-e59de42eefd0/Sites/22d38d6f-ef7d-ec11-81d5-00155d000708/Documents/bilan-annuel-2025-St-Louis.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Les résultats concernent le secteur Saint-Louis uniquement. La population indiquée est celle du bilan.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "40",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "40",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "—"
             }
           ],
           "events": []
@@ -10655,7 +10587,7 @@
           "year": "2024",
           "installation": "X0009939",
           "population": "275–300 (estimation)",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "Avril 2025",
           "responsible": "Ville de Saint-Lazare",
           "file": "Bilan annuel 2024 de la qualité eau potable réseau Green Maple Hill.pdf",
@@ -10740,7 +10672,69 @@
               "result": "1 (unité non précisée)",
               "action": "Aucune mesure renseignée (N/A)."
             }
-          ]
+          ],
+          "isHistorical": true
+        },
+        {
+          "id": "saint-lazare-ste-angelique-2024",
+          "network": "Sainte-Angélique",
+          "year": "2024",
+          "installation": "X0009413",
+          "population": "17 850",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
+          "publication": "Avril 2025",
+          "responsible": "Hervé Rivet",
+          "file": "Bilan annuel 2024 de la qualité eau potable réseau Sainte-Angélique.pdf",
+          "url": "https://contenu.maruche.ca/Fichiers/228290ed-49b5-4dff-af87-e59de42eefd0/Sites/22d38d6f-ef7d-ec11-81d5-00155d000708/Documents/Bilan%20annuel%202024%20de%20la%20qualit%C3%A9%20eau%20potable%20r%C3%A9seau%20Sainte-Ang%C3%A9lique.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Le bilan couvre 2024. Aucun échantillon de plomb analysé malgré un minimum indiqué de dix. Les résultats ne permettent pas de conclure pour le plomb.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "192",
+              "analyzed": "214",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "192",
+              "analyzed": "214",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "0",
+              "exceedances": null,
+              "note": "Aucun échantillon analysé"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -10749,7 +10743,7 @@
           "name": "Sainte-Angélique",
           "production": "X0009417",
           "source": "Puits tubulaire et autre source souterraine",
-          "sourceReport": "saint-lazare-ste-angelique-2022"
+          "sourceReport": "saint-lazare-ste-angelique-2024"
         },
         {
           "distribution": "X0009939",
@@ -10762,16 +10756,18 @@
           "distribution": "X0009412",
           "name": "Saddlebrook",
           "production": "X0009416",
-          "source": "Puits tubulaire et autre source souterraine"
+          "source": "Puits tubulaire et autre source souterraine",
+          "sourceReport": "saint-lazare-saddlebrook-2025"
         },
         {
           "distribution": "X0009414",
           "name": "Saint-Louis",
           "production": "X0009415",
-          "source": "Autre source souterraine"
+          "source": "Autre source souterraine",
+          "sourceReport": "saint-lazare-saint-louis-2025"
         }
       ],
-      "coverageNote": "Couverture partielle : données historiques pour Sainte-Angélique et Green Maple Hill; aucun bilan vérifié pour Saddlebrook et Saint-Louis. Les résultats ne représentent pas l’ensemble de la ville. Repère schématique approximatif.",
+      "coverageNote": "Saint-Louis et Saddlebrook sont documentés pour 2025. Sainte-Angélique et Green Maple Hill sont documentés pour 2024.",
       "coverageUrl": "https://www.ville.saint-lazare.qc.ca/",
       "location": {
         "latitude": 45.399369,
@@ -10800,7 +10796,7 @@
           "year": "2024",
           "installation": "X0008092",
           "population": "21 775 (décret 2023)",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "7 février 2025",
           "responsible": "Ville de Mont-Royal",
           "file": "2024-bilan-annuel-de-la-qualite-de-leau-potable-ville-mont-royal-4.pdf",
@@ -10869,7 +10865,8 @@
               "result": "Présence",
               "action": "Chlore conforme et reprise négative."
             }
-          ]
+          ],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -11387,7 +11384,7 @@
           "year": "2024",
           "installation": "X0008221",
           "population": "22 917",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "15 février 2025 (signature : 25 mars 2025)",
           "responsible": "Ville de Rivière-du-Loup",
           "file": "Bilan-annuel_eau_potable_RQEP_2024_.pdf",
@@ -11544,7 +11541,10 @@
               "result": "4 présences, valeurs 1 à 2",
               "action": "Avis préventif; 20 échantillons conformes les 11 et 12 septembre, chaque jour; levée le 12 septembre."
             }
-          ]
+          ],
+          "newerReportNotice": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2024 tant que le nouveau document n’a pas été vérifié.",
+          "newerReportUrl": "https://villerdl.ca/fr/services/services-aux-citoyens/eau-2",
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -11784,38 +11784,6 @@
       "municipalityCode": "96020"
     },
     {
-      "id": "westmount",
-      "name": "Westmount",
-      "region": "Montréal",
-      "map": {
-        "x": 290.1,
-        "y": 512
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X2084745",
-          "name": "Westmount",
-          "production": "X0008086 / X0008085",
-          "source": "Fleuve Saint-Laurent",
-          "populationDirectory": 20687
-        }
-      ],
-      "coverageUrl": "https://westmount.org/fr/services/services-municipaux/gestion-de-leau",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement. Bilan de Montréal non attribué au réseau local lors de cette recherche. Aucun résultat local imputé.",
-      "location": {
-        "latitude": 45.4855,
-        "longitude": -73.59675,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Commission de toponymie du Québec",
-        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=388474"
-      },
-      "populationRank": 61,
-      "municipalPopulation": 20369,
-      "municipalityCode": "66032"
-    },
-    {
       "id": "kirkland",
       "name": "Kirkland",
       "region": "Montréal",
@@ -12018,7 +11986,7 @@
           "year": "2024",
           "installation": "X0008781",
           "population": "2 602",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "21 février 2025",
           "responsible": "Municipalité de Sainte-Sophie",
           "file": "bilan-annuel-qualite-eau-potable-ste-sophie-reseau-municipal-2024-1.pdf",
@@ -12070,7 +12038,8 @@
               "note": "Moyenne 31,7 µg/L · norme annuelle 80 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "sainte-sophie-pineault-2024",
@@ -12078,7 +12047,7 @@
           "year": "2024",
           "installation": "X0010603",
           "population": "128",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "20 février 2025",
           "responsible": "Municipalité de Sainte-Sophie",
           "file": "Bilan annuel qualité eau potable - Domaine Pineault 2024.pdf",
@@ -12130,7 +12099,8 @@
               "note": "Moyenne 12,1 µg/L · norme annuelle 80 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -12180,7 +12150,7 @@
           "year": "2024",
           "installation": "X0008948",
           "population": "19 423 (répertoire provincial, année de référence non précisée)",
-          "period": "Année 2024",
+          "period": "Archive · Année 2024",
           "publication": "2025 (date exacte non indiquée)",
           "responsible": "Ville de Montréal — Division de l’expertise technique",
           "file": "2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
@@ -12232,7 +12202,8 @@
               "note": "Moyenne annuelle 62,20 µg/L; maximum individuel 74,20 µg/L; total des dépassements sur quatre trimestres glissants non publié"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -12260,99 +12231,6 @@
       "municipalityCode": "66107"
     },
     {
-      "id": "saint-colomban",
-      "name": "Saint-Colomban",
-      "region": "Laurentides",
-      "map": {
-        "x": 281.8,
-        "y": 494.1
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0009467",
-          "name": "Place de la Rochelle",
-          "production": "X0009470",
-          "source": "Puits tubulaire",
-          "populationDirectory": 670
-        },
-        {
-          "distribution": "X2170669",
-          "name": "Quartier de la Rivière",
-          "production": "X2141908",
-          "source": "Puits tubulaire",
-          "populationDirectory": 463
-        },
-        {
-          "distribution": "X2009554",
-          "name": "Rue Bédard",
-          "production": "90481383",
-          "source": "Puits tubulaire",
-          "populationDirectory": 355
-        },
-        {
-          "distribution": "X0009468",
-          "name": "Rue Phélan",
-          "production": "X0009469",
-          "source": "Puits tubulaire",
-          "populationDirectory": 1351
-        },
-        {
-          "distribution": "X2170655",
-          "name": "Sentiers Boisés du Village",
-          "production": "X2136968",
-          "source": "Puits tubulaire",
-          "populationDirectory": 270
-        }
-      ],
-      "coverageUrl": "https://st-colomban.qc.ca/faq/reseaux-daqueduc-aqua-gestion",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
-      "location": {
-        "latitude": 45.7389,
-        "longitude": -74.13573,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Commission de toponymie du Québec",
-        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=403498"
-      },
-      "populationRank": 66,
-      "municipalPopulation": 19127,
-      "municipalityCode": "75005"
-    },
-    {
-      "id": "deux-montagnes",
-      "name": "Deux-Montagnes",
-      "region": "Laurentides",
-      "map": {
-        "x": 281.9,
-        "y": 504.4
-      },
-      "systems": [
-        {
-          "distribution": "X0009543",
-          "name": "Deux-Montagnes",
-          "production": "X0010573",
-          "supplier": "Ville de Deux-Montagnes",
-          "source": "Lac des Deux Montagnes",
-          "treatment": "Chloration, filtration, ultraviolet et réduction de la corrosion"
-        }
-      ],
-      "coverageNote": "Réseau et station confirmés dans le répertoire du MELCCFP. Aucun bilan annuel chiffré n’était publié sur la page municipale de gestion de l’eau lors de la vérification du 1er août 2026; aucun résultat n’est imputé sans source.",
-      "coverageUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
-      "reports": [],
-      "location": {
-        "latitude": 45.54183,
-        "longitude": -73.89293,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
-        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search"
-      },
-      "populationRank": 67,
-      "municipalPopulation": 18482,
-      "municipalityCode": "72010"
-    },
-    {
       "id": "l-ancienne-lorette",
       "name": "L’Ancienne-Lorette",
       "region": "Capitale-Nationale",
@@ -12367,7 +12245,7 @@
           "year": "2024",
           "installation": "X0009066",
           "population": "16 600",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "31 mars 2025",
           "responsible": "Ville de L’Ancienne-Lorette",
           "file": "Bilan_annuel_eau-potable_2024.pdf",
@@ -12428,7 +12306,8 @@
               "result": "0,007 mg/L",
               "action": "Selon la Ville, la plomberie interne est probablement en cause; rapport et lettre transmis au propriétaire le 11 septembre 2024."
             }
-          ]
+          ],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -12753,7 +12632,7 @@
           "year": "2024",
           "installation": "X0009158",
           "population": "18 343",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "3 mars 2025",
           "responsible": "Ville de Saint-Charles-Borromée",
           "file": "Bilan annuel 2024.pdf",
@@ -12805,7 +12684,8 @@
               "note": "—"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -13196,98 +13076,6 @@
       "populationRank": 76,
       "municipalPopulation": 15508,
       "municipalityCode": "76020"
-    },
-    {
-      "id": "gaspe",
-      "name": "Gaspé",
-      "region": "Gaspésie–Îles-de-la-Madeleine",
-      "map": {
-        "x": 437.6,
-        "y": 388.3
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0008449",
-          "name": "Anse-au-Griffon",
-          "production": "X1101278 / X2115711",
-          "source": "Puits tubulaire et rivière",
-          "populationDirectory": 80
-        },
-        {
-          "distribution": "90170259",
-          "name": "Anse-à-Valleau — Aqueduc la montagne",
-          "production": "X1101276",
-          "source": "Rivière et source à bassin unique",
-          "populationDirectory": 80
-        },
-        {
-          "distribution": "X0009055",
-          "name": "Centre-ville Gaspé",
-          "production": "X0009057",
-          "source": "Puits tubulaire",
-          "populationDirectory": 5670
-        },
-        {
-          "distribution": "X0009056",
-          "name": "Rivière-au-Renard",
-          "production": "X0009058",
-          "source": "Lac",
-          "populationDirectory": 4320
-        }
-      ],
-      "coverageUrl": "https://ville.gaspe.qc.ca/",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
-      "location": {
-        "latitude": 48.82462,
-        "longitude": -64.47626,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Commission de toponymie du Québec",
-        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=24671"
-      },
-      "populationRank": 77,
-      "municipalPopulation": 15503,
-      "municipalityCode": "03005"
-    },
-    {
-      "id": "beauharnois",
-      "name": "Beauharnois",
-      "region": "Montérégie",
-      "map": {
-        "x": 284.6,
-        "y": 514.5
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0009681",
-          "name": "Melocheville",
-          "production": "X0009682",
-          "source": "Puits tubulaire",
-          "populationDirectory": 3841
-        },
-        {
-          "distribution": "X0009677",
-          "name": "Beauharnois",
-          "production": "X0009678",
-          "source": "Fleuve Saint-Laurent",
-          "populationDirectory": 10904
-        }
-      ],
-      "coverageUrl": "https://ville.beauharnois.qc.ca/services-a-la-population/info-eau",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
-      "location": {
-        "latitude": 45.31942,
-        "longitude": -73.91695,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Commission de toponymie du Québec",
-        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=4275"
-      },
-      "populationRank": 78,
-      "municipalPopulation": 15313,
-      "municipalityCode": "70022"
     },
     {
       "id": "sainte-adele",
@@ -13823,30 +13611,6 @@
       "municipalityCode": "79088"
     },
     {
-      "id": "val-des-monts",
-      "name": "Val-des-Monts",
-      "region": "Outaouais",
-      "map": {
-        "x": 241.6,
-        "y": 489.4
-      },
-      "reports": [],
-      "systems": [],
-      "coverageUrl": "https://www.val-des-monts.net/municipalite-val-des-monts/rapport-duivi-de-la-qualite-de-leau/",
-      "coverageNote": "Aucun réseau municipal à clientèle principalement résidentielle répertorié pour cette municipalité le 7 décembre 2026. Les installations privées et les puits individuels ne sont pas évalués. Aucun résultat chiffré imputé. Aucun réseau municipal résidentiel dans le répertoire. Les rapports officiels consultés concernent notamment la qualité des lacs et non l’eau potable des résidences. Les puits individuels nécessitent des analyses propres.",
-      "location": {
-        "latitude": 45.665,
-        "longitude": -75.73442,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Commission de toponymie du Québec",
-        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=72613"
-      },
-      "populationRank": 83,
-      "municipalPopulation": 14593,
-      "municipalityCode": "82015"
-    },
-    {
       "id": "prevost",
       "name": "Prévost",
       "region": "Laurentides",
@@ -13861,7 +13625,7 @@
           "year": "2024",
           "installation": "X0008376",
           "population": "3 485",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "Juillet 2025",
           "responsible": "Ville de Prévost",
           "file": "68e55d32915c9356835136.pdf",
@@ -13913,7 +13677,8 @@
               "note": "—"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "prevost-lac-echo-2024",
@@ -13921,7 +13686,7 @@
           "year": "2024",
           "installation": "X0008377",
           "population": "412",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "Juillet 2025",
           "responsible": "Ville de Prévost",
           "file": "68e55d32915c9356835136.pdf",
@@ -13973,7 +13738,8 @@
               "note": "—"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "prevost-psl-2024",
@@ -13981,7 +13747,7 @@
           "year": "2024",
           "installation": "X0008378",
           "population": "4 360",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "Juillet 2025",
           "responsible": "Ville de Prévost",
           "file": "68e55d32915c9356835136.pdf",
@@ -14042,7 +13808,8 @@
               "result": "2 UFC/100 mL",
               "action": "Avis d’ébullition pour tout le réseau."
             }
-          ]
+          ],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -14353,66 +14120,6 @@
       },
       "reports": [
         {
-          "id": "saint-amable-local-2023",
-          "network": "Saint-Amable — réseau local",
-          "year": "2023",
-          "installation": "X0008598",
-          "population": "11 847",
-          "period": "1er janv. – 31 déc. 2023",
-          "publication": "18 mars 2024",
-          "responsible": "Ville de Saint-Amable",
-          "file": "saint-amable-bilan-annuel-2023-qualite-eau-potable-ville.pdf",
-          "url": "https://www.st-amable.qc.ca/wp-content/uploads/2024/03/saint-amable-bilan-annuel-2023-qualite-eau-potable-ville.pdf",
-          "exceedances": 0,
-          "thm": "27,85 µg/L",
-          "providerNote": "Bilan local historique. Le site municipal publie aussi un bilan 2025 de la Régie, distinct des analyses locales.",
-          "rows": [
-            {
-              "parameter": "Coliformes totaux",
-              "minimum": "144",
-              "analyzed": "156",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "144",
-              "analyzed": "156",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Plomb",
-              "minimum": "10",
-              "analyzed": "10",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Cuivre",
-              "minimum": "10",
-              "analyzed": "10",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Turbidité",
-              "minimum": "12",
-              "analyzed": "12",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Trihalométhanes totaux",
-              "minimum": "16",
-              "analyzed": "16",
-              "exceedances": 0,
-              "note": "Moyenne 27,85 µg/L · norme annuelle 80 µg/L"
-            }
-          ],
-          "events": []
-        },
-        {
           "id": "saint-amable-riep-2025",
           "network": "RIEP — réseau intermunicipal",
           "year": "2025",
@@ -14471,6 +14178,67 @@
             }
           ],
           "events": []
+        },
+        {
+          "id": "saint-amable-local-2023",
+          "network": "Saint-Amable — réseau local",
+          "year": "2023",
+          "installation": "X0008598",
+          "population": "11 847",
+          "period": "Archive · 1er janv. – 31 déc. 2023",
+          "publication": "18 mars 2024",
+          "responsible": "Ville de Saint-Amable",
+          "file": "saint-amable-bilan-annuel-2023-qualite-eau-potable-ville.pdf",
+          "url": "https://www.st-amable.qc.ca/wp-content/uploads/2024/03/saint-amable-bilan-annuel-2023-qualite-eau-potable-ville.pdf",
+          "exceedances": 0,
+          "thm": "27,85 µg/L",
+          "providerNote": "Bilan local historique. Le site municipal publie aussi un bilan 2025 de la Régie, distinct des analyses locales.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "144",
+              "analyzed": "156",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "144",
+              "analyzed": "156",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne 27,85 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -14613,7 +14381,7 @@
           "year": "2024",
           "installation": "X0009923",
           "population": "12 000",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "Janvier 2025",
           "responsible": "Ville de Amos",
           "file": "bilan-eau-potable.pdf",
@@ -14665,7 +14433,8 @@
               "note": "8 prélevés, 6 analysés"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -15411,7 +15180,7 @@
           "year": "2023",
           "installation": "X0008557",
           "population": "455",
-          "period": "1er janv. – 31 déc. 2023",
+          "period": "Archive · 1er janv. – 31 déc. 2023",
           "publication": "6 février 2024",
           "responsible": "Ville de Carignan",
           "file": "BILAN-ANNUEL-EP-CARIGNAN-STE-THERESE-2023.pdf",
@@ -15463,7 +15232,10 @@
               "note": "Moyenne 22,3 µg/L · norme annuelle 80 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "newerReportNotice": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2023 tant que le nouveau document n’a pas été vérifié.",
+          "newerReportUrl": null,
+          "isHistorical": true
         },
         {
           "id": "carignan-golf-2023",
@@ -15471,14 +15243,14 @@
           "year": "2023",
           "installation": "X2080439",
           "population": "833",
-          "period": "1er janv. – 31 déc. 2023",
+          "period": "Archive · 1er janv. – 31 déc. 2023",
           "publication": "1er février 2024",
           "responsible": "Ville de Carignan",
           "file": "BILAN-ANNUEL-EP-CARIGNAN-SUR-LE-GOLF-2023.pdf",
           "url": "https://www.carignan.quebec/wp-content/uploads/2024/03/BILAN-ANNUEL-EP-CARIGNAN-SUR-LE-GOLF-2023.pdf",
           "exceedances": 0,
           "thm": "38,6 µg/L",
-          "providerNote": "Bilan historique. Un avis d’ébullition provenant d’un réseau en amont a concerné ce secteur en 2023; il n’est pas compté comme dépassement local.",
+          "providerNote": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2023 tant que le nouveau document n’a pas été vérifié. Bilan historique. Un avis d’ébullition provenant d’un réseau en amont a concerné ce secteur en 2023; il n’est pas compté comme dépassement local.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
@@ -15523,7 +15295,10 @@
               "note": "Moyenne 38,6 µg/L · norme annuelle 80 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "newerReportNotice": "Un bilan 2025 est annoncé. Les chiffres affichés restent ceux de 2023 tant que le nouveau document n’a pas été vérifié.",
+          "newerReportUrl": null,
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -15580,7 +15355,7 @@
           "year": "2024",
           "installation": "X0008795",
           "population": "179",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "17 mars 2025",
           "responsible": "Municipalité de Saint-Hippolyte",
           "file": "Bilan-annuel-eau-potable-Saint-Hippolyte-2024.pdf",
@@ -15649,7 +15424,8 @@
               "result": "1",
               "action": "Avis d’ébullition."
             }
-          ]
+          ],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -15691,7 +15467,7 @@
           "year": "2021",
           "installation": "X0010846",
           "population": "35 — saisonnier",
-          "period": "1er janv. – 31 déc. 2021",
+          "period": "Archive · 1er janv. – 31 déc. 2021",
           "publication": "31 mars 2022",
           "responsible": "Municipalité des Îles-de-la-Madeleine",
           "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
@@ -15743,7 +15519,8 @@
               "note": "Réseau non chloré selon le bilan"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "les-iles-de-la-madeleine-grande-entree-2021",
@@ -15751,7 +15528,7 @@
           "year": "2021",
           "installation": "X2144423",
           "population": "504",
-          "period": "1er janv. – 31 déc. 2021",
+          "period": "Archive · 1er janv. – 31 déc. 2021",
           "publication": "31 mars 2022",
           "responsible": "Municipalité des Îles-de-la-Madeleine",
           "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
@@ -15803,7 +15580,8 @@
               "note": "—"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "les-iles-de-la-madeleine-havre-maisons-2021",
@@ -15811,7 +15589,7 @@
           "year": "2021",
           "installation": "X0009083",
           "population": "1 921",
-          "period": "1er janv. – 31 déc. 2021",
+          "period": "Archive · 1er janv. – 31 déc. 2021",
           "publication": "31 mars 2022",
           "responsible": "Municipalité des Îles-de-la-Madeleine",
           "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
@@ -15863,7 +15641,8 @@
               "note": "Réseau non chloré selon le bilan"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "les-iles-de-la-madeleine-centrale-2021",
@@ -15871,7 +15650,7 @@
           "year": "2021",
           "installation": "X2001332",
           "population": "6 643",
-          "period": "1er janv. – 31 déc. 2021",
+          "period": "Archive · 1er janv. – 31 déc. 2021",
           "publication": "31 mars 2022",
           "responsible": "Municipalité des Îles-de-la-Madeleine",
           "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
@@ -15932,7 +15711,8 @@
               "result": "1,14",
               "action": "Procédure de retour à la conformité complétée; reprises en février 2022."
             }
-          ]
+          ],
+          "isHistorical": true
         },
         {
           "id": "les-iles-de-la-madeleine-havre-aubert-2021",
@@ -15940,7 +15720,7 @@
           "year": "2021",
           "installation": "X0009946",
           "population": "2 248",
-          "period": "1er janv. – 31 déc. 2021",
+          "period": "Archive · 1er janv. – 31 déc. 2021",
           "publication": "31 mars 2022",
           "responsible": "Municipalité des Îles-de-la-Madeleine",
           "file": "Bilan-annuel_Qualite-de-leau-potable_2021.pdf",
@@ -15992,7 +15772,8 @@
               "note": "Réseau non chloré selon le bilan"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -16066,7 +15847,7 @@
           "year": "2020",
           "installation": "X0008689",
           "population": "7 184",
-          "period": "1er janv. – 31 déc. 2020",
+          "period": "Archive · 1er janv. – 31 déc. 2020",
           "publication": "31 mars 2021",
           "responsible": "Ville de Bromont",
           "file": "Bilan-eau-distribuee-2020.pdf",
@@ -16118,7 +15899,8 @@
               "note": "Moyenne 43 µg/L · norme annuelle 80 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -16144,30 +15926,6 @@
       "populationRank": 96,
       "municipalPopulation": 12428,
       "municipalityCode": "46078"
-    },
-    {
-      "id": "cantley",
-      "name": "Cantley",
-      "region": "Outaouais",
-      "map": {
-        "x": 240.5,
-        "y": 489.4
-      },
-      "reports": [],
-      "systems": [],
-      "coverageUrl": "https://cantley.ca/urbanisme-environnement-et-developpement-economique/environnement/eau/",
-      "coverageNote": "Aucun réseau municipal à clientèle principalement résidentielle répertorié pour cette municipalité le 7 décembre 2026. Les installations privées et les puits individuels ne sont pas évalués. Aucun résultat chiffré imputé. Aucun réseau municipal résidentiel dans le répertoire provincial; page municipale sur l’eau et les puits individuels. Les résultats d’eau de rivière ne sont pas assimilés à l’eau potable.",
-      "location": {
-        "latitude": 45.55102,
-        "longitude": -75.78339,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Commission de toponymie du Québec",
-        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=234319"
-      },
-      "populationRank": 97,
-      "municipalPopulation": 12390,
-      "municipalityCode": "82020"
     },
     {
       "id": "sainte-agathe-des-monts",
@@ -16259,45 +16017,6 @@
       "populationRank": 98,
       "municipalPopulation": 12213,
       "municipalityCode": "78032"
-    },
-    {
-      "id": "saint-sauveur",
-      "name": "Saint-Sauveur",
-      "region": "Laurentides",
-      "map": {
-        "x": 282.9,
-        "y": 490.7
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0008808",
-          "name": "Réseau principal",
-          "production": "X0008809 / X2095131",
-          "source": "Puits tubulaire",
-          "populationDirectory": 7480
-        },
-        {
-          "distribution": "X0008805",
-          "name": "Domaine Saint-Sauveur",
-          "production": "X0008806",
-          "source": "Puits tubulaire",
-          "populationDirectory": 256
-        }
-      ],
-      "coverageUrl": "https://www.vss.ca/services-aux-citoyens/informations/eau-potable-et-eaux-usees",
-      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
-      "location": {
-        "latitude": 45.89574,
-        "longitude": -74.15315,
-        "label": "Centre municipal",
-        "precision": "municipal-centre",
-        "source": "Commission de toponymie du Québec",
-        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=377892"
-      },
-      "populationRank": 99,
-      "municipalPopulation": 12145,
-      "municipalityCode": "77043"
     },
     {
       "id": "mont-tremblant",
@@ -17927,7 +17646,7 @@
           "year": "2024",
           "installation": "X0008176",
           "population": "10 245",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "5 février 2025",
           "responsible": "Ville de Saint-Zotique",
           "file": "bilan-annuel-potable-2024.pdf",
@@ -17979,7 +17698,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -18364,70 +18084,6 @@
       "populationRank": 112,
       "municipalPopulation": 10153,
       "municipalityCode": "22035"
-    },
-    {
-      "id": "saint-felicien",
-      "name": "Saint-Félicien",
-      "region": "Saguenay–Lac-Saint-Jean",
-      "map": {
-        "x": 316.3,
-        "y": 393.8
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0010097",
-          "name": "Saint-Félicien",
-          "production": "X0010098",
-          "source": "Puits tubulaire / Source à drains horizontaux",
-          "populationDirectory": 9464
-        }
-      ],
-      "location": {
-        "latitude": 48.65,
-        "longitude": -72.45,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-F%C3%A9licien_%28Qu%C3%A9bec%29"
-      },
-      "populationRank": 113,
-      "municipalPopulation": 10127,
-      "municipalityCode": "91042",
-      "coverageUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/resultats.asp",
-      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré de qualité de l’eau potable vérifié. Les dépassements restent inconnus."
-    },
-    {
-      "id": "roberval",
-      "name": "Roberval",
-      "region": "Saguenay–Lac-Saint-Jean",
-      "map": {
-        "x": 321.5,
-        "y": 398.7
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0010099",
-          "name": "Roberval",
-          "production": "X0010100",
-          "source": "Lac",
-          "populationDirectory": 9650
-        }
-      ],
-      "location": {
-        "latitude": 48.5175,
-        "longitude": -72.221944,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Roberval_%28Qu%C3%A9bec%29"
-      },
-      "populationRank": 114,
-      "municipalPopulation": 9871,
-      "municipalityCode": "91025",
-      "coverageUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/resultats.asp",
-      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré de qualité de l’eau potable vérifié. Les dépassements restent inconnus."
     },
     {
       "id": "sainte-catherine-de-la-jacques-cartier",
@@ -19092,7 +18748,7 @@
           "year": "2022",
           "installation": "X008435",
           "population": "8 387",
-          "period": "1er janv. – 31 déc. 2022",
+          "period": "Archive · 1er janv. – 31 déc. 2022",
           "publication": "22 février 2023",
           "responsible": "Ville de Otterburn Park",
           "file": "9.1a-annexe-bilan-2022-annuel.pdf",
@@ -19144,7 +18800,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -19168,30 +18825,6 @@
       "populationRank": 120,
       "municipalPopulation": 9487,
       "municipalityCode": "57030"
-    },
-    {
-      "id": "la-peche",
-      "name": "La Pêche",
-      "region": "Outaouais",
-      "map": {
-        "x": 235,
-        "y": 503.6
-      },
-      "reports": [],
-      "systems": [],
-      "location": {
-        "latitude": 45.683333,
-        "longitude": -75.983333,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/La_P%C3%AAche"
-      },
-      "populationRank": 121,
-      "municipalPopulation": 9450,
-      "municipalityCode": "82035",
-      "coverageUrl": "https://www.villelapeche.qc.ca/citoyens/informations-pratiques/leau-potable/",
-      "coverageNote": "La Municipalité publie un suivi de la source de Wakefield. Il ne représente pas les puits individuels. Aucun bilan annuel municipal chiffré vérifié."
     },
     {
       "id": "boischatel",
@@ -19392,7 +19025,7 @@
           "year": "2024",
           "installation": "7290",
           "population": "5 600",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "16 avril 2025",
           "responsible": "Ville de L’Épiphanie",
           "file": "6.4 Bilan-annuel 2024.pdf",
@@ -19444,7 +19077,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -19470,45 +19104,6 @@
       "municipalityCode": "60037"
     },
     {
-      "id": "coaticook",
-      "name": "Coaticook",
-      "region": "Estrie",
-      "map": {
-        "x": 331.3,
-        "y": 523.9
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0008190",
-          "name": "Coaticook",
-          "production": "X0008193",
-          "source": "Puits tubulaire",
-          "populationDirectory": 8806
-        },
-        {
-          "distribution": "X0008191",
-          "name": "Secteur Barnston",
-          "production": "X0008192",
-          "source": "Puits tubulaire",
-          "populationDirectory": 360
-        }
-      ],
-      "location": {
-        "latitude": 45.133333,
-        "longitude": -71.8,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Coaticook_%28ville%29"
-      },
-      "populationRank": 125,
-      "municipalPopulation": 9163,
-      "municipalityCode": "44037",
-      "coverageUrl": "https://www.coaticook.ca/fr/services/reseau-aqueduc-et-egout.php",
-      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré vérifié. Les dépassements restent inconnus."
-    },
-    {
       "id": "sainte-brigitte-de-laval",
       "name": "Sainte-Brigitte-de-Laval",
       "region": "Capitale-Nationale",
@@ -19518,19 +19113,79 @@
       },
       "reports": [
         {
+          "id": "sainte-brigitte-de-laval-perces-neige-2025",
+          "network": "Perces-Neige — secteur desservi par Québec",
+          "year": "2025",
+          "installation": "X2159271",
+          "population": "50",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Sylvain-A. Langlois",
+          "file": "bilan-perce-neige-2025.pdf",
+          "url": "https://www.ville.quebec.qc.ca/apropos/planification-orientations/environnement/eau/gestion_eau/docs/bilan-perce-neige-2025.pdf",
+          "exceedances": 0,
+          "thm": "Non indiquée",
+          "providerNote": "Le bilan de la Ville de Québec concerne seulement le réseau X2159271 (50 personnes). Les analyses inorganiques relèvent du réseau qui l’alimente.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "28",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "28",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Sans objet",
+              "analyzed": "Sans objet",
+              "exceedances": null,
+              "note": "Analyse sous la responsabilité du réseau fournisseur"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Sans objet",
+              "analyzed": "Sans objet",
+              "exceedances": null,
+              "note": "Analyse sous la responsabilité du réseau fournisseur"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "28",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": []
+        },
+        {
           "id": "sainte-brigitte-de-laval-1-2024",
           "network": "Réseau municipal",
           "year": "2024",
           "installation": "122395620-701",
           "population": "5 078",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "12 mars 2024 (date inscrite)",
           "responsible": "Ville de Sainte-Brigitte-de-Laval",
           "file": "Bilan-annuel-de-la-qualite-de-leau-potable-2024.pdf",
           "url": "https://sbdl.net/wp-content/uploads/2025/03/Bilan-annuel-de-la-qualite-de-leau-potable-2024.pdf",
           "exceedances": 0,
           "thm": "2,425 µg/L",
-          "providerNote": "Bilan de 2024. La date de publication inscrite précède la fin de la période. Aucun résultat distinct vérifié pour le secteur Perces-Neige.",
+          "providerNote": "Réseau municipal principal, 2024. La date de publication inscrite précède la fin de la période.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
@@ -19575,7 +19230,8 @@
               "note": "Moyenne de 2,425 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -19592,7 +19248,8 @@
           "name": "Perces-Neige",
           "production": "X0008372 / X2127821",
           "source": "Source à bassin unique / Puits tubulaire",
-          "populationDirectory": 50
+          "populationDirectory": 50,
+          "sourceReport": "sainte-brigitte-de-laval-perces-neige-2025"
         }
       ],
       "location": {
@@ -19605,7 +19262,9 @@
       },
       "populationRank": 126,
       "municipalPopulation": 9091,
-      "municipalityCode": "22045"
+      "municipalityCode": "22045",
+      "coverageUrl": "https://www.ville.quebec.qc.ca/apropos/planification-orientations/environnement/eau/gestion_eau/docs/bilan-perce-neige-2025.pdf",
+      "coverageNote": "Réseau principal en 2024 et secteur Perces-Neige en 2025."
     },
     {
       "id": "chelsea",
@@ -19622,7 +19281,7 @@
           "year": "2024",
           "installation": "X2046332",
           "population": "4 334",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "24 mars 2025",
           "responsible": "Municipalité de Chelsea",
           "file": "bilan_de_la_qualtie_de_leau_2024.pdf",
@@ -19674,7 +19333,8 @@
               "note": "Moyenne de 31 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -19698,38 +19358,6 @@
       "populationRank": 127,
       "municipalPopulation": 9070,
       "municipalityCode": "82025"
-    },
-    {
-      "id": "delson",
-      "name": "Delson",
-      "region": "Montérégie",
-      "map": {
-        "x": 291,
-        "y": 515.3
-      },
-      "reports": [],
-      "systems": [
-        {
-          "distribution": "X0009092",
-          "name": "Delson",
-          "production": "X0008160",
-          "source": "Fleuve Saint-Laurent",
-          "populationDirectory": 7233
-        }
-      ],
-      "location": {
-        "latitude": 45.366667,
-        "longitude": -73.55,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Delson"
-      },
-      "populationRank": 128,
-      "municipalPopulation": 8802,
-      "municipalityCode": "67025",
-      "coverageUrl": "https://ville.delson.qc.ca/services-aux-citoyens/travaux-publics/aqueduc-et-egouts/",
-      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré vérifié. Les dépassements restent inconnus."
     },
     {
       "id": "nicolet",
@@ -20787,7 +20415,7 @@
           "year": "2024",
           "installation": "1",
           "population": "5 665",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "21 mai 2025",
           "responsible": "Ville de Rigaud",
           "file": "Bilan-annuel-2024_Qualite-eau-potable_Reseau-urbain.pdf",
@@ -20839,7 +20467,8 @@
               "note": "Moyenne de 6,86 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "rigaud-2-2024",
@@ -20847,7 +20476,7 @@
           "year": "2024",
           "installation": "2",
           "population": "93",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "21 mai 2025",
           "responsible": "Ville de Rigaud",
           "file": "Bilan-annuel-2024_Qualite-eau-potable_Puits-Gauthier.pdf",
@@ -20899,7 +20528,8 @@
               "note": "Aucun résultat disponible"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -21288,7 +20918,7 @@
           "year": "2024",
           "installation": "X0010829",
           "population": "7 153",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "22 janvier 2025",
           "responsible": "Ville de Baie-Saint-Paul",
           "file": "bilan-annuel-2024-x0010829.pdf",
@@ -21340,7 +20970,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "baie-saint-paul-2-2024",
@@ -21348,7 +20979,7 @@
           "year": "2024",
           "installation": "X0011501",
           "population": "Environ 150",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "22 janvier 2025",
           "responsible": "Ville de Baie-Saint-Paul",
           "file": "bilan-annuel-2024-x0011501-domaine-montagne.pdf",
@@ -21400,7 +21031,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -21810,7 +21442,7 @@
           "year": "2020",
           "installation": "X0010618",
           "population": "7158",
-          "period": "1er janv. – 31 déc. 2020",
+          "period": "Archive · 1er janv. – 31 déc. 2020",
           "publication": "11 août 2021",
           "responsible": "Ville de Louiseville",
           "file": "BILAN-ANNUEL-EAU-POTABLE-2020.pdf",
@@ -21862,7 +21494,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -22043,38 +21676,6 @@
       "populationRank": 143,
       "municipalPopulation": 7588,
       "municipalityCode": "26070"
-    },
-    {
-      "id": "hampstead",
-      "name": "Hampstead",
-      "region": "Montréal",
-      "map": {
-        "x": 289.1,
-        "y": 511
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Hampstead",
-          "distribution": "X0008962",
-          "production": "X0008086 / X0008085",
-          "source": "Fleuve Saint-Laurent",
-          "populationDirectory": 7578
-        }
-      ],
-      "location": {
-        "latitude": 45.483333,
-        "longitude": -73.633333,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Hampstead_%28Qu%C3%A9bec%29"
-      },
-      "populationRank": 144,
-      "municipalPopulation": 7466,
-      "municipalityCode": "66062",
-      "coverageUrl": "https://www.hampstead.qc.ca/fr/environnement/eau/plomb-dans-leau-potable/",
-      "coverageNote": "Information municipale sur le plomb disponible. Aucun bilan annuel complet vérifié."
     },
     {
       "id": "saint-joseph-du-lac",
@@ -22800,38 +22401,6 @@
       "municipalityCode": "61005"
     },
     {
-      "id": "la-sarre",
-      "name": "La Sarre",
-      "region": "Abitibi-Témiscamingue",
-      "map": {
-        "x": 165.6,
-        "y": 388.3
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "La Sarre",
-          "distribution": "X0010292",
-          "production": "X0010293",
-          "source": "Puits tubulaire",
-          "populationDirectory": 7200
-        }
-      ],
-      "location": {
-        "latitude": 48.8,
-        "longitude": -79,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/La_Sarre"
-      },
-      "populationRank": 150,
-      "municipalPopulation": 7186,
-      "municipalityCode": "87090",
-      "coverageUrl": "https://www.lasarre.ca/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
-    },
-    {
       "id": "les-cedres",
       "name": "Les Cèdres",
       "region": "Montérégie",
@@ -22930,38 +22499,6 @@
       "municipalPopulation": 7150,
       "municipalityCode": "71050",
       "coverageNote": "Aucun bilan distinct vérifié pour Les Boisés du Domaine Lucerne."
-    },
-    {
-      "id": "l-ange-gardien-outaouais",
-      "name": "L’Ange-Gardien",
-      "region": "Outaouais",
-      "map": {
-        "x": 247.3,
-        "y": 507.3
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Quartier de l’Orée des Bois",
-          "distribution": "X2167226",
-          "production": "X2195222",
-          "source": "Puits tubulaire",
-          "populationDirectory": 225
-        }
-      ],
-      "location": {
-        "latitude": 45.583333,
-        "longitude": -75.45,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/L%27Ange-Gardien_%28Les_Collines-de-l%27Outaouais%29"
-      },
-      "populationRank": 152,
-      "municipalPopulation": 7122,
-      "municipalityCode": "82005",
-      "coverageUrl": "https://municipalitedelangegardien.com/",
-      "coverageNote": "Réseau du quartier de l’Orée des Bois. Aucun bilan annuel local vérifié. Le réseau X0009004 alimenté par Boischatel dessert la municipalité homonyme de la Côte-de-Beaupré."
     },
     {
       "id": "shannon",
@@ -23314,70 +22851,6 @@
       "municipalityCode": "60005"
     },
     {
-      "id": "notre-dame-du-mont-carmel",
-      "name": "Notre-Dame-du-Mont-Carmel",
-      "region": "Mauricie",
-      "map": {
-        "x": 311.7,
-        "y": 474
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Notre-Dame-du-Mont-Carmel",
-          "distribution": "X0009475",
-          "production": "X0009483 / X0009479",
-          "source": "Source à drains horizontaux / Puits tubulaire",
-          "populationDirectory": 6413
-        }
-      ],
-      "location": {
-        "latitude": 46.483333,
-        "longitude": -72.65,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Notre-Dame-du-Mont-Carmel"
-      },
-      "populationRank": 156,
-      "municipalPopulation": 6634,
-      "municipalityCode": "37235",
-      "coverageUrl": "https://www.mont-carmel.org/eau-potable",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
-    },
-    {
-      "id": "pontiac",
-      "name": "Pontiac",
-      "region": "Outaouais",
-      "map": {
-        "x": 231.6,
-        "y": 507.3
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Quyon",
-          "distribution": "X0009982",
-          "production": "X0009983",
-          "source": "Rivière",
-          "populationDirectory": 600
-        }
-      ],
-      "location": {
-        "latitude": 45.583333,
-        "longitude": -76.133333,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Pontiac_%28Qu%C3%A9bec%29"
-      },
-      "populationRank": 157,
-      "municipalPopulation": 6541,
-      "municipalityCode": "82030",
-      "coverageUrl": "https://municipalitepontiac.com/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
-    },
-    {
       "id": "mont-joli",
       "name": "Mont-Joli",
       "region": "Bas-Saint-Laurent",
@@ -23392,7 +22865,7 @@
           "year": "2024",
           "installation": "DRO1",
           "population": "6481",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "4 février 2025",
           "responsible": "Ville de Mont-Joli",
           "file": "bilan-de-la-qualite-de-leau-2024.pdf",
@@ -23444,7 +22917,8 @@
               "note": "Moyenne de 52,2 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -23858,7 +23332,7 @@
           "year": "2023",
           "installation": "X0009510",
           "population": "6444",
-          "period": "1er janv. – 31 déc. 2023",
+          "period": "Archive · 1er janv. – 31 déc. 2023",
           "publication": "31 mars 2024",
           "responsible": "Municipalité de Pointe-Calumet",
           "file": "Pointe-Calumet-Bilan-2023.pdf",
@@ -23910,7 +23384,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -24383,45 +23858,6 @@
       "municipalityCode": "14082"
     },
     {
-      "id": "lac-brome",
-      "name": "Lac-Brome",
-      "region": "Estrie",
-      "map": {
-        "x": 315,
-        "y": 520.8
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Lac-Brome",
-          "distribution": "X0008698",
-          "production": "X2047147 / X0008699",
-          "source": "Puits tubulaire / Source à drains horizontaux",
-          "populationDirectory": 3235
-        },
-        {
-          "distribution": "X0010854",
-          "name": "Parc de maisons mobiles West Brome",
-          "production": "X2026870",
-          "source": "Puits tubulaire",
-          "populationDirectory": 163
-        }
-      ],
-      "location": {
-        "latitude": 45.218889,
-        "longitude": -72.508611,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Lac-Brome"
-      },
-      "populationRank": 163,
-      "municipalPopulation": 6317,
-      "municipalityCode": "46075",
-      "coverageUrl": "https://lacbrome.ca/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
-    },
-    {
       "id": "les-coteaux",
       "name": "Les Coteaux",
       "region": "Montérégie",
@@ -24436,7 +23872,7 @@
           "year": "2024",
           "installation": "X0010776",
           "population": "6316",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "29 janvier 2024 (date imprimée incohérente)",
           "responsible": "Municipalité des Coteaux",
           "file": "bilan_annuel_qualite_eau_2024.pdf",
@@ -24488,7 +23924,8 @@
               "note": "Unité ambiguë dans le bilan municipal."
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -24514,38 +23951,6 @@
       "municipalityCode": "71033"
     },
     {
-      "id": "beauceville",
-      "name": "Beauceville",
-      "region": "Chaudière-Appalaches",
-      "map": {
-        "x": 354.6,
-        "y": 484.5
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Beauceville",
-          "distribution": "X0008258",
-          "production": "X0008259",
-          "source": "Rivière",
-          "populationDirectory": 5300
-        }
-      ],
-      "location": {
-        "latitude": 46.2,
-        "longitude": -70.783333,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Beauceville"
-      },
-      "populationRank": 165,
-      "municipalPopulation": 6255,
-      "municipalityCode": "27028",
-      "coverageUrl": "https://ville.beauceville.qc.ca/eau-potable-avis-debullition/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
-    },
-    {
       "id": "saint-cesaire",
       "name": "Saint-Césaire",
       "region": "Montérégie",
@@ -24560,7 +23965,7 @@
           "year": "2026",
           "installation": "X0008342",
           "population": "Non indiqué",
-          "period": "Juillet 2026 seulement",
+          "period": "Résultats mensuels uniquement · juillet 2026",
           "publication": "Résultats de juillet 2026",
           "responsible": "Ville de Saint-Césaire",
           "file": "Analyses-deau-potable-Juillet-2026.pdf",
@@ -24612,7 +24017,8 @@
               "note": "Mesures ponctuelles de 9,0, 10,9 et 0,4 µg/L."
             }
           ],
-          "events": []
+          "events": [],
+          "isMonthly": true
         }
       ],
       "systems": [
@@ -24823,45 +24229,6 @@
       "municipalityCode": "04037"
     },
     {
-      "id": "oka",
-      "name": "Oka",
-      "region": "Laurentides",
-      "map": {
-        "x": 278.7,
-        "y": 511.6
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Oka – Puits",
-          "distribution": "X0009428",
-          "production": "X2092909",
-          "source": "Puits tubulaire",
-          "populationDirectory": 3000
-        },
-        {
-          "distribution": "X0009427",
-          "name": "Oka – Village",
-          "production": "X0009429",
-          "source": "Lac",
-          "populationDirectory": 2000
-        }
-      ],
-      "location": {
-        "latitude": 45.466667,
-        "longitude": -74.083333,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Oka_%28Qu%C3%A9bec%29"
-      },
-      "populationRank": 169,
-      "municipalPopulation": 6124,
-      "municipalityCode": "72032",
-      "coverageUrl": "https://municipalite.oka.qc.ca/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
-    },
-    {
       "id": "saint-pie",
       "name": "Saint-Pie",
       "region": "Montérégie",
@@ -24876,7 +24243,7 @@
           "year": "2024",
           "installation": "X0008759",
           "population": "3671",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "Signé le 4 février 2025",
           "responsible": "Ville de Saint-Pie",
           "file": "bilan-eau-potable.pdf",
@@ -24928,7 +24295,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "saint-pie-2-2024",
@@ -24936,7 +24304,7 @@
           "year": "2024",
           "installation": "X2002966",
           "population": "70",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "Signé le 4 février 2025",
           "responsible": "Ville de Saint-Pie",
           "file": "bilan-eau-potable-petit-rang.pdf",
@@ -24988,7 +24356,8 @@
               "note": "Aucun résultat disponible"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -25020,38 +24389,6 @@
       "populationRank": 170,
       "municipalPopulation": 6084,
       "municipalityCode": "54008"
-    },
-    {
-      "id": "richelieu",
-      "name": "Richelieu",
-      "region": "Montérégie",
-      "map": {
-        "x": 297.9,
-        "y": 512.2
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Richelieu",
-          "distribution": "X0008938",
-          "production": "18188581",
-          "source": "Rivière",
-          "populationDirectory": 5313
-        }
-      ],
-      "location": {
-        "latitude": 45.45,
-        "longitude": -73.25,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Richelieu_%28Qu%C3%A9bec%29"
-      },
-      "populationRank": 171,
-      "municipalPopulation": 6070,
-      "municipalityCode": "55057",
-      "coverageUrl": "https://ville.richelieu.qc.ca/avis-aux-citoyen-nes-analyse-deau/",
-      "coverageNote": "Eau fournie par la régie SECTEAU. Aucun bilan annuel local vérifié pour Richelieu."
     },
     {
       "id": "saint-henri",
@@ -25666,38 +25003,6 @@
       "municipalityCode": "70012"
     },
     {
-      "id": "vercheres",
-      "name": "Verchères",
-      "region": "Montérégie",
-      "map": {
-        "x": 295.6,
-        "y": 499.9
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Verchères",
-          "distribution": "X0008623",
-          "production": "X0008624",
-          "source": "Fleuve Saint-Laurent",
-          "populationDirectory": 5844
-        }
-      ],
-      "location": {
-        "latitude": 45.783333,
-        "longitude": -73.35,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Verch%C3%A8res"
-      },
-      "populationRank": 177,
-      "municipalPopulation": 5823,
-      "municipalityCode": "59025",
-      "coverageUrl": "https://ville.vercheres.qc.ca/wp-content/uploads/2025/05/2025-05-05-pv.pdf",
-      "coverageNote": "Le procès-verbal mentionne le dépôt du bilan 2024. Aucun tableau annuel vérifié."
-    },
-    {
       "id": "waterloo",
       "name": "Waterloo",
       "region": "Estrie",
@@ -25972,45 +25277,6 @@
       "populationRank": 180,
       "municipalPopulation": 5685,
       "municipalityCode": "63035"
-    },
-    {
-      "id": "chertsey",
-      "name": "Chertsey",
-      "region": "Lanaudière",
-      "map": {
-        "x": 282.6,
-        "y": 485.7
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Chertsey – municipal",
-          "distribution": "X0008547",
-          "production": "X0008548",
-          "source": "Puits tubulaire",
-          "populationDirectory": 675
-        },
-        {
-          "name": "Lac Clermoustier",
-          "distribution": "X2094241",
-          "production": "X2100362",
-          "source": "Puits tubulaire",
-          "populationDirectory": 53
-        }
-      ],
-      "location": {
-        "latitude": 46.166667,
-        "longitude": -73.916667,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Chertsey_%28Qu%C3%A9bec%29"
-      },
-      "populationRank": 181,
-      "municipalPopulation": 5683,
-      "municipalityCode": "62047",
-      "coverageUrl": "https://chertsey.ca/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
     },
     {
       "id": "orford",
@@ -26664,45 +25930,6 @@
       "municipalityCode": "41038"
     },
     {
-      "id": "saint-jean-de-matha",
-      "name": "Saint-Jean-de-Matha",
-      "region": "Lanaudière",
-      "map": {
-        "x": 291.4,
-        "y": 483.2
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Saint-Jean-de-Matha",
-          "distribution": "X0008738",
-          "production": "X0008739",
-          "source": "Puits tubulaire",
-          "populationDirectory": 1205
-        },
-        {
-          "distribution": "X1402476",
-          "name": "Aqueduc Belle-Montagne",
-          "production": "X1402477",
-          "source": "Puits tubulaire / Autre (souterraine)",
-          "populationDirectory": 50
-        }
-      ],
-      "location": {
-        "latitude": 46.233333,
-        "longitude": -73.533333,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Jean-de-Matha"
-      },
-      "populationRank": 185,
-      "municipalPopulation": 5426,
-      "municipalityCode": "62015",
-      "coverageUrl": "https://municipalitestjeandematha.qc.ca/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
-    },
-    {
       "id": "saint-boniface",
       "name": "Saint-Boniface",
       "region": "Mauricie",
@@ -27002,7 +26229,7 @@
           "year": "2020",
           "installation": "X0008126",
           "population": "5038",
-          "period": "1er janv. – 31 déc. 2020",
+          "period": "Archive · 1er janv. – 31 déc. 2020",
           "publication": "4 février 2021",
           "responsible": "Ville de Sainte-Anne-de-Bellevue",
           "file": "2020_Bilan_annuel_Sainte-Anne-De-Bellevue.pdf",
@@ -27054,7 +26281,8 @@
               "note": "Moyenne de 65,7 µg/L"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -27078,102 +26306,6 @@
       "populationRank": 189,
       "municipalPopulation": 5337,
       "municipalityCode": "66117"
-    },
-    {
-      "id": "saint-cyrille-de-wendover",
-      "name": "Saint-Cyrille-de-Wendover",
-      "region": "Centre-du-Québec",
-      "map": {
-        "x": 316.7,
-        "y": 494.3
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Saint-Cyrille-de-Wendover",
-          "distribution": "X0008887",
-          "production": "X0010740",
-          "source": "Rivière",
-          "populationDirectory": 2668
-        }
-      ],
-      "location": {
-        "latitude": 45.933333,
-        "longitude": -72.433333,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Cyrille-de-Wendover"
-      },
-      "populationRank": 190,
-      "municipalPopulation": 5244,
-      "municipalityCode": "49070",
-      "coverageUrl": "https://stcyrille.qc.ca/services-aux-citoyens/eau-potable-et-eaux-usees-aqueduc-egouts-et-fosses-septiques/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
-    },
-    {
-      "id": "montreal-ouest",
-      "name": "Montréal-Ouest",
-      "region": "Montréal",
-      "map": {
-        "x": 288.8,
-        "y": 512.1
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Montréal-Ouest",
-          "distribution": "X0008899",
-          "production": "X0008086 / X0008085",
-          "source": "Fleuve Saint-Laurent",
-          "populationDirectory": 5321
-        }
-      ],
-      "location": {
-        "latitude": 45.453611,
-        "longitude": -73.647222,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Montr%C3%A9al-Ouest"
-      },
-      "populationRank": 191,
-      "municipalPopulation": 5204,
-      "municipalityCode": "66047",
-      "coverageUrl": "https://montreal-west.ca/",
-      "coverageNote": "Aucun bilan propre au réseau local vérifié. Les résultats des usines montréalaises ne sont pas imputés à Montréal-Ouest."
-    },
-    {
-      "id": "temiscouata-sur-le-lac",
-      "name": "Témiscouata-sur-le-Lac",
-      "region": "Bas-Saint-Laurent",
-      "map": {
-        "x": 398.3,
-        "y": 429.6
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Témiscouata-sur-le-Lac",
-          "distribution": "X0008812",
-          "production": "X2124413",
-          "source": "Lac",
-          "populationDirectory": 4078
-        }
-      ],
-      "location": {
-        "latitude": 47.683333,
-        "longitude": -68.883333,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/T%C3%A9miscouata-sur-le-Lac"
-      },
-      "populationRank": 192,
-      "municipalPopulation": 5202,
-      "municipalityCode": "13073",
-      "coverageUrl": "https://vplus-documents.s3.ca-central-1.amazonaws.com/temiscouata-sur-le-lac/_publication/fichiers/Rg%20281-21%20FINAL%20-%20Utilisation%20eau%20potable.pdf",
-      "coverageNote": "Règlement sur l’utilisation de l’eau disponible. Aucun bilan annuel local vérifié."
     },
     {
       "id": "saint-denis-de-brompton",
@@ -27415,12 +26547,72 @@
       },
       "reports": [
         {
+          "id": "saint-donat-2-2025",
+          "network": "Condos des Cimes",
+          "year": "2025",
+          "installation": "X0010502",
+          "population": "105",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "14 janvier 2026",
+          "responsible": "Municipalité de Saint-Donat",
+          "file": "2025_Cimes_Bilan-qualite-de-leau_Cimes_Signe.pdf",
+          "url": "https://www.saint-donat.ca/wp-content/uploads/2026/01/2025_Cimes_Bilan-qualite-de-leau_Cimes_Signe.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
           "id": "saint-donat-1-2023",
           "network": "Village",
           "year": "2023",
           "installation": "X0008571",
           "population": "2551",
-          "period": "1er janv. – 31 déc. 2023",
+          "period": "Archive · 1er janv. – 31 déc. 2023",
           "publication": "31 mars 2024",
           "responsible": "Municipalité de Saint-Donat",
           "file": "2023_Village_Bilan-qualite-de-leau.pdf",
@@ -27489,67 +26681,8 @@
               "result": "3,6193 mg/L",
               "action": "Avis temporaire de non-consommation, ajout d’un traitement et suivi du bâtiment."
             }
-          ]
-        },
-        {
-          "id": "saint-donat-2-2025",
-          "network": "Condos des Cimes",
-          "year": "2025",
-          "installation": "X0010502",
-          "population": "105",
-          "period": "1er janv. – 31 déc. 2025",
-          "publication": "14 janvier 2026",
-          "responsible": "Municipalité de Saint-Donat",
-          "file": "2025_Cimes_Bilan-qualite-de-leau_Cimes_Signe.pdf",
-          "url": "https://www.saint-donat.ca/wp-content/uploads/2026/01/2025_Cimes_Bilan-qualite-de-leau_Cimes_Signe.pdf",
-          "exceedances": 0,
-          "thm": "Moyenne annuelle non publiée",
-          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
-          "rows": [
-            {
-              "parameter": "Coliformes totaux",
-              "minimum": "24",
-              "analyzed": "24",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Coliformes fécaux / E. coli",
-              "minimum": "24",
-              "analyzed": "24",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Plomb",
-              "minimum": "2",
-              "analyzed": "2",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Cuivre",
-              "minimum": "2",
-              "analyzed": "2",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Turbidité",
-              "minimum": "12",
-              "analyzed": "13",
-              "exceedances": 0,
-              "note": "—"
-            },
-            {
-              "parameter": "Trihalométhanes totaux",
-              "minimum": "4",
-              "analyzed": "4",
-              "exceedances": 0,
-              "note": "Moyenne annuelle non indiquée"
-            }
           ],
-          "events": []
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -27583,38 +26716,6 @@
       "municipalityCode": "62060"
     },
     {
-      "id": "saint-germain-de-grantham",
-      "name": "Saint-Germain-de-Grantham",
-      "region": "Centre-du-Québec",
-      "map": {
-        "x": 313.6,
-        "y": 498
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Saint-Germain-de-Grantham",
-          "distribution": "X0010799",
-          "production": "X0010740",
-          "source": "Rivière",
-          "populationDirectory": 4000
-        }
-      ],
-      "location": {
-        "latitude": 45.833333,
-        "longitude": -72.566667,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Germain-de-Grantham"
-      },
-      "populationRank": 195,
-      "municipalPopulation": 5055,
-      "municipalityCode": "49048",
-      "coverageUrl": "https://st-germain.info/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
-    },
-    {
       "id": "morin-heights",
       "name": "Morin-Heights",
       "region": "Laurentides",
@@ -27629,7 +26730,7 @@
           "year": "2024",
           "installation": "X0009574",
           "population": "59",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "01-07-2025",
           "responsible": "Municipalité de Morin-Heights",
           "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
@@ -27681,7 +26782,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "morin-heights-2-2024",
@@ -27689,7 +26791,7 @@
           "year": "2024",
           "installation": "X2031394",
           "population": "356",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "01-07-2025",
           "responsible": "Municipalité de Morin-Heights",
           "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
@@ -27741,7 +26843,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "morin-heights-3-2024",
@@ -27749,7 +26852,7 @@
           "year": "2024",
           "installation": "X0009577",
           "population": "94",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "01-07-2025",
           "responsible": "Municipalité de Morin-Heights",
           "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
@@ -27801,7 +26904,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "morin-heights-4-2024",
@@ -27809,7 +26913,7 @@
           "year": "2024",
           "installation": "X0009575",
           "population": "132",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "01-07-2025",
           "responsible": "Municipalité de Morin-Heights",
           "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
@@ -27861,7 +26965,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "morin-heights-5-2024",
@@ -27869,7 +26974,7 @@
           "year": "2024",
           "installation": "X0009573",
           "population": "1716 et commerces",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "01-07-2025",
           "responsible": "Municipalité de Morin-Heights",
           "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
@@ -27921,7 +27026,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         },
         {
           "id": "morin-heights-6-2024",
@@ -27929,7 +27035,7 @@
           "year": "2024",
           "installation": "X0009578",
           "population": "59",
-          "period": "1er janv. – 31 déc. 2024",
+          "period": "Archive · 1er janv. – 31 déc. 2024",
           "publication": "01-07-2025",
           "responsible": "Municipalité de Morin-Heights",
           "file": "bilan_annuel_sur_la_qualite_de_l_eau_potable_par_secteur_-_2024_french_only_.pdf",
@@ -27981,7 +27087,8 @@
               "note": "Moyenne annuelle non indiquée"
             }
           ],
-          "events": []
+          "events": [],
+          "isHistorical": true
         }
       ],
       "systems": [
@@ -28045,38 +27152,6 @@
       "populationRank": 196,
       "municipalPopulation": 5047,
       "municipalityCode": "77050"
-    },
-    {
-      "id": "montreal-est",
-      "name": "Montréal-Est",
-      "region": "Montréal",
-      "map": {
-        "x": 291.8,
-        "y": 505.4
-      },
-      "reports": [],
-      "systems": [
-        {
-          "name": "Montréal-Est",
-          "distribution": "X2084744",
-          "production": "X0008085 / X0008086",
-          "source": "Fleuve Saint-Laurent",
-          "populationDirectory": 5118
-        }
-      ],
-      "location": {
-        "latitude": 45.633333,
-        "longitude": -73.516667,
-        "label": "Centre municipal approximatif",
-        "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Montr%C3%A9al-Est"
-      },
-      "populationRank": 197,
-      "municipalPopulation": 5038,
-      "municipalityCode": "66007",
-      "coverageUrl": "https://ville.montreal-est.qc.ca/",
-      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
     },
     {
       "id": "warwick",
@@ -28424,19 +27499,18 @@
     }
   ],
   "coverage": {
-    "scope": "Québec — 200 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 200 municipalités les plus peuplées selon le décret 2026. La carte ne présente que les municipalités avec des résultats. Les autres restent dans pendingMunicipalities.",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
-    "auditedAt": "2026-12-13",
-    "municipalities": 200,
-    "distributionSystems": 370,
-    "detailedLatestPublicReports": 284,
+    "auditedAt": "2026-12-14",
+    "municipalities": 168,
+    "distributionSystems": 327,
+    "detailedLatestPublicReports": 286,
     "reportYears": {
       "2020": 2,
       "2021": 5,
-      "2022": 1,
       "2023": 7,
-      "2024": 42,
-      "2025": 227
+      "2024": 38,
+      "2025": 234
     },
     "directoryOnlySystems": [
       {
@@ -28478,16 +27552,6 @@
         "municipality": "Rouyn-Noranda",
         "distribution": "X2081577",
         "reason": "Mont-Brun — bureau municipal : bilan municipal listé, extraction détaillée non encore vérifiée."
-      },
-      {
-        "municipality": "Saint-Lazare",
-        "distribution": "X0009412",
-        "reason": "Saddlebrook: aucun bilan chiffré vérifié lors de cette recherche."
-      },
-      {
-        "municipality": "Saint-Lazare",
-        "distribution": "X0009414",
-        "reason": "Saint-Louis: aucun bilan chiffré vérifié lors de cette recherche."
       },
       {
         "municipality": "Bécancour",
@@ -28613,11 +27677,6 @@
         "municipality": "Coaticook",
         "distribution": "X0008191",
         "reason": "Réseau répertorié au Québec. Aucun bilan annuel chiffré vérifié. Les dépassements restent inconnus."
-      },
-      {
-        "municipality": "Sainte-Brigitte-de-Laval",
-        "distribution": "X2159271",
-        "reason": "Aucun bilan distinct vérifié."
       },
       {
         "municipality": "Delson",
@@ -28752,7 +27811,7 @@
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à cinq villes alimentées par cette installation; ce sont cinq associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 200,
+    "geographicLocations": 168,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
     "summaryOnlyReports": 27,
     "summaryOnlyReportYears": {
@@ -28816,7 +27875,9 @@
         "Saint-Pascal",
         "Ham-Nord"
       ]
-    }
+    },
+    "municipalitiesReviewed": 200,
+    "distributionSystemsReviewed": 370
   },
   "geography": {
     "mapProvider": "OpenFreeMap",
@@ -28825,5 +27886,1106 @@
     "coordinateSourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search",
     "defaultPrecision": "municipal-centre",
     "facilityLocationPolicy": "Une installation est localisée distinctement uniquement lorsque son adresse publique officielle est confirmée."
-  }
+  },
+  "pendingMunicipalities": [
+    {
+      "id": "salaberry-de-valleyfield",
+      "name": "Salaberry-de-Valleyfield",
+      "region": "Montérégie",
+      "map": {
+        "x": 279.7,
+        "y": 511.6
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0008094",
+          "name": "Valleyfield",
+          "production": "X0008095",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 34772
+        }
+      ],
+      "coverageUrl": "https://www.ville.valleyfield.qc.ca/usine-de-filtration",
+      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
+      "location": {
+        "latitude": 45.25,
+        "longitude": -74.13333,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=377717"
+      },
+      "populationRank": 27,
+      "municipalPopulation": 47098,
+      "municipalityCode": "70052"
+    },
+    {
+      "id": "saint-constant",
+      "name": "Saint-Constant",
+      "region": "Montérégie",
+      "map": {
+        "x": 292.4,
+        "y": 518.8
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0009093",
+          "name": "Saint-Constant",
+          "production": "X0008160",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 26000
+        }
+      ],
+      "coverageUrl": "https://saint-constant.ca/fr/actualites/tests-d-eau-potable-certains-citoyens-seront-contactes-par-la-ville",
+      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
+      "location": {
+        "latitude": 45.37162,
+        "longitude": -73.57098,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=55854"
+      },
+      "populationRank": 36,
+      "municipalPopulation": 32108,
+      "municipalityCode": "67035"
+    },
+    {
+      "id": "westmount",
+      "name": "Westmount",
+      "region": "Montréal",
+      "map": {
+        "x": 290.1,
+        "y": 512
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X2084745",
+          "name": "Westmount",
+          "production": "X0008086 / X0008085",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 20687
+        }
+      ],
+      "coverageUrl": "https://westmount.org/fr/services/services-municipaux/gestion-de-leau",
+      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement. Bilan de Montréal non attribué au réseau local lors de cette recherche. Aucun résultat local imputé.",
+      "location": {
+        "latitude": 45.4855,
+        "longitude": -73.59675,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=388474"
+      },
+      "populationRank": 61,
+      "municipalPopulation": 20369,
+      "municipalityCode": "66032"
+    },
+    {
+      "id": "saint-colomban",
+      "name": "Saint-Colomban",
+      "region": "Laurentides",
+      "map": {
+        "x": 281.8,
+        "y": 494.1
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0009467",
+          "name": "Place de la Rochelle",
+          "production": "X0009470",
+          "source": "Puits tubulaire",
+          "populationDirectory": 670
+        },
+        {
+          "distribution": "X2170669",
+          "name": "Quartier de la Rivière",
+          "production": "X2141908",
+          "source": "Puits tubulaire",
+          "populationDirectory": 463
+        },
+        {
+          "distribution": "X2009554",
+          "name": "Rue Bédard",
+          "production": "90481383",
+          "source": "Puits tubulaire",
+          "populationDirectory": 355
+        },
+        {
+          "distribution": "X0009468",
+          "name": "Rue Phélan",
+          "production": "X0009469",
+          "source": "Puits tubulaire",
+          "populationDirectory": 1351
+        },
+        {
+          "distribution": "X2170655",
+          "name": "Sentiers Boisés du Village",
+          "production": "X2136968",
+          "source": "Puits tubulaire",
+          "populationDirectory": 270
+        }
+      ],
+      "coverageUrl": "https://st-colomban.qc.ca/faq/reseaux-daqueduc-aqua-gestion",
+      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
+      "location": {
+        "latitude": 45.7389,
+        "longitude": -74.13573,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=403498"
+      },
+      "populationRank": 66,
+      "municipalPopulation": 19127,
+      "municipalityCode": "75005"
+    },
+    {
+      "id": "deux-montagnes",
+      "name": "Deux-Montagnes",
+      "region": "Laurentides",
+      "map": {
+        "x": 281.9,
+        "y": 504.4
+      },
+      "systems": [
+        {
+          "distribution": "X0009543",
+          "name": "Deux-Montagnes",
+          "production": "X0010573",
+          "supplier": "Ville de Deux-Montagnes",
+          "source": "Lac des Deux Montagnes",
+          "treatment": "Chloration, filtration, ultraviolet et réduction de la corrosion"
+        }
+      ],
+      "coverageNote": "Réseau et station confirmés dans le répertoire du MELCCFP. Aucun bilan annuel chiffré n’était publié sur la page municipale de gestion de l’eau lors de la vérification du 1er août 2026; aucun résultat n’est imputé sans source.",
+      "coverageUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
+      "reports": [],
+      "location": {
+        "latitude": 45.54183,
+        "longitude": -73.89293,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search"
+      },
+      "populationRank": 67,
+      "municipalPopulation": 18482,
+      "municipalityCode": "72010"
+    },
+    {
+      "id": "gaspe",
+      "name": "Gaspé",
+      "region": "Gaspésie–Îles-de-la-Madeleine",
+      "map": {
+        "x": 437.6,
+        "y": 388.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0008449",
+          "name": "Anse-au-Griffon",
+          "production": "X1101278 / X2115711",
+          "source": "Puits tubulaire et rivière",
+          "populationDirectory": 80
+        },
+        {
+          "distribution": "90170259",
+          "name": "Anse-à-Valleau — Aqueduc la montagne",
+          "production": "X1101276",
+          "source": "Rivière et source à bassin unique",
+          "populationDirectory": 80
+        },
+        {
+          "distribution": "X0009055",
+          "name": "Centre-ville Gaspé",
+          "production": "X0009057",
+          "source": "Puits tubulaire",
+          "populationDirectory": 5670
+        },
+        {
+          "distribution": "X0009056",
+          "name": "Rivière-au-Renard",
+          "production": "X0009058",
+          "source": "Lac",
+          "populationDirectory": 4320
+        }
+      ],
+      "coverageUrl": "https://ville.gaspe.qc.ca/",
+      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
+      "location": {
+        "latitude": 48.82462,
+        "longitude": -64.47626,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=24671"
+      },
+      "populationRank": 77,
+      "municipalPopulation": 15503,
+      "municipalityCode": "03005"
+    },
+    {
+      "id": "beauharnois",
+      "name": "Beauharnois",
+      "region": "Montérégie",
+      "map": {
+        "x": 284.6,
+        "y": 514.5
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0009681",
+          "name": "Melocheville",
+          "production": "X0009682",
+          "source": "Puits tubulaire",
+          "populationDirectory": 3841
+        },
+        {
+          "distribution": "X0009677",
+          "name": "Beauharnois",
+          "production": "X0009678",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 10904
+        }
+      ],
+      "coverageUrl": "https://ville.beauharnois.qc.ca/services-a-la-population/info-eau",
+      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
+      "location": {
+        "latitude": 45.31942,
+        "longitude": -73.91695,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=4275"
+      },
+      "populationRank": 78,
+      "municipalPopulation": 15313,
+      "municipalityCode": "70022"
+    },
+    {
+      "id": "val-des-monts",
+      "name": "Val-des-Monts",
+      "region": "Outaouais",
+      "map": {
+        "x": 241.6,
+        "y": 489.4
+      },
+      "reports": [],
+      "systems": [],
+      "coverageUrl": "https://www.val-des-monts.net/municipalite-val-des-monts/rapport-duivi-de-la-qualite-de-leau/",
+      "coverageNote": "Aucun réseau municipal à clientèle principalement résidentielle répertorié pour cette municipalité le 7 décembre 2026. Les installations privées et les puits individuels ne sont pas évalués. Aucun résultat chiffré imputé. Aucun réseau municipal résidentiel dans le répertoire. Les rapports officiels consultés concernent notamment la qualité des lacs et non l’eau potable des résidences. Les puits individuels nécessitent des analyses propres.",
+      "location": {
+        "latitude": 45.665,
+        "longitude": -75.73442,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=72613"
+      },
+      "populationRank": 83,
+      "municipalPopulation": 14593,
+      "municipalityCode": "82015"
+    },
+    {
+      "id": "cantley",
+      "name": "Cantley",
+      "region": "Outaouais",
+      "map": {
+        "x": 240.5,
+        "y": 489.4
+      },
+      "reports": [],
+      "systems": [],
+      "coverageUrl": "https://cantley.ca/urbanisme-environnement-et-developpement-economique/environnement/eau/",
+      "coverageNote": "Aucun réseau municipal à clientèle principalement résidentielle répertorié pour cette municipalité le 7 décembre 2026. Les installations privées et les puits individuels ne sont pas évalués. Aucun résultat chiffré imputé. Aucun réseau municipal résidentiel dans le répertoire provincial; page municipale sur l’eau et les puits individuels. Les résultats d’eau de rivière ne sont pas assimilés à l’eau potable.",
+      "location": {
+        "latitude": 45.55102,
+        "longitude": -75.78339,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=234319"
+      },
+      "populationRank": 97,
+      "municipalPopulation": 12390,
+      "municipalityCode": "82020"
+    },
+    {
+      "id": "saint-sauveur",
+      "name": "Saint-Sauveur",
+      "region": "Laurentides",
+      "map": {
+        "x": 282.9,
+        "y": 490.7
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0008808",
+          "name": "Réseau principal",
+          "production": "X0008809 / X2095131",
+          "source": "Puits tubulaire",
+          "populationDirectory": 7480
+        },
+        {
+          "distribution": "X0008805",
+          "name": "Domaine Saint-Sauveur",
+          "production": "X0008806",
+          "source": "Puits tubulaire",
+          "populationDirectory": 256
+        }
+      ],
+      "coverageUrl": "https://www.vss.ca/services-aux-citoyens/informations/eau-potable-et-eaux-usees",
+      "coverageNote": "Réseau(x) confirmé(s) dans le répertoire provincial du 7 décembre 2026. Aucun résultat chiffré d'un bilan local vérifié lors de cette recherche. Les données manquantes ne signifient pas zéro dépassement.",
+      "location": {
+        "latitude": 45.89574,
+        "longitude": -74.15315,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/Fiche.aspx?no_seq=377892"
+      },
+      "populationRank": 99,
+      "municipalPopulation": 12145,
+      "municipalityCode": "77043"
+    },
+    {
+      "id": "saint-felicien",
+      "name": "Saint-Félicien",
+      "region": "Saguenay–Lac-Saint-Jean",
+      "map": {
+        "x": 316.3,
+        "y": 393.8
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0010097",
+          "name": "Saint-Félicien",
+          "production": "X0010098",
+          "source": "Puits tubulaire / Source à drains horizontaux",
+          "populationDirectory": 9464
+        }
+      ],
+      "location": {
+        "latitude": 48.65,
+        "longitude": -72.45,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-F%C3%A9licien_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 113,
+      "municipalPopulation": 10127,
+      "municipalityCode": "91042",
+      "coverageUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/resultats.asp",
+      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré de qualité de l’eau potable vérifié. Les dépassements restent inconnus."
+    },
+    {
+      "id": "roberval",
+      "name": "Roberval",
+      "region": "Saguenay–Lac-Saint-Jean",
+      "map": {
+        "x": 321.5,
+        "y": 398.7
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0010099",
+          "name": "Roberval",
+          "production": "X0010100",
+          "source": "Lac",
+          "populationDirectory": 9650
+        }
+      ],
+      "location": {
+        "latitude": 48.5175,
+        "longitude": -72.221944,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Roberval_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 114,
+      "municipalPopulation": 9871,
+      "municipalityCode": "91025",
+      "coverageUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/resultats.asp",
+      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré de qualité de l’eau potable vérifié. Les dépassements restent inconnus."
+    },
+    {
+      "id": "la-peche",
+      "name": "La Pêche",
+      "region": "Outaouais",
+      "map": {
+        "x": 235,
+        "y": 503.6
+      },
+      "reports": [],
+      "systems": [],
+      "location": {
+        "latitude": 45.683333,
+        "longitude": -75.983333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/La_P%C3%AAche"
+      },
+      "populationRank": 121,
+      "municipalPopulation": 9450,
+      "municipalityCode": "82035",
+      "coverageUrl": "https://www.villelapeche.qc.ca/citoyens/informations-pratiques/leau-potable/",
+      "coverageNote": "La Municipalité publie un suivi de la source de Wakefield. Il ne représente pas les puits individuels. Aucun bilan annuel municipal chiffré vérifié."
+    },
+    {
+      "id": "coaticook",
+      "name": "Coaticook",
+      "region": "Estrie",
+      "map": {
+        "x": 331.3,
+        "y": 523.9
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0008190",
+          "name": "Coaticook",
+          "production": "X0008193",
+          "source": "Puits tubulaire",
+          "populationDirectory": 8806
+        },
+        {
+          "distribution": "X0008191",
+          "name": "Secteur Barnston",
+          "production": "X0008192",
+          "source": "Puits tubulaire",
+          "populationDirectory": 360
+        }
+      ],
+      "location": {
+        "latitude": 45.133333,
+        "longitude": -71.8,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Coaticook_%28ville%29"
+      },
+      "populationRank": 125,
+      "municipalPopulation": 9163,
+      "municipalityCode": "44037",
+      "coverageUrl": "https://www.coaticook.ca/fr/services/reseau-aqueduc-et-egout.php",
+      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré vérifié. Les dépassements restent inconnus."
+    },
+    {
+      "id": "delson",
+      "name": "Delson",
+      "region": "Montérégie",
+      "map": {
+        "x": 291,
+        "y": 515.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0009092",
+          "name": "Delson",
+          "production": "X0008160",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 7233
+        }
+      ],
+      "location": {
+        "latitude": 45.366667,
+        "longitude": -73.55,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Delson"
+      },
+      "populationRank": 128,
+      "municipalPopulation": 8802,
+      "municipalityCode": "67025",
+      "coverageUrl": "https://ville.delson.qc.ca/services-aux-citoyens/travaux-publics/aqueduc-et-egouts/",
+      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré vérifié. Les dépassements restent inconnus."
+    },
+    {
+      "id": "hampstead",
+      "name": "Hampstead",
+      "region": "Montréal",
+      "map": {
+        "x": 289.1,
+        "y": 511
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Hampstead",
+          "distribution": "X0008962",
+          "production": "X0008086 / X0008085",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 7578
+        }
+      ],
+      "location": {
+        "latitude": 45.483333,
+        "longitude": -73.633333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Hampstead_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 144,
+      "municipalPopulation": 7466,
+      "municipalityCode": "66062",
+      "coverageUrl": "https://www.hampstead.qc.ca/fr/environnement/eau/plomb-dans-leau-potable/",
+      "coverageNote": "Information municipale sur le plomb disponible. Aucun bilan annuel complet vérifié."
+    },
+    {
+      "id": "la-sarre",
+      "name": "La Sarre",
+      "region": "Abitibi-Témiscamingue",
+      "map": {
+        "x": 165.6,
+        "y": 388.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "La Sarre",
+          "distribution": "X0010292",
+          "production": "X0010293",
+          "source": "Puits tubulaire",
+          "populationDirectory": 7200
+        }
+      ],
+      "location": {
+        "latitude": 48.8,
+        "longitude": -79,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/La_Sarre"
+      },
+      "populationRank": 150,
+      "municipalPopulation": 7186,
+      "municipalityCode": "87090",
+      "coverageUrl": "https://www.lasarre.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "l-ange-gardien-outaouais",
+      "name": "L’Ange-Gardien",
+      "region": "Outaouais",
+      "map": {
+        "x": 247.3,
+        "y": 507.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Quartier de l’Orée des Bois",
+          "distribution": "X2167226",
+          "production": "X2195222",
+          "source": "Puits tubulaire",
+          "populationDirectory": 225
+        }
+      ],
+      "location": {
+        "latitude": 45.583333,
+        "longitude": -75.45,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/L%27Ange-Gardien_%28Les_Collines-de-l%27Outaouais%29"
+      },
+      "populationRank": 152,
+      "municipalPopulation": 7122,
+      "municipalityCode": "82005",
+      "coverageUrl": "https://municipalitedelangegardien.com/",
+      "coverageNote": "Réseau du quartier de l’Orée des Bois. Aucun bilan annuel local vérifié. Le réseau X0009004 alimenté par Boischatel dessert la municipalité homonyme de la Côte-de-Beaupré."
+    },
+    {
+      "id": "notre-dame-du-mont-carmel",
+      "name": "Notre-Dame-du-Mont-Carmel",
+      "region": "Mauricie",
+      "map": {
+        "x": 311.7,
+        "y": 474
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Notre-Dame-du-Mont-Carmel",
+          "distribution": "X0009475",
+          "production": "X0009483 / X0009479",
+          "source": "Source à drains horizontaux / Puits tubulaire",
+          "populationDirectory": 6413
+        }
+      ],
+      "location": {
+        "latitude": 46.483333,
+        "longitude": -72.65,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Notre-Dame-du-Mont-Carmel"
+      },
+      "populationRank": 156,
+      "municipalPopulation": 6634,
+      "municipalityCode": "37235",
+      "coverageUrl": "https://www.mont-carmel.org/eau-potable",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "pontiac",
+      "name": "Pontiac",
+      "region": "Outaouais",
+      "map": {
+        "x": 231.6,
+        "y": 507.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Quyon",
+          "distribution": "X0009982",
+          "production": "X0009983",
+          "source": "Rivière",
+          "populationDirectory": 600
+        }
+      ],
+      "location": {
+        "latitude": 45.583333,
+        "longitude": -76.133333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Pontiac_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 157,
+      "municipalPopulation": 6541,
+      "municipalityCode": "82030",
+      "coverageUrl": "https://municipalitepontiac.com/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "lac-brome",
+      "name": "Lac-Brome",
+      "region": "Estrie",
+      "map": {
+        "x": 315,
+        "y": 520.8
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Lac-Brome",
+          "distribution": "X0008698",
+          "production": "X2047147 / X0008699",
+          "source": "Puits tubulaire / Source à drains horizontaux",
+          "populationDirectory": 3235
+        },
+        {
+          "distribution": "X0010854",
+          "name": "Parc de maisons mobiles West Brome",
+          "production": "X2026870",
+          "source": "Puits tubulaire",
+          "populationDirectory": 163
+        }
+      ],
+      "location": {
+        "latitude": 45.218889,
+        "longitude": -72.508611,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Lac-Brome"
+      },
+      "populationRank": 163,
+      "municipalPopulation": 6317,
+      "municipalityCode": "46075",
+      "coverageUrl": "https://lacbrome.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "beauceville",
+      "name": "Beauceville",
+      "region": "Chaudière-Appalaches",
+      "map": {
+        "x": 354.6,
+        "y": 484.5
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Beauceville",
+          "distribution": "X0008258",
+          "production": "X0008259",
+          "source": "Rivière",
+          "populationDirectory": 5300
+        }
+      ],
+      "location": {
+        "latitude": 46.2,
+        "longitude": -70.783333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Beauceville"
+      },
+      "populationRank": 165,
+      "municipalPopulation": 6255,
+      "municipalityCode": "27028",
+      "coverageUrl": "https://ville.beauceville.qc.ca/eau-potable-avis-debullition/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "oka",
+      "name": "Oka",
+      "region": "Laurentides",
+      "map": {
+        "x": 278.7,
+        "y": 511.6
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Oka – Puits",
+          "distribution": "X0009428",
+          "production": "X2092909",
+          "source": "Puits tubulaire",
+          "populationDirectory": 3000
+        },
+        {
+          "distribution": "X0009427",
+          "name": "Oka – Village",
+          "production": "X0009429",
+          "source": "Lac",
+          "populationDirectory": 2000
+        }
+      ],
+      "location": {
+        "latitude": 45.466667,
+        "longitude": -74.083333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Oka_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 169,
+      "municipalPopulation": 6124,
+      "municipalityCode": "72032",
+      "coverageUrl": "https://municipalite.oka.qc.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "richelieu",
+      "name": "Richelieu",
+      "region": "Montérégie",
+      "map": {
+        "x": 297.9,
+        "y": 512.2
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Richelieu",
+          "distribution": "X0008938",
+          "production": "18188581",
+          "source": "Rivière",
+          "populationDirectory": 5313
+        }
+      ],
+      "location": {
+        "latitude": 45.45,
+        "longitude": -73.25,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Richelieu_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 171,
+      "municipalPopulation": 6070,
+      "municipalityCode": "55057",
+      "coverageUrl": "https://ville.richelieu.qc.ca/avis-aux-citoyen-nes-analyse-deau/",
+      "coverageNote": "Eau fournie par la régie SECTEAU. Aucun bilan annuel local vérifié pour Richelieu."
+    },
+    {
+      "id": "vercheres",
+      "name": "Verchères",
+      "region": "Montérégie",
+      "map": {
+        "x": 295.6,
+        "y": 499.9
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Verchères",
+          "distribution": "X0008623",
+          "production": "X0008624",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 5844
+        }
+      ],
+      "location": {
+        "latitude": 45.783333,
+        "longitude": -73.35,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Verch%C3%A8res"
+      },
+      "populationRank": 177,
+      "municipalPopulation": 5823,
+      "municipalityCode": "59025",
+      "coverageUrl": "https://ville.vercheres.qc.ca/wp-content/uploads/2025/05/2025-05-05-pv.pdf",
+      "coverageNote": "Le procès-verbal mentionne le dépôt du bilan 2024. Aucun tableau annuel vérifié."
+    },
+    {
+      "id": "chertsey",
+      "name": "Chertsey",
+      "region": "Lanaudière",
+      "map": {
+        "x": 282.6,
+        "y": 485.7
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Chertsey – municipal",
+          "distribution": "X0008547",
+          "production": "X0008548",
+          "source": "Puits tubulaire",
+          "populationDirectory": 675
+        },
+        {
+          "name": "Lac Clermoustier",
+          "distribution": "X2094241",
+          "production": "X2100362",
+          "source": "Puits tubulaire",
+          "populationDirectory": 53
+        }
+      ],
+      "location": {
+        "latitude": 46.166667,
+        "longitude": -73.916667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Chertsey_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 181,
+      "municipalPopulation": 5683,
+      "municipalityCode": "62047",
+      "coverageUrl": "https://chertsey.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "saint-jean-de-matha",
+      "name": "Saint-Jean-de-Matha",
+      "region": "Lanaudière",
+      "map": {
+        "x": 291.4,
+        "y": 483.2
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Saint-Jean-de-Matha",
+          "distribution": "X0008738",
+          "production": "X0008739",
+          "source": "Puits tubulaire",
+          "populationDirectory": 1205
+        },
+        {
+          "distribution": "X1402476",
+          "name": "Aqueduc Belle-Montagne",
+          "production": "X1402477",
+          "source": "Puits tubulaire / Autre (souterraine)",
+          "populationDirectory": 50
+        }
+      ],
+      "location": {
+        "latitude": 46.233333,
+        "longitude": -73.533333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Jean-de-Matha"
+      },
+      "populationRank": 185,
+      "municipalPopulation": 5426,
+      "municipalityCode": "62015",
+      "coverageUrl": "https://municipalitestjeandematha.qc.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "saint-cyrille-de-wendover",
+      "name": "Saint-Cyrille-de-Wendover",
+      "region": "Centre-du-Québec",
+      "map": {
+        "x": 316.7,
+        "y": 494.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Saint-Cyrille-de-Wendover",
+          "distribution": "X0008887",
+          "production": "X0010740",
+          "source": "Rivière",
+          "populationDirectory": 2668
+        }
+      ],
+      "location": {
+        "latitude": 45.933333,
+        "longitude": -72.433333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Cyrille-de-Wendover"
+      },
+      "populationRank": 190,
+      "municipalPopulation": 5244,
+      "municipalityCode": "49070",
+      "coverageUrl": "https://stcyrille.qc.ca/services-aux-citoyens/eau-potable-et-eaux-usees-aqueduc-egouts-et-fosses-septiques/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "montreal-ouest",
+      "name": "Montréal-Ouest",
+      "region": "Montréal",
+      "map": {
+        "x": 288.8,
+        "y": 512.1
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Montréal-Ouest",
+          "distribution": "X0008899",
+          "production": "X0008086 / X0008085",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 5321
+        }
+      ],
+      "location": {
+        "latitude": 45.453611,
+        "longitude": -73.647222,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Montr%C3%A9al-Ouest"
+      },
+      "populationRank": 191,
+      "municipalPopulation": 5204,
+      "municipalityCode": "66047",
+      "coverageUrl": "https://montreal-west.ca/",
+      "coverageNote": "Aucun bilan propre au réseau local vérifié. Les résultats des usines montréalaises ne sont pas imputés à Montréal-Ouest."
+    },
+    {
+      "id": "temiscouata-sur-le-lac",
+      "name": "Témiscouata-sur-le-Lac",
+      "region": "Bas-Saint-Laurent",
+      "map": {
+        "x": 398.3,
+        "y": 429.6
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Témiscouata-sur-le-Lac",
+          "distribution": "X0008812",
+          "production": "X2124413",
+          "source": "Lac",
+          "populationDirectory": 4078
+        }
+      ],
+      "location": {
+        "latitude": 47.683333,
+        "longitude": -68.883333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/T%C3%A9miscouata-sur-le-Lac"
+      },
+      "populationRank": 192,
+      "municipalPopulation": 5202,
+      "municipalityCode": "13073",
+      "coverageUrl": "https://vplus-documents.s3.ca-central-1.amazonaws.com/temiscouata-sur-le-lac/_publication/fichiers/Rg%20281-21%20FINAL%20-%20Utilisation%20eau%20potable.pdf",
+      "coverageNote": "Règlement sur l’utilisation de l’eau disponible. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "saint-germain-de-grantham",
+      "name": "Saint-Germain-de-Grantham",
+      "region": "Centre-du-Québec",
+      "map": {
+        "x": 313.6,
+        "y": 498
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Saint-Germain-de-Grantham",
+          "distribution": "X0010799",
+          "production": "X0010740",
+          "source": "Rivière",
+          "populationDirectory": 4000
+        }
+      ],
+      "location": {
+        "latitude": 45.833333,
+        "longitude": -72.566667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Germain-de-Grantham"
+      },
+      "populationRank": 195,
+      "municipalPopulation": 5055,
+      "municipalityCode": "49048",
+      "coverageUrl": "https://st-germain.info/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "montreal-est",
+      "name": "Montréal-Est",
+      "region": "Montréal",
+      "map": {
+        "x": 291.8,
+        "y": 505.4
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Montréal-Est",
+          "distribution": "X2084744",
+          "production": "X0008085 / X0008086",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 5118
+        }
+      ],
+      "location": {
+        "latitude": 45.633333,
+        "longitude": -73.516667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Montr%C3%A9al-Est"
+      },
+      "populationRank": 197,
+      "municipalPopulation": 5038,
+      "municipalityCode": "66007",
+      "coverageUrl": "https://ville.montreal-est.qc.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    }
+  ]
 }
