@@ -17057,6 +17057,95 @@
       "municipalityCode": "34017"
     },
     {
+      "id": "farnham",
+      "name": "Farnham",
+      "region": "Estrie",
+      "map": {
+        "x": 304.2,
+        "y": 518.4
+      },
+      "reports": [
+        {
+          "id": "farnham-1-2025",
+          "network": "Usine de filtration de Farnham",
+          "year": "2025",
+          "installation": "X0008199",
+          "population": "11 340 (population totale)",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "mars 2026",
+          "responsible": "Ville de Farnham",
+          "file": "Bilan-eau-potable-2025.pdf",
+          "url": "https://ville.farnham.qc.ca/wp-content/uploads/2026/04/Bilan-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "56,7 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "144",
+              "analyzed": "144",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "144",
+              "analyzed": "144",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne des maxima trimestriels de 56,7 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008199",
+          "name": "Usine de filtration de Farnham",
+          "sourceReport": "farnham-1-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.283611,
+        "longitude": -72.976667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Farnham_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 106,
+      "municipalPopulation": 11341,
+      "municipalityCode": "46112"
+    },
+    {
       "id": "la-tuque",
       "name": "La Tuque",
       "region": "Mauricie",
@@ -17305,7 +17394,7 @@
         "source": "Wikipédia — coordonnées de la municipalité",
         "sourceUrl": "https://fr.wikipedia.org/wiki/La_Tuque"
       },
-      "populationRank": 106,
+      "populationRank": 107,
       "municipalPopulation": 11319,
       "municipalityCode": "90012"
     },
@@ -17524,7 +17613,7 @@
         "source": "Wikipédia — coordonnées de la municipalité",
         "sourceUrl": "https://fr.wikipedia.org/wiki/Montmagny_%28Qu%C3%A9bec%29"
       },
-      "populationRank": 107,
+      "populationRank": 108,
       "municipalPopulation": 11319,
       "municipalityCode": "18050"
     },
@@ -17613,7 +17702,7 @@
         "source": "Wikipédia — coordonnées de la municipalité",
         "sourceUrl": "https://fr.wikipedia.org/wiki/Contrec%C5%93ur_%28Qu%C3%A9bec%29"
       },
-      "populationRank": 108,
+      "populationRank": 109,
       "municipalPopulation": 10695,
       "municipalityCode": "59035"
     },
@@ -17702,7 +17791,7 @@
         "source": "Wikipédia — coordonnées de la municipalité",
         "sourceUrl": "https://fr.wikipedia.org/wiki/Bois-des-Filion"
       },
-      "populationRank": 109,
+      "populationRank": 110,
       "municipalPopulation": 10657,
       "municipalityCode": "73030"
     },
@@ -17791,25 +17880,374 @@
         "source": "Wikipédia — coordonnées de la municipalité",
         "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Zotique"
       },
-      "populationRank": 110,
+      "populationRank": 111,
       "municipalPopulation": 10452,
       "municipalityCode": "71025"
+    },
+    {
+      "id": "stoneham-et-tewkesbury",
+      "name": "Stoneham-et-Tewkesbury",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 341.3,
+        "y": 454.9
+      },
+      "reports": [
+        {
+          "id": "stoneham-et-tewkesbury-1-2025",
+          "network": "La Montagne",
+          "year": "2025",
+          "installation": "X0008075",
+          "population": "< 5 000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2026",
+          "responsible": "Municipalité des cantons unis de Stoneham-et-Tewkesbury",
+          "file": "la-montagne_bilan_qualite_eau_potable_2025.pdf",
+          "url": "https://www.villestoneham.com/storage/app/media/citoyens/environnement/eau-potable/la-montagne_bilan_qualite_eau_potable_2025.pdf",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le tableau indique un dépassement de cuivre en 2025. Le détail présente plutôt un résultat de plomb du 4 juillet 2024, exclu des événements 2025. Total à confirmer.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "stoneham-et-tewkesbury-2-2025",
+          "network": "Piedmont",
+          "year": "2025",
+          "installation": "X0008906",
+          "population": "21 à 1 000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2026",
+          "responsible": "Municipalité des cantons unis de Stoneham-et-Tewkesbury",
+          "file": "piedmont_bilan_qualite_eau_potable_2025.pdf",
+          "url": "https://www.villestoneham.com/storage/app/media/citoyens/environnement/eau-potable/piedmont_bilan_qualite_eau_potable_2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "stoneham-et-tewkesbury-3-2025",
+          "network": "Grands-Ducs",
+          "year": "2025",
+          "installation": "X2069043",
+          "population": "< 5 000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "mai 2025 (date inscrite)",
+          "responsible": "Municipalité des cantons unis de Stoneham-et-Tewkesbury",
+          "file": "grands-ducs_bilan_qualite_eau_potable_2025.pdf",
+          "url": "https://www.villestoneham.com/storage/app/media/citoyens/environnement/eau-potable/grands-ducs_bilan_qualite_eau_potable_2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "La date de publication inscrite précède la fin de la période 2025. Aucun dépassement indiqué pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "14",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "stoneham-et-tewkesbury-4-2025",
+          "network": "Raymond-Lortie",
+          "year": "2025",
+          "installation": "X21450218",
+          "population": "21 à 1 000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2026",
+          "responsible": "Municipalité des cantons unis de Stoneham-et-Tewkesbury",
+          "file": "raymond-lortie_bilan_qualite_eau_potable_2025.pdf",
+          "url": "https://www.villestoneham.com/storage/app/media/citoyens/environnement/eau-potable/raymond-lortie_bilan_qualite_eau_potable_2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le tableau mentionne deux analyses de cuivre sur un minimum indiqué de cinq.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "stoneham-et-tewkesbury-5-2025",
+          "network": "Parc des Draveurs",
+          "year": "2025",
+          "installation": "X2029836",
+          "population": "< 100",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2026",
+          "responsible": "Municipalité des cantons unis de Stoneham-et-Tewkesbury",
+          "file": "parc-des-draveurs_bilan_qualite_eau_potable_2025.pdf",
+          "url": "https://www.villestoneham.com/storage/app/media/citoyens/environnement/eau-potable/parc-des-draveurs_bilan_qualite_eau_potable_2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008075",
+          "name": "La Montagne",
+          "sourceReport": "stoneham-et-tewkesbury-1-2025"
+        },
+        {
+          "distribution": "X0008906",
+          "name": "Piedmont",
+          "sourceReport": "stoneham-et-tewkesbury-2-2025"
+        },
+        {
+          "distribution": "X2069043",
+          "name": "Grands-Ducs",
+          "sourceReport": "stoneham-et-tewkesbury-3-2025"
+        },
+        {
+          "distribution": "X21450218",
+          "name": "Raymond-Lortie",
+          "sourceReport": "stoneham-et-tewkesbury-4-2025"
+        },
+        {
+          "distribution": "X2029836",
+          "name": "Parc des Draveurs",
+          "sourceReport": "stoneham-et-tewkesbury-5-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.999167,
+        "longitude": -71.363889,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Stoneham-et-Tewkesbury"
+      },
+      "populationRank": 112,
+      "municipalPopulation": 10153,
+      "municipalityCode": "22035"
     }
   ],
   "coverage": {
-    "scope": "Québec — 110 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 112 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 110,
-    "distributionSystems": 225,
-    "detailedLatestPublicReports": 184,
+    "municipalities": 112,
+    "distributionSystems": 231,
+    "detailedLatestPublicReports": 189,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
       "2024": 26,
-      "2025": 145
+      "2025": 150
     },
     "directoryOnlySystems": [
       {
@@ -17970,16 +18408,16 @@
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à trois villes alimentées par cette installation; ce sont trois associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 110,
+    "geographicLocations": 112,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
-    "summaryOnlyReports": 11,
+    "summaryOnlyReports": 12,
     "summaryOnlyReportYears": {
       "2023": 1,
       "2024": 2,
-      "2025": 8
+      "2025": 9
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 100,
+    "municipalitiesWithPublicReports": 102,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -17996,7 +18434,7 @@
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 10452,
+      "minimumPopulation": 10153,
       "removedOutOfRank": [
         "Charlemagne",
         "Lorraine",
