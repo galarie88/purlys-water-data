@@ -16661,9 +16661,12 @@
       ],
       "systems": [
         {
-          "distribution": "318461570701",
+          "distribution": "X0010801",
           "name": "Saint-Raymond",
-          "sourceReport": "saint-raymond-1-2025"
+          "sourceReport": "saint-raymond-1-2025",
+          "production": "X0010802 / X2127478",
+          "source": "Puits tubulaire",
+          "populationDirectory": 5440
         },
         {
           "distribution": "X2012506",
@@ -16757,7 +16760,10 @@
         {
           "distribution": "X0008931",
           "name": "Marieville",
-          "sourceReport": "marieville-1-2025"
+          "sourceReport": "marieville-1-2025",
+          "production": "18188581",
+          "source": "Rivière",
+          "populationDirectory": 4900
         }
       ],
       "location": {
@@ -16846,7 +16852,10 @@
         {
           "distribution": "X0009380",
           "name": "L’Île-Perrot",
-          "sourceReport": "l-ile-perrot-1-2025"
+          "sourceReport": "l-ile-perrot-1-2025",
+          "production": "X0009381",
+          "source": "Lac",
+          "populationDirectory": 11281
         }
       ],
       "location": {
@@ -16943,9 +16952,12 @@
       ],
       "systems": [
         {
-          "distribution": "11171",
+          "distribution": "X0010476",
           "name": "Régie de l’eau de l’Île Perrot — réseau commun",
-          "sourceReport": "notre-dame-de-l-ile-perrot-regie-2025"
+          "sourceReport": "notre-dame-de-l-ile-perrot-regie-2025",
+          "production": "X0010436",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 10826
         }
       ],
       "location": {
@@ -17041,7 +17053,10 @@
         {
           "distribution": "X0010831",
           "name": "Pont-Rouge",
-          "sourceReport": "pont-rouge-1-2025"
+          "sourceReport": "pont-rouge-1-2025",
+          "production": "X2179621 / X0010835 / X2179623 / X2179622",
+          "source": "Puits tubulaire / Autre (souterraine)",
+          "populationDirectory": 6518
         }
       ],
       "location": {
@@ -17130,7 +17145,10 @@
         {
           "distribution": "X0008199",
           "name": "Usine de filtration de Farnham",
-          "sourceReport": "farnham-1-2025"
+          "sourceReport": "farnham-1-2025",
+          "production": "X0008200",
+          "source": "Rivière",
+          "populationDirectory": 9350
         }
       ],
       "location": {
@@ -17373,17 +17391,26 @@
         {
           "distribution": "X0010733",
           "name": "La Tuque",
-          "sourceReport": "la-tuque-1-2025"
+          "sourceReport": "la-tuque-1-2025",
+          "production": "X0010734",
+          "source": "Lac",
+          "populationDirectory": 9598
         },
         {
           "distribution": "X0009529",
           "name": "La Croche",
-          "sourceReport": "la-tuque-2-2025"
+          "sourceReport": "la-tuque-2-2025",
+          "production": "X0009530",
+          "source": "Puits tubulaire",
+          "populationDirectory": 167
         },
         {
           "distribution": "X0009537",
           "name": "Parent",
-          "sourceReport": "la-tuque-3-2025"
+          "sourceReport": "la-tuque-3-2025",
+          "production": "X0009538",
+          "source": "Rivière",
+          "populationDirectory": 470
         }
       ],
       "location": {
@@ -17592,7 +17619,10 @@
         {
           "distribution": "X0008217",
           "name": "Montmagny",
-          "sourceReport": "montmagny-1-2025"
+          "sourceReport": "montmagny-1-2025",
+          "production": "X0008218",
+          "source": "Rivière",
+          "populationDirectory": 10000
         },
         {
           "distribution": "X2173539",
@@ -17602,7 +17632,10 @@
         {
           "distribution": "X2173537",
           "name": "Montée de la Rivière-du-Sud",
-          "sourceReport": "montmagny-3-2025"
+          "sourceReport": "montmagny-3-2025",
+          "production": "X0008296",
+          "source": "Rivière",
+          "populationDirectory": 40
         }
       ],
       "location": {
@@ -17689,9 +17722,12 @@
       ],
       "systems": [
         {
-          "distribution": "151955890701",
+          "distribution": "X0010035",
           "name": "Contrecœur",
-          "sourceReport": "contrec-ur-1-2025"
+          "sourceReport": "contrec-ur-1-2025",
+          "production": "X0010036",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 10990
         }
       ],
       "location": {
@@ -17711,13 +17747,13 @@
       "name": "Bois-des-Filion",
       "region": "Laurentides",
       "map": {
-        "x": 286.1,
-        "y": 504.1
+        "x": 290.1,
+        "y": 500.3
       },
       "reports": [
         {
           "id": "bois-des-filion-1-2025",
-          "network": "Bois-des-Filion",
+          "network": "Réseau résidentiel",
           "year": "2025",
           "installation": "X0008866",
           "population": "10 120",
@@ -17774,22 +17810,103 @@
             }
           ],
           "events": []
+        },
+        {
+          "id": "bois-des-filion-industriel-2025",
+          "network": "Parc industriel",
+          "year": "2025",
+          "installation": "X2012882",
+          "population": "10 120 (bilan); 900 (répertoire MELCCFP)",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "1er février 2026",
+          "responsible": "Ville de Bois-des-Filion",
+          "file": "Analyse_eau_potable_bilan_annuel_2025_Industriel.pdf",
+          "url": "https://villebdf.ca/wp-content/uploads/2026/02/Analyse_eau_potable_bilan_annuel_2025_Industriel.pdf",
+          "exceedances": 1,
+          "thm": "Non indiquée",
+          "providerNote": "Réseau alimenté par Terrebonne. Le tableau compte un dépassement de coliformes totaux, tandis que la case narrative indique par erreur « Aucun dépassement ». La population de 10 120 inscrite au bilan semble copiée du réseau résidentiel; le répertoire ministériel indique 900 personnes.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 1,
+              "note": "80 UFC/100 mL le 15 juillet"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "15 juillet 2025",
+              "place": "Garage municipal",
+              "standard": "10 UFC/100 mL",
+              "result": "80 UFC/100 mL",
+              "action": "Avis d’ébullition dans le secteur industriel, Ministère informé et 11 analyses réalisées pour confirmer l’absence de coliformes totaux."
+            }
+          ]
         }
       ],
       "systems": [
         {
           "distribution": "X0008866",
-          "name": "Bois-des-Filion",
-          "sourceReport": "bois-des-filion-1-2025"
+          "name": "Réseau résidentiel",
+          "sourceReport": "bois-des-filion-1-2025",
+          "production": "X0008485",
+          "source": "Rivière",
+          "populationDirectory": 10045
+        },
+        {
+          "distribution": "X2012882",
+          "name": "Parc industriel",
+          "production": "24846859",
+          "supplier": "RAIM / Terrebonne",
+          "source": "Rivière",
+          "sourceReport": "bois-des-filion-industriel-2025",
+          "populationDirectory": 900
         }
       ],
       "location": {
-        "latitude": 45.670556,
-        "longitude": -73.763056,
-        "label": "Centre municipal approximatif",
+        "latitude": 45.669677,
+        "longitude": -73.755258,
+        "label": "Centre municipal",
         "precision": "municipal-centre",
-        "source": "Wikipédia — coordonnées de la municipalité",
-        "sourceUrl": "https://fr.wikipedia.org/wiki/Bois-des-Filion"
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search"
       },
       "populationRank": 110,
       "municipalPopulation": 10657,
@@ -17869,7 +17986,10 @@
         {
           "distribution": "X0008176",
           "name": "Saint-Zotique",
-          "sourceReport": "saint-zotique-1-2024"
+          "sourceReport": "saint-zotique-1-2024",
+          "production": "X0008177",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 7000
         }
       ],
       "location": {
@@ -18198,22 +18318,34 @@
         {
           "distribution": "X0008075",
           "name": "La Montagne",
-          "sourceReport": "stoneham-et-tewkesbury-1-2025"
+          "sourceReport": "stoneham-et-tewkesbury-1-2025",
+          "production": "X2092964",
+          "source": "Puits tubulaire",
+          "populationDirectory": 1500
         },
         {
           "distribution": "X0008906",
           "name": "Piedmont",
-          "sourceReport": "stoneham-et-tewkesbury-2-2025"
+          "sourceReport": "stoneham-et-tewkesbury-2-2025",
+          "production": "X2092964 / X0008908",
+          "source": "Puits tubulaire",
+          "populationDirectory": 500
         },
         {
           "distribution": "X2069043",
           "name": "Grands-Ducs",
-          "sourceReport": "stoneham-et-tewkesbury-3-2025"
+          "sourceReport": "stoneham-et-tewkesbury-3-2025",
+          "production": "X2063419",
+          "source": "Puits tubulaire",
+          "populationDirectory": 1343
         },
         {
-          "distribution": "X21450218",
+          "distribution": "X2145018",
           "name": "Raymond-Lortie",
-          "sourceReport": "stoneham-et-tewkesbury-4-2025"
+          "sourceReport": "stoneham-et-tewkesbury-4-2025",
+          "production": "X2133501",
+          "source": "Puits tubulaire",
+          "populationDirectory": 703
         },
         {
           "distribution": "X2029836",
@@ -18232,22 +18364,456 @@
       "populationRank": 112,
       "municipalPopulation": 10153,
       "municipalityCode": "22035"
+    },
+    {
+      "id": "saint-felicien",
+      "name": "Saint-Félicien",
+      "region": "Saguenay–Lac-Saint-Jean",
+      "map": {
+        "x": 316.3,
+        "y": 393.8
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0010097",
+          "name": "Saint-Félicien",
+          "production": "X0010098",
+          "source": "Puits tubulaire / Source à drains horizontaux",
+          "populationDirectory": 9464
+        }
+      ],
+      "location": {
+        "latitude": 48.65,
+        "longitude": -72.45,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-F%C3%A9licien_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 113,
+      "municipalPopulation": 10127,
+      "municipalityCode": "91042",
+      "coverageUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/resultats.asp",
+      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré de qualité de l’eau potable vérifié. Les dépassements restent inconnus."
+    },
+    {
+      "id": "roberval",
+      "name": "Roberval",
+      "region": "Saguenay–Lac-Saint-Jean",
+      "map": {
+        "x": 321.5,
+        "y": 398.7
+      },
+      "reports": [],
+      "systems": [
+        {
+          "distribution": "X0010099",
+          "name": "Roberval",
+          "production": "X0010100",
+          "source": "Lac",
+          "populationDirectory": 9650
+        }
+      ],
+      "location": {
+        "latitude": 48.5175,
+        "longitude": -72.221944,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Roberval_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 114,
+      "municipalPopulation": 9871,
+      "municipalityCode": "91025",
+      "coverageUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/resultats.asp",
+      "coverageNote": "Réseau répertorié au Québec. Aucun bilan annuel chiffré de qualité de l’eau potable vérifié. Les dépassements restent inconnus."
+    },
+    {
+      "id": "sainte-catherine-de-la-jacques-cartier",
+      "name": "Sainte-Catherine-de-la-Jacques-Cartier",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 352,
+        "y": 451
+      },
+      "reports": [
+        {
+          "id": "sainte-catherine-de-la-jacques-cartier-2025",
+          "network": "Sainte-Catherine-de-la-Jacques-Cartier",
+          "year": "2025",
+          "installation": "X0009238",
+          "population": "6 036",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "17 février 2026",
+          "responsible": "Ville de Sainte-Catherine-de-la-Jacques-Cartier",
+          "file": "bilan-annuel-de-la-qualite-eau-potable-2025.pdf",
+          "url": "https://www.villescjc.com/storage/app/media/aqueduc-egout/bilan-qualite-eau/bilan-annuel-de-la-qualite-eau-potable-2025.pdf",
+          "exceedances": 1,
+          "thm": "14,2 µg/L",
+          "providerNote": "Un dépassement de cuivre à 1,04 mg/L selon la norme de 1 mg/L imprimée au bilan. Le résident a été informé et quatre échantillons repris; résultats de reprise non indiqués. Le bilan porte le numéro 13431-1846-17-01; le répertoire provincial identifie la distribution comme X0009238 (5 328 personnes). La case d’exemption des substances organiques est cochée malgré la population déclarée; aucune donnée imputée. Tableaux métaux et THM vérifiés visuellement.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "14",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "14",
+              "exceedances": 1,
+              "note": "1,04 mg/L; norme 1 mg/L selon le bilan"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 14,2 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Cuivre",
+              "date": "4 août 2025",
+              "place": "14, rue de Grenoble",
+              "standard": "1,0 mg/L (bilan)",
+              "result": "1,04 mg/L",
+              "action": "Résident informé; quatre échantillons de reprise."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009238",
+          "name": "Sainte-Catherine-de-la-Jacques-Cartier",
+          "production": "X2119845 / X0010966 / X0009239 / X2119844",
+          "source": "Lac et puits tubulaires",
+          "sourceReport": "sainte-catherine-de-la-jacques-cartier-2025",
+          "populationDirectory": 5328
+        }
+      ],
+      "coverageUrl": "https://www.villescjc.com/services/infrastructures-et-services-techniques/aqueduc-et-egouts",
+      "coverageNote": "Repère schématique approximatif.",
+      "location": {
+        "latitude": 46.844858,
+        "longitude": -71.617538,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/recherche-de-noms-de-lieux/unique?id=EQVUG"
+      },
+      "populationRank": 115,
+      "municipalityCode": "22005",
+      "municipalPopulation": 9846
+    },
+    {
+      "id": "lorraine",
+      "name": "Lorraine",
+      "region": "Laurentides",
+      "map": {
+        "x": 288.6,
+        "y": 498.7
+      },
+      "systems": [
+        {
+          "distribution": "X0008856",
+          "name": "Lorraine",
+          "production": "X0008485",
+          "supplier": "Rosemère",
+          "source": "Rivière",
+          "populationDirectory": 9500
+        }
+      ],
+      "reports": [
+        {
+          "id": "lorraine-2025",
+          "network": "Lorraine",
+          "year": "2025",
+          "installation": "X0008856",
+          "population": "9 462",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "janvier 2026",
+          "responsible": "Louis Dumas, Ville de Lorraine",
+          "file": "Ville_Lorraine_bilan_annuel_2025.pdf",
+          "url": "https://lorraine.ca/storage/app/media/habiter/services/aqueduc-et-eau-potable/Ville_Lorraine_bilan_annuel_2025.pdf",
+          "exceedances": 0,
+          "thm": "54,56 µg/L",
+          "providerNote": "Réseau alimenté par l’usine de Rosemère. Le fichier et la page de garde portent sur 2025, mais le pied de page du modèle indique encore 2021.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "120",
+              "analyzed": "120",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "120",
+              "analyzed": "120",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moy. 54,56 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "location": {
+        "latitude": 45.659744,
+        "longitude": -73.776541,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+        "sourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search"
+      },
+      "populationRank": 116,
+      "municipalityCode": "73025",
+      "municipalPopulation": 9730
+    },
+    {
+      "id": "notre-dame-des-prairies",
+      "name": "Notre-Dame-des-Prairies",
+      "region": "Lanaudière",
+      "map": {
+        "x": 302.9,
+        "y": 485.5
+      },
+      "reports": [
+        {
+          "id": "notre-dame-des-prairies-2025",
+          "network": "Notre-Dame-des-Prairies",
+          "year": "2025",
+          "installation": "X0008676",
+          "population": "8 677",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 février 2026",
+          "responsible": "Ville de Notre-Dame-des-Prairies",
+          "file": "bilan-annuel-qualite-eau-potable-2025.pdf",
+          "url": "https://cdn.notredamedesprairies.com/wp-content/uploads/2026/03/bilan-annuel-qualite-eau-potable-2025.pdf",
+          "exceedances": 2,
+          "thm": "0 µg/L (valeur publiée)",
+          "providerNote": "Deux dépassements de plomb; avis et recommandations de la Santé publique transmis aux occupants. Le bilan imprime X008676, tandis que le répertoire provincial indique X0008676; ce dernier est retenu. La moyenne de THM est inscrite à 0 dans le bilan (19 analyses); valeur publiée conservée sans extrapolation. Les autres substances relèvent du fournisseur Joliette. La fontaine publique fait l’objet d’un bilan distinct, hors périmètre résidentiel.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "120",
+              "analyzed": "122",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "120",
+              "analyzed": "122",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 2,
+              "note": "Norme : 0,005 mg/L"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "14",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "19",
+              "exceedances": 0,
+              "note": "Moy. inscrite : 0 µg/L · norme 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Plomb",
+              "date": "27 août 2025",
+              "place": "5, avenue des Sapins",
+              "standard": "0,005 mg/L",
+              "result": "0,0161 mg/L",
+              "action": "Transmission aux occupants de l’avis de la Santé publique et des recommandations applicables."
+            },
+            {
+              "parameter": "Plomb",
+              "date": "27 août 2025",
+              "place": "58, avenue Pierre",
+              "standard": "0,005 mg/L",
+              "result": "0,0062 mg/L",
+              "action": "Transmission aux occupants de l’avis de la Santé publique et des recommandations applicables."
+            }
+          ]
+        },
+        {
+          "id": "notre-dame-des-prairies-fontaine-2025",
+          "network": "Fontaine d’eau sulfureuse",
+          "year": "2025",
+          "installation": "X2013302",
+          "population": "500 (annexe 0.1)",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 février 2025 (date inscrite)",
+          "responsible": "Ville de Notre-Dame-des-Prairies",
+          "file": "bilan-annuel-qualite-eau-potable-fontaine-eau-sulfureuse-2025.pdf",
+          "url": "https://cdn.notredamedesprairies.com/wp-content/uploads/2026/03/bilan-annuel-qualite-eau-potable-fontaine-eau-sulfureuse-2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Installation distincte du réseau municipal. Le bilan indique une analyse sur deux prévues pour chacun des paramètres plomb et cuivre. Sa date de publication précède la fin de la période.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "25",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "25",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008676",
+          "name": "Réseau municipal",
+          "production": "X0008098",
+          "supplier": "Joliette",
+          "source": "Rivière L’Assomption",
+          "sourceReport": "notre-dame-des-prairies-2025",
+          "populationDirectory": 9100
+        },
+        {
+          "distribution": "X2013302",
+          "name": "Fontaine d’eau sulfureuse",
+          "sourceReport": "notre-dame-des-prairies-fontaine-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.04297,
+        "longitude": -73.43381,
+        "label": "Centre municipal",
+        "precision": "municipal-centre",
+        "source": "Commission de toponymie du Québec",
+        "sourceUrl": "https://toponymie.gouv.qc.ca/ct/ToposWeb/fiche.aspx?no_seq=388194&v=imprimable"
+      },
+      "populationRank": 117,
+      "municipalityCode": "61030",
+      "municipalPopulation": 9627
     }
   ],
   "coverage": {
-    "scope": "Québec — 112 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 117 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 112,
-    "distributionSystems": 231,
-    "detailedLatestPublicReports": 189,
+    "municipalities": 117,
+    "distributionSystems": 238,
+    "detailedLatestPublicReports": 195,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
-      "2024": 26,
-      "2025": 150
+      "2024": 27,
+      "2025": 155
     },
     "directoryOnlySystems": [
       {
@@ -18404,11 +18970,21 @@
         "municipality": "Saint-Sauveur",
         "distribution": "X0008805",
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
+      },
+      {
+        "municipality": "Saint-Félicien",
+        "distribution": "X0010097",
+        "reason": "Réseau répertorié au Québec. Aucun bilan annuel chiffré de qualité de l’eau potable vérifié. Les dépassements restent inconnus."
+      },
+      {
+        "municipality": "Roberval",
+        "distribution": "X0010099",
+        "reason": "Réseau répertorié au Québec. Aucun bilan annuel chiffré de qualité de l’eau potable vérifié. Les dépassements restent inconnus."
       }
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à trois villes alimentées par cette installation; ce sont trois associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 112,
+    "geographicLocations": 117,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
     "summaryOnlyReports": 12,
     "summaryOnlyReportYears": {
@@ -18417,7 +18993,7 @@
       "2025": 9
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 102,
+    "municipalitiesWithPublicReports": 105,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -18428,22 +19004,22 @@
       "Beauharnois",
       "Val-des-Monts",
       "Cantley",
-      "Saint-Sauveur"
+      "Saint-Sauveur",
+      "Saint-Félicien",
+      "Roberval"
     ],
     "populationRanking": {
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 10153,
+      "minimumPopulation": 9627,
       "removedOutOfRank": [
         "Charlemagne",
-        "Lorraine",
         "Oka",
         "Pointe-Calumet",
         "Saint-Joseph-du-Lac",
         "Saint-Sulpice",
         "Crabtree",
-        "Notre-Dame-des-Prairies",
         "Berthierville",
         "Saint-Ambroise-de-Kildare",
         "Saint-Bernard",
@@ -18453,8 +19029,7 @@
         "Saint-Joseph-de-Beauce",
         "Saint-Pascal",
         "Donnacona",
-        "Ham-Nord",
-        "Sainte-Catherine-de-la-Jacques-Cartier"
+        "Ham-Nord"
       ]
     }
   },
