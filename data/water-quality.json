@@ -17055,22 +17055,761 @@
       "populationRank": 105,
       "municipalPopulation": 11351,
       "municipalityCode": "34017"
+    },
+    {
+      "id": "la-tuque",
+      "name": "La Tuque",
+      "region": "Mauricie",
+      "map": {
+        "x": 308.6,
+        "y": 438.8
+      },
+      "reports": [
+        {
+          "id": "la-tuque-1-2025",
+          "network": "La Tuque",
+          "year": "2025",
+          "installation": "X0010733",
+          "population": "9 197",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "16 février 2026",
+          "responsible": "Ville de La Tuque",
+          "file": "file-25255",
+          "url": "https://www.ville.latuque.qc.ca/file-25255",
+          "exceedances": 2,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Deux dépassements de plomb au tableau. Un seul résultat détaillé a pu être vérifié.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "108",
+              "analyzed": "120",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "108",
+              "analyzed": "168",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "20",
+              "exceedances": 2,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": [
+            {
+              "date": "12 août 2025",
+              "parameter": "Plomb",
+              "place": "Castleneau",
+              "standard": "0,005 mg/L",
+              "result": "0,011 mg/L",
+              "action": "Avis écrit au citoyen."
+            }
+          ]
+        },
+        {
+          "id": "la-tuque-2-2025",
+          "network": "La Croche",
+          "year": "2025",
+          "installation": "X0009529",
+          "population": "165",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "16 février 2026",
+          "responsible": "Ville de La Tuque",
+          "file": "file-25254",
+          "url": "https://www.ville.latuque.qc.ca/file-25254",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le tableau des incidents mentionne deux résultats de manganèse et un de fer. Retour à la conformité indiqué. Les unités et le total réglementaire ne sont pas explicités dans ce tableau.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": [
+            {
+              "date": "3 juin 2025",
+              "parameter": "Manganèse",
+              "place": "Rue Principale",
+              "standard": "0,121",
+              "result": "0,188",
+              "action": "Retour à la conformité."
+            },
+            {
+              "date": "3 juin 2025",
+              "parameter": "Fer",
+              "place": "Rue Principale",
+              "standard": "0,3",
+              "result": "0,5",
+              "action": "Retour à la conformité."
+            },
+            {
+              "date": "2 juillet 2025",
+              "parameter": "Manganèse",
+              "place": "Rue Principale",
+              "standard": "0,121",
+              "result": "0,296",
+              "action": "Retour à la conformité."
+            }
+          ]
+        },
+        {
+          "id": "la-tuque-3-2025",
+          "network": "Parent",
+          "year": "2025",
+          "installation": "X0009537",
+          "population": "314",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "16 février 2026",
+          "responsible": "Ville de La Tuque",
+          "file": "file-25253",
+          "url": "https://www.ville.latuque.qc.ca/file-25253",
+          "exceedances": 1,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Un dépassement de plomb au tableau. Date et concentration non vérifiées.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "36",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "36",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "14",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010733",
+          "name": "La Tuque",
+          "sourceReport": "la-tuque-1-2025"
+        },
+        {
+          "distribution": "X0009529",
+          "name": "La Croche",
+          "sourceReport": "la-tuque-2-2025"
+        },
+        {
+          "distribution": "X0009537",
+          "name": "Parent",
+          "sourceReport": "la-tuque-3-2025"
+        }
+      ],
+      "location": {
+        "latitude": 47.433333,
+        "longitude": -72.783333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/La_Tuque"
+      },
+      "populationRank": 106,
+      "municipalPopulation": 11319,
+      "municipalityCode": "90012"
+    },
+    {
+      "id": "montmagny",
+      "name": "Montmagny",
+      "region": "Chaudière-Appalaches",
+      "map": {
+        "x": 360,
+        "y": 455.5
+      },
+      "reports": [
+        {
+          "id": "montmagny-1-2025",
+          "network": "Montmagny",
+          "year": "2025",
+          "installation": "X0008217",
+          "population": "10 000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Montmagny",
+          "file": "20260320085848-bilan-qualite-montmagny-2025.pdf",
+          "url": "https://www.ville.montmagny.qc.ca/fichiersUpload/fichiers/20260320085848-bilan-qualite-montmagny-2025.pdf",
+          "exceedances": 0,
+          "thm": "36 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés. Le nombre d’analyses de THM indiqué est inférieur au minimum inscrit au bilan.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "120",
+              "analyzed": "134",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "120",
+              "analyzed": "134",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "Moyenne des maxima trimestriels de 36 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "montmagny-2-2025",
+          "network": "Jean-Baptiste-Casault",
+          "year": "2025",
+          "installation": "X2173539",
+          "population": "< 500",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Montmagny",
+          "file": "20260320085916-bilan-qualite-casault-2025.pdf",
+          "url": "https://www.ville.montmagny.qc.ca/fichiersUpload/fichiers/20260320085916-bilan-qualite-casault-2025.pdf",
+          "exceedances": 0,
+          "thm": "41 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne des maxima trimestriels de 41 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "montmagny-3-2025",
+          "network": "Montée de la Rivière-du-Sud",
+          "year": "2025",
+          "installation": "X2173537",
+          "population": "40",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Montmagny",
+          "file": "20260320085859-bilan-qualite-montee-2025.pdf",
+          "url": "https://www.ville.montmagny.qc.ca/fichiersUpload/fichiers/20260320085859-bilan-qualite-montee-2025.pdf",
+          "exceedances": 0,
+          "thm": "26 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés. Le nombre d’analyses de THM indiqué est inférieur au minimum inscrit au bilan.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "Moyenne des maxima trimestriels de 26 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008217",
+          "name": "Montmagny",
+          "sourceReport": "montmagny-1-2025"
+        },
+        {
+          "distribution": "X2173539",
+          "name": "Jean-Baptiste-Casault",
+          "sourceReport": "montmagny-2-2025"
+        },
+        {
+          "distribution": "X2173537",
+          "name": "Montée de la Rivière-du-Sud",
+          "sourceReport": "montmagny-3-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.983333,
+        "longitude": -70.55,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Montmagny_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 107,
+      "municipalPopulation": 11319,
+      "municipalityCode": "18050"
+    },
+    {
+      "id": "contrec-ur",
+      "name": "Contrecœur",
+      "region": "Montérégie",
+      "map": {
+        "x": 298.3,
+        "y": 497.4
+      },
+      "reports": [
+        {
+          "id": "contrec-ur-1-2025",
+          "network": "Contrecœur",
+          "year": "2025",
+          "installation": "151955890701",
+          "population": "10 545",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Contrecœur",
+          "file": "bilan-annuel-2025-qualiteeau.pdf",
+          "url": "https://www.ville.contrecoeur.qc.ca/storage/app/media/services/environnement/assainissement-de-eaux/bilan-annuel-2025-qualiteeau.pdf",
+          "exceedances": 0,
+          "thm": "34,27 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "120",
+              "analyzed": "134",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "120",
+              "analyzed": "134",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "14",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "17",
+              "exceedances": 0,
+              "note": "Moyenne des maxima trimestriels de 34,27 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "151955890701",
+          "name": "Contrecœur",
+          "sourceReport": "contrec-ur-1-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.85,
+        "longitude": -73.233333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Contrec%C5%93ur_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 108,
+      "municipalPopulation": 10695,
+      "municipalityCode": "59035"
+    },
+    {
+      "id": "bois-des-filion",
+      "name": "Bois-des-Filion",
+      "region": "Laurentides",
+      "map": {
+        "x": 286.1,
+        "y": 504.1
+      },
+      "reports": [
+        {
+          "id": "bois-des-filion-1-2025",
+          "network": "Bois-des-Filion",
+          "year": "2025",
+          "installation": "X0008866",
+          "population": "10 120",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "1er février 2026",
+          "responsible": "Ville de Bois-des-Filion",
+          "file": "Analyse_eau_potable_bilan_annuel_2025_Residentiel.pdf",
+          "url": "https://villebdf.ca/wp-content/uploads/2026/02/Analyse_eau_potable_bilan_annuel_2025_Residentiel.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Sur 132 prélèvements microbiologiques, 129 ont été analysés en 2025. Report au 12 janvier 2026 pour les échantillons du 23 décembre. Dix prélèvements chacun pour le cuivre et le plomb, nombre analysé non précisé.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "132",
+              "analyzed": "129",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "132",
+              "analyzed": "129",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008866",
+          "name": "Bois-des-Filion",
+          "sourceReport": "bois-des-filion-1-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.670556,
+        "longitude": -73.763056,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Bois-des-Filion"
+      },
+      "populationRank": 109,
+      "municipalPopulation": 10657,
+      "municipalityCode": "73030"
+    },
+    {
+      "id": "saint-zotique",
+      "name": "Saint-Zotique",
+      "region": "Montérégie",
+      "map": {
+        "x": 274.9,
+        "y": 519.6
+      },
+      "reports": [
+        {
+          "id": "saint-zotique-1-2024",
+          "network": "Saint-Zotique",
+          "year": "2024",
+          "installation": "X0008176",
+          "population": "10 245",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "5 février 2025",
+          "responsible": "Ville de Saint-Zotique",
+          "file": "bilan-annuel-potable-2024.pdf",
+          "url": "https://st-zotique.com/wp-content/uploads/bilan-annuel-potable-2024.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan historique de 2024, le plus récent repéré sur la page municipale de l’aqueduc. Aucun dépassement indiqué pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "132",
+              "analyzed": "132",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "132",
+              "analyzed": "132",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "18",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008176",
+          "name": "Saint-Zotique",
+          "sourceReport": "saint-zotique-1-2024"
+        }
+      ],
+      "location": {
+        "latitude": 45.25,
+        "longitude": -74.25,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Zotique"
+      },
+      "populationRank": 110,
+      "municipalPopulation": 10452,
+      "municipalityCode": "71025"
     }
   ],
   "coverage": {
-    "scope": "Québec — 105 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 110 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 105,
-    "distributionSystems": 216,
-    "detailedLatestPublicReports": 176,
+    "municipalities": 110,
+    "distributionSystems": 225,
+    "detailedLatestPublicReports": 184,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
-      "2024": 25,
-      "2025": 138
+      "2024": 26,
+      "2025": 145
     },
     "directoryOnlySystems": [
       {
@@ -17231,16 +17970,16 @@
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à trois villes alimentées par cette installation; ce sont trois associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 105,
+    "geographicLocations": 110,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
-    "summaryOnlyReports": 10,
+    "summaryOnlyReports": 11,
     "summaryOnlyReportYears": {
       "2023": 1,
       "2024": 2,
-      "2025": 7
+      "2025": 8
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 95,
+    "municipalitiesWithPublicReports": 100,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -17257,9 +17996,8 @@
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 11351,
+      "minimumPopulation": 10452,
       "removedOutOfRank": [
-        "Bois-des-Filion",
         "Charlemagne",
         "Lorraine",
         "Oka",
