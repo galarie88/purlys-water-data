@@ -24025,22 +24025,1048 @@
       "populationRank": 161,
       "municipalPopulation": 6416,
       "municipalityCode": "32033"
+    },
+    {
+      "id": "la-pocatiere",
+      "name": "La Pocatière",
+      "region": "Bas-Saint-Laurent",
+      "map": {
+        "x": 373.4,
+        "y": 443
+      },
+      "reports": [
+        {
+          "id": "la-pocatiere-1-2025",
+          "network": "Réseau principal",
+          "year": "2025",
+          "installation": "X0008613",
+          "population": "4123",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "19 janvier 2026",
+          "responsible": "Ville de La Pocatière",
+          "file": "Bilan-annuel-2025.pdf",
+          "url": "https://lapocatiere.ca/wp-content/uploads/2026/02/Bilan-annuel-2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "102",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "Le tableau indique 11 prélèvements et 12 analyses."
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "la-pocatiere-2-2025",
+          "network": "Route 132 Ouest et carré Saint-Louis",
+          "year": "2025",
+          "installation": "X2178894",
+          "population": "333",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 janvier 2026",
+          "responsible": "Ville de La Pocatière",
+          "file": "bilan-annuel-2025-X2178894-Route-132.pdf",
+          "url": "https://lapocatiere.ca/wp-content/uploads/2026/02/bilan-annuel-2025-X2178894-Route-132.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "21",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "21",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "11",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "la-pocatiere-3-2025",
+          "network": "Route 230 – Harton et rue Martineau",
+          "year": "2025",
+          "installation": "X2060171",
+          "population": "176",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 janvier 2026",
+          "responsible": "Ville de La Pocatière",
+          "file": "bilan-annuel-2025-X2060171.pdf",
+          "url": "https://lapocatiere.ca/wp-content/uploads/2026/02/bilan-annuel-2025-X2060171.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "21",
+              "analyzed": "23",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "21",
+              "analyzed": "23",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "11",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "la-pocatiere-4-2025",
+          "network": "3e Rang Ouest",
+          "year": "2025",
+          "installation": "X0008446",
+          "population": "150",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 janvier 2026",
+          "responsible": "Ville de La Pocatière",
+          "file": "bilan-annuel-2025-X0008446.pdf",
+          "url": "https://lapocatiere.ca/wp-content/uploads/2026/02/bilan-annuel-2025-X0008446.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "11",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "la-pocatiere-5-2025",
+          "network": "Chemin de la Station",
+          "year": "2025",
+          "installation": "19038553",
+          "population": "157",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 janvier 2026",
+          "responsible": "Ville de La Pocatière",
+          "file": "bilan-annuel-2025-19038553-Chemin-de-la-Station.pdf",
+          "url": "https://lapocatiere.ca/wp-content/uploads/2026/02/bilan-annuel-2025-19038553-Chemin-de-la-Station.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "21",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "21",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "11",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008613",
+          "name": "Réseau principal",
+          "sourceReport": "la-pocatiere-1-2025",
+          "production": "X0008614",
+          "source": "Rivière / Lac",
+          "populationDirectory": 5250
+        },
+        {
+          "distribution": "X2178894",
+          "name": "Route 132 Ouest et carré Saint-Louis",
+          "sourceReport": "la-pocatiere-2-2025"
+        },
+        {
+          "distribution": "X2060171",
+          "name": "Route 230 – Harton et rue Martineau",
+          "sourceReport": "la-pocatiere-3-2025"
+        },
+        {
+          "distribution": "X0008446",
+          "name": "3e Rang Ouest",
+          "sourceReport": "la-pocatiere-4-2025",
+          "production": "X0008614",
+          "source": "Lac / Rivière",
+          "populationDirectory": 150
+        },
+        {
+          "distribution": "19038553",
+          "name": "Chemin de la Station",
+          "sourceReport": "la-pocatiere-5-2025"
+        }
+      ],
+      "location": {
+        "latitude": 47.321944,
+        "longitude": -69.965833,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/La_Pocati%C3%A8re"
+      },
+      "populationRank": 162,
+      "municipalPopulation": 6344,
+      "municipalityCode": "14082"
+    },
+    {
+      "id": "lac-brome",
+      "name": "Lac-Brome",
+      "region": "Estrie",
+      "map": {
+        "x": 315,
+        "y": 520.8
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Lac-Brome",
+          "distribution": "X0008698",
+          "production": "X2047147 / X0008699",
+          "source": "Puits tubulaire / Source à drains horizontaux",
+          "populationDirectory": 3235
+        },
+        {
+          "distribution": "X0010854",
+          "name": "Parc de maisons mobiles West Brome",
+          "production": "X2026870",
+          "source": "Puits tubulaire",
+          "populationDirectory": 163
+        }
+      ],
+      "location": {
+        "latitude": 45.218889,
+        "longitude": -72.508611,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Lac-Brome"
+      },
+      "populationRank": 163,
+      "municipalPopulation": 6317,
+      "municipalityCode": "46075",
+      "coverageUrl": "https://lacbrome.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "les-coteaux",
+      "name": "Les Coteaux",
+      "region": "Montérégie",
+      "map": {
+        "x": 275.3,
+        "y": 518.4
+      },
+      "reports": [
+        {
+          "id": "les-coteaux-1-2024",
+          "network": "Les Coteaux",
+          "year": "2024",
+          "installation": "X0010776",
+          "population": "6316",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "29 janvier 2024 (date imprimée incohérente)",
+          "responsible": "Municipalité des Coteaux",
+          "file": "bilan_annuel_qualite_eau_2024.pdf",
+          "url": "https://les-coteaux.qc.ca/wp-content/uploads/2025/04/bilan_annuel_qualite_eau_2024.pdf",
+          "exceedances": 0,
+          "thm": "38 µg/L",
+          "providerNote": "Bilan 2024. La date de publication inscrite précède la fin de la période.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "126",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "126",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne de 38 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010776",
+          "name": "Les Coteaux",
+          "sourceReport": "les-coteaux-1-2024",
+          "production": "X0010777",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 5492
+        }
+      ],
+      "location": {
+        "latitude": 45.283333,
+        "longitude": -74.233333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Les_Coteaux"
+      },
+      "populationRank": 164,
+      "municipalPopulation": 6295,
+      "municipalityCode": "71033"
+    },
+    {
+      "id": "beauceville",
+      "name": "Beauceville",
+      "region": "Chaudière-Appalaches",
+      "map": {
+        "x": 354.6,
+        "y": 484.5
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Beauceville",
+          "distribution": "X0008258",
+          "production": "X0008259",
+          "source": "Rivière",
+          "populationDirectory": 5300
+        }
+      ],
+      "location": {
+        "latitude": 46.2,
+        "longitude": -70.783333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Beauceville"
+      },
+      "populationRank": 165,
+      "municipalPopulation": 6255,
+      "municipalityCode": "27028",
+      "coverageUrl": "https://ville.beauceville.qc.ca/eau-potable-avis-debullition/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "saint-cesaire",
+      "name": "Saint-Césaire",
+      "region": "Montérégie",
+      "map": {
+        "x": 303.6,
+        "y": 513.5
+      },
+      "reports": [
+        {
+          "id": "saint-cesaire-1-2026",
+          "network": "Saint-Césaire – certificats mensuels",
+          "year": "2026",
+          "installation": "X0008342",
+          "population": "Non indiqué",
+          "period": "Juillet 2026 seulement",
+          "publication": "Résultats de juillet 2026",
+          "responsible": "Ville de Saint-Césaire",
+          "file": "Analyses-deau-potable-Juillet-2026.pdf",
+          "url": "https://villesaintcesaire.com/wp-content/uploads/2026/09/Analyses-deau-potable-Juillet-2026.pdf",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Certificats de juillet uniquement. Certains échantillons sont arrivés au laboratoire à plus de 12 °C selon les commentaires du laboratoire. Aucun bilan annuel déduit.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "Non publié",
+              "analyzed": "8",
+              "exceedances": 0,
+              "note": "0 UFC/100 mL dans les huit prélèvements."
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "Non publié",
+              "analyzed": "8",
+              "exceedances": 0,
+              "note": "0 UFC/100 mL dans les huit prélèvements."
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "Non publié",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "0,1 UTN"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "3",
+              "exceedances": null,
+              "note": "Mesures ponctuelles de 9,0, 10,9 et 0,4 µg/L."
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008342",
+          "name": "Saint-Césaire – certificats mensuels",
+          "sourceReport": "saint-cesaire-1-2026",
+          "production": "X0008344",
+          "source": "Autre (souterraine) / Puits tubulaire",
+          "populationDirectory": 7020
+        }
+      ],
+      "location": {
+        "latitude": 45.416667,
+        "longitude": -73,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-C%C3%A9saire"
+      },
+      "populationRank": 166,
+      "municipalPopulation": 6157,
+      "municipalityCode": "55023"
+    },
+    {
+      "id": "mcmasterville",
+      "name": "McMasterville",
+      "region": "Montérégie",
+      "map": {
+        "x": 298.3,
+        "y": 508.5
+      },
+      "reports": [
+        {
+          "id": "mcmasterville-rievr-2025",
+          "network": "Régie de l’eau de la Vallée du Richelieu — bilan commun",
+          "year": "2025",
+          "installation": "X0010216",
+          "population": "87 984",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "5 mars 2026",
+          "responsible": "Régie intermunicipale de l’eau de la Vallée du Richelieu",
+          "file": "2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "url": "https://rievr.ca/wp-content/uploads/2026/03/2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "exceedances": null,
+          "thm": "Non indiquée",
+          "providerNote": "Rapport 2025 de la station de purification de la Régie, desservant plusieurs municipalités. Aucun dépassement déclaré dans les six paramètres du bilan commun. Les nombres ne sont pas des analyses spécifiques à cette ville; aucune conclusion de conformité locale n’est imputée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "96",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "92",
+              "analyzed": "93",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": [],
+          "sharedReport": true
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008179",
+          "name": "McMasterville",
+          "sourceReport": "mcmasterville-rievr-2025",
+          "production": "X0010216",
+          "source": "Rivière",
+          "populationDirectory": 5746
+        }
+      ],
+      "location": {
+        "latitude": 45.55,
+        "longitude": -73.233333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/McMasterville"
+      },
+      "populationRank": 167,
+      "municipalPopulation": 6134,
+      "municipalityCode": "57025"
+    },
+    {
+      "id": "sainte-anne-des-monts",
+      "name": "Sainte-Anne-des-Monts",
+      "region": "Gaspésie–Îles-de-la-Madeleine",
+      "map": {
+        "x": 453.1,
+        "y": 375.9
+      },
+      "reports": [
+        {
+          "id": "sainte-anne-des-monts-1-2025",
+          "network": "Sainte-Anne-des-Monts",
+          "year": "2025",
+          "installation": "X0008070",
+          "population": "5715",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "19 février 2026",
+          "responsible": "Ville de Sainte-Anne-des-Monts",
+          "file": "EAU-POTABLE-bilan-annuel-2025.pdf",
+          "url": "https://villesadm.net/wp-content/uploads/2026/05/EAU-POTABLE-bilan-annuel-2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le tableau de turbidité indique 12 analyses, mais le commentaire en mentionne 11. Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "105",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "105",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "38",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "38",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "12 au tableau, 11 selon le commentaire."
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008070",
+          "name": "Sainte-Anne-des-Monts",
+          "sourceReport": "sainte-anne-des-monts-1-2025",
+          "production": "X1100175",
+          "source": "Puits rayonnant / Puits tubulaire",
+          "populationDirectory": 5715
+        }
+      ],
+      "location": {
+        "latitude": 49.133333,
+        "longitude": -66.5,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Sainte-Anne-des-Monts"
+      },
+      "populationRank": 168,
+      "municipalPopulation": 6134,
+      "municipalityCode": "04037"
+    },
+    {
+      "id": "oka",
+      "name": "Oka",
+      "region": "Laurentides",
+      "map": {
+        "x": 278.7,
+        "y": 511.6
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Oka – Puits",
+          "distribution": "X0009428",
+          "production": "X2092909",
+          "source": "Puits tubulaire",
+          "populationDirectory": 3000
+        },
+        {
+          "distribution": "X0009427",
+          "name": "Oka – Village",
+          "production": "X0009429",
+          "source": "Lac",
+          "populationDirectory": 2000
+        }
+      ],
+      "location": {
+        "latitude": 45.466667,
+        "longitude": -74.083333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Oka_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 169,
+      "municipalPopulation": 6124,
+      "municipalityCode": "72032",
+      "coverageUrl": "https://municipalite.oka.qc.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "saint-pie",
+      "name": "Saint-Pie",
+      "region": "Montérégie",
+      "map": {
+        "x": 305.9,
+        "y": 510.4
+      },
+      "reports": [
+        {
+          "id": "saint-pie-1-2024",
+          "network": "Saint-Pie",
+          "year": "2024",
+          "installation": "X0008759",
+          "population": "3671",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "Signé le 4 février 2025",
+          "responsible": "Ville de Saint-Pie",
+          "file": "bilan-eau-potable.pdf",
+          "url": "https://villest-pie.ca/wp-content/uploads/2025/02/bilan-eau-potable.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan de 2024. Onze analyses de turbidité pour douze prélèvements.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-pie-2-2024",
+          "network": "Petit rang Saint-François",
+          "year": "2024",
+          "installation": "X2002966",
+          "population": "70",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "Signé le 4 février 2025",
+          "responsible": "Ville de Saint-Pie",
+          "file": "bilan-eau-potable-petit-rang.pdf",
+          "url": "https://villest-pie.ca/wp-content/uploads/2025/02/bilan-eau-potable-petit-rang.pdf",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan de 2024. Décompte des THM non vérifié.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008759",
+          "name": "Saint-Pie",
+          "sourceReport": "saint-pie-1-2024",
+          "production": "X2067353",
+          "source": "Lac / Rivière",
+          "populationDirectory": 4103
+        },
+        {
+          "distribution": "X2002966",
+          "name": "Petit rang Saint-François",
+          "sourceReport": "saint-pie-2-2024",
+          "production": "X0010032",
+          "source": "Rivière",
+          "populationDirectory": 77
+        }
+      ],
+      "location": {
+        "latitude": 45.5,
+        "longitude": -72.9,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Pie"
+      },
+      "populationRank": 170,
+      "municipalPopulation": 6084,
+      "municipalityCode": "54008"
+    },
+    {
+      "id": "richelieu",
+      "name": "Richelieu",
+      "region": "Montérégie",
+      "map": {
+        "x": 297.9,
+        "y": 512.2
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Richelieu",
+          "distribution": "X0008938",
+          "production": "18188581",
+          "source": "Rivière",
+          "populationDirectory": 5313
+        }
+      ],
+      "location": {
+        "latitude": 45.45,
+        "longitude": -73.25,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Richelieu_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 171,
+      "municipalPopulation": 6070,
+      "municipalityCode": "55057",
+      "coverageUrl": "https://ville.richelieu.qc.ca/avis-aux-citoyen-nes-analyse-deau/",
+      "coverageNote": "Eau fournie par la régie SECTEAU. Aucun bilan annuel local vérifié pour Richelieu."
     }
   ],
   "coverage": {
-    "scope": "Québec — 161 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 171 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 161,
-    "distributionSystems": 305,
-    "detailedLatestPublicReports": 241,
+    "municipalities": 171,
+    "distributionSystems": 322,
+    "detailedLatestPublicReports": 249,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
-      "2024": 34,
-      "2025": 194
+      "2024": 36,
+      "2025": 200
     },
     "directoryOnlySystems": [
       {
@@ -24267,22 +25293,53 @@
         "municipality": "Mont-Joli",
         "distribution": "X2207412",
         "reason": "Chemin Price alimenté par Price. Aucun bilan distinct vérifié."
+      },
+      {
+        "municipality": "Lac-Brome",
+        "distribution": "X0008698",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Lac-Brome",
+        "distribution": "X0010854",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Beauceville",
+        "distribution": "X0008258",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Oka",
+        "distribution": "X0009428",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Oka",
+        "distribution": "X0009427",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Richelieu",
+        "distribution": "X0008938",
+        "reason": "Eau fournie par la régie SECTEAU. Aucun bilan annuel local vérifié pour Richelieu."
       }
     ],
-    "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à quatre villes alimentées par cette installation; ce sont quatre associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
+    "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à cinq villes alimentées par cette installation; ce sont cinq associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 161,
+    "geographicLocations": 171,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
-    "summaryOnlyReports": 22,
+    "summaryOnlyReports": 25,
     "summaryOnlyReportYears": {
       "2020": 1,
       "2022": 1,
       "2023": 2,
-      "2024": 3,
-      "2025": 15
+      "2024": 4,
+      "2025": 16,
+      "2026": 1
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 141,
+    "municipalitiesWithPublicReports": 147,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -24303,15 +25360,18 @@
       "La Sarre",
       "L’Ange-Gardien",
       "Notre-Dame-du-Mont-Carmel",
-      "Pontiac"
+      "Pontiac",
+      "Lac-Brome",
+      "Beauceville",
+      "Oka",
+      "Richelieu"
     ],
     "populationRanking": {
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 6416,
+      "minimumPopulation": 6070,
       "removedOutOfRank": [
-        "Oka",
         "Saint-Sulpice",
         "Crabtree",
         "Berthierville",
