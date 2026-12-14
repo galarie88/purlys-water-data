@@ -18798,22 +18798,508 @@
       "populationRank": 117,
       "municipalityCode": "61030",
       "municipalPopulation": 9627
+    },
+    {
+      "id": "plessisville",
+      "name": "Plessisville",
+      "region": "Centre-du-Québec",
+      "map": {
+        "x": 331.6,
+        "y": 483.9
+      },
+      "reports": [
+        {
+          "id": "plessisville-1-2025",
+          "network": "Plessisville",
+          "year": "2025",
+          "installation": "X0008078",
+          "population": "8 709",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "28 janvier 2026",
+          "responsible": "Ville de Plessisville",
+          "file": "bilan-annuel 2025.pdf",
+          "url": "https://plessisville.quebec/storage/app/media/services/environnement-et-voirie/eau-potable-et-eaux-usees/bilan-annuel%202025.pdf",
+          "exceedances": 1,
+          "thm": "36,19 µg/L",
+          "providerNote": "Un dépassement isolé de coliformes totaux dans le quartier Domaine Somerset.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "108",
+              "analyzed": "108",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "108",
+              "analyzed": "108",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne de 36,19 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "date": "15 juillet 2025",
+              "parameter": "Coliformes atypiques et totaux",
+              "place": "Domaine Somerset",
+              "standard": "Voir le bilan",
+              "result": "Dépassement isolé",
+              "action": "Avis d’ébullition, distribution d’un communiqué, rinçage et augmentation de la chloration."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008078",
+          "name": "Plessisville",
+          "sourceReport": "plessisville-1-2025",
+          "production": "X0008079",
+          "source": "Rivière",
+          "populationDirectory": 8709
+        }
+      ],
+      "location": {
+        "latitude": 46.216667,
+        "longitude": -71.783333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Plessisville_%28ville%29"
+      },
+      "populationRank": 118,
+      "municipalPopulation": 9548,
+      "municipalityCode": "32043"
+    },
+    {
+      "id": "saint-remi",
+      "name": "Saint-Rémi",
+      "region": "Montérégie",
+      "map": {
+        "x": 289.5,
+        "y": 519
+      },
+      "reports": [
+        {
+          "id": "saint-remi-1-2025",
+          "network": "Saint-Rémi",
+          "year": "2025",
+          "installation": "X0010017",
+          "population": "8 097",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "13 février 2026",
+          "responsible": "Ville de Saint-Rémi",
+          "file": "Bilan-annuel-2025.pdf",
+          "url": "https://www.saint-remi.ca/wp-content/uploads/2026/02/Bilan-annuel-2025.pdf",
+          "exceedances": 2,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le réservoir Saint-Sauveur ne distribuait pas d’eau au réseau lors du prélèvement positif. Un autre dépassement concerne le manganèse au puits 13.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "108",
+              "analyzed": "218",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "108",
+              "analyzed": "218",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            },
+            {
+              "parameter": "Manganèse",
+              "minimum": "4",
+              "analyzed": "6",
+              "exceedances": 1,
+              "note": "Unités non précisées au tableau"
+            }
+          ],
+          "events": [
+            {
+              "date": "21 mai 2025",
+              "parameter": "Coliformes totaux",
+              "place": "Réservoir Saint-Sauveur",
+              "standard": "Absence",
+              "result": "Présence",
+              "action": "Désinfection des bassins. Réservoir hors distribution."
+            },
+            {
+              "date": "14 octobre 2025",
+              "parameter": "Manganèse",
+              "place": "Robinet du puits 13",
+              "standard": "0,12",
+              "result": "0,125",
+              "action": "Rinçage du réseau."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010017",
+          "name": "Saint-Rémi",
+          "sourceReport": "saint-remi-1-2025",
+          "production": "X0010018 / X2157458",
+          "source": "Puits tubulaire",
+          "populationDirectory": 7800
+        }
+      ],
+      "location": {
+        "latitude": 45.266667,
+        "longitude": -73.616667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-R%C3%A9mi_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 119,
+      "municipalPopulation": 9532,
+      "municipalityCode": "68055"
+    },
+    {
+      "id": "otterburn-park",
+      "name": "Otterburn Park",
+      "region": "Montérégie",
+      "map": {
+        "x": 298.7,
+        "y": 509.1
+      },
+      "reports": [
+        {
+          "id": "otterburn-park-rievr-2025",
+          "network": "Régie de l’eau de la Vallée du Richelieu — bilan commun",
+          "year": "2025",
+          "installation": "X0010216",
+          "population": "87 984",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "5 mars 2026",
+          "responsible": "Régie intermunicipale de l’eau de la Vallée du Richelieu",
+          "file": "2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "url": "https://rievr.ca/wp-content/uploads/2026/03/2025-Bilan-Annuel-Qualite-Eau-Potable_tr.pdf",
+          "exceedances": null,
+          "thm": "Non indiquée",
+          "providerNote": "Rapport 2025 de la station de purification de la Régie, desservant plusieurs municipalités. Aucun dépassement déclaré dans les six paramètres du bilan commun. Les nombres ne sont pas des analyses spécifiques à cette ville; aucune conclusion de conformité locale n’est imputée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "1 260",
+              "analyzed": "1 263",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "75",
+              "analyzed": "77",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "96",
+              "analyzed": "97",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "92",
+              "analyzed": "93",
+              "exceedances": 0,
+              "note": "—"
+            }
+          ],
+          "events": [],
+          "sharedReport": true
+        },
+        {
+          "id": "otterburn-park-1-2022",
+          "network": "Otterburn Park",
+          "year": "2022",
+          "installation": "X008435",
+          "population": "8 387",
+          "period": "1er janv. – 31 déc. 2022",
+          "publication": "22 février 2023",
+          "responsible": "Ville de Otterburn Park",
+          "file": "9.1a-annexe-bilan-2022-annuel.pdf",
+          "url": "https://www.opark.ca/wp-content/uploads/2026/10/9.1a-annexe-bilan-2022-annuel.pdf",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan local de 2022. Les cases de dépassement sont vides pour plusieurs paramètres. Le tableau indique 93 analyses de THM pour un minimum de 96.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "183",
+              "exceedances": null,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "183",
+              "exceedances": null,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": null,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "96",
+              "analyzed": "93",
+              "exceedances": null,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008435",
+          "name": "Otterburn Park",
+          "sourceReport": "otterburn-park-1-2022",
+          "production": "X0010216",
+          "source": "Rivière",
+          "populationDirectory": 8485
+        }
+      ],
+      "location": {
+        "latitude": 45.533333,
+        "longitude": -73.216667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Otterburn_Park"
+      },
+      "populationRank": 120,
+      "municipalPopulation": 9487,
+      "municipalityCode": "57030"
+    },
+    {
+      "id": "la-peche",
+      "name": "La Pêche",
+      "region": "Outaouais",
+      "map": {
+        "x": 235,
+        "y": 503.6
+      },
+      "reports": [],
+      "systems": [],
+      "location": {
+        "latitude": 45.683333,
+        "longitude": -75.983333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/La_P%C3%AAche"
+      },
+      "populationRank": 121,
+      "municipalPopulation": 9450,
+      "municipalityCode": "82035",
+      "coverageUrl": "https://www.villelapeche.qc.ca/citoyens/informations-pratiques/leau-potable/",
+      "coverageNote": "La Municipalité publie un suivi de la source de Wakefield. Il ne représente pas les puits individuels. Aucun bilan annuel municipal chiffré vérifié."
+    },
+    {
+      "id": "boischatel",
+      "name": "Boischatel",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 346.2,
+        "y": 458.6
+      },
+      "reports": [
+        {
+          "id": "boischatel-1-2025",
+          "network": "Aqueduc municipal",
+          "year": "2025",
+          "installation": "X0009110",
+          "population": "8 931",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "7 janvier 2026",
+          "responsible": "Municipalité de Boischatel",
+          "file": "bilan-boischatel-2025.pdf",
+          "url": "https://www.boischatel.ca/storage/app/media/citoyens/ma-propriete/eau-potable/bilan-boischatel-2025.pdf",
+          "exceedances": 0,
+          "thm": "20,3 µg/L",
+          "providerNote": "Aucun dépassement rapporté. Les décomptes individuels du plomb et du cuivre ne sont pas repris, car les colonnes extraites sont ambiguës.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "104",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "104",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non vérifié",
+              "analyzed": "Non vérifié",
+              "exceedances": 0,
+              "note": "Décompte non vérifié, voir le tableau original."
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non vérifié",
+              "analyzed": "Non vérifié",
+              "exceedances": 0,
+              "note": "Décompte non vérifié, voir le tableau original."
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne de 20,3 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009110",
+          "name": "Aqueduc municipal",
+          "sourceReport": "boischatel-1-2025",
+          "production": "X0009111",
+          "source": "Rivière",
+          "populationDirectory": 6213
+        }
+      ],
+      "location": {
+        "latitude": 46.9,
+        "longitude": -71.15,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Boischatel"
+      },
+      "populationRank": 122,
+      "municipalPopulation": 9298,
+      "municipalityCode": "21045"
     }
   ],
   "coverage": {
-    "scope": "Québec — 117 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 122 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 117,
-    "distributionSystems": 238,
-    "detailedLatestPublicReports": 195,
+    "municipalities": 122,
+    "distributionSystems": 242,
+    "detailedLatestPublicReports": 198,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
       "2024": 27,
-      "2025": 155
+      "2025": 158
     },
     "directoryOnlySystems": [
       {
@@ -18982,18 +19468,19 @@
         "reason": "Réseau répertorié au Québec. Aucun bilan annuel chiffré de qualité de l’eau potable vérifié. Les dépassements restent inconnus."
       }
     ],
-    "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à trois villes alimentées par cette installation; ce sont trois associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
+    "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à quatre villes alimentées par cette installation; ce sont quatre associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 117,
+    "geographicLocations": 122,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
-    "summaryOnlyReports": 12,
+    "summaryOnlyReports": 14,
     "summaryOnlyReportYears": {
+      "2022": 1,
       "2023": 1,
       "2024": 2,
-      "2025": 9
+      "2025": 10
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 105,
+    "municipalitiesWithPublicReports": 109,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -19006,13 +19493,14 @@
       "Cantley",
       "Saint-Sauveur",
       "Saint-Félicien",
-      "Roberval"
+      "Roberval",
+      "La Pêche"
     ],
     "populationRanking": {
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 9627,
+      "minimumPopulation": 9298,
       "removedOutOfRank": [
         "Charlemagne",
         "Oka",
