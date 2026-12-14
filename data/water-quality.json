@@ -19215,7 +19215,7 @@
           "url": "https://www.boischatel.ca/storage/app/media/citoyens/ma-propriete/eau-potable/bilan-boischatel-2025.pdf",
           "exceedances": 0,
           "thm": "20,3 µg/L",
-          "providerNote": "Aucun dépassement rapporté. Les décomptes individuels du plomb et du cuivre ne sont pas repris, car les colonnes extraites sont ambiguës.",
+          "providerNote": "Aucun dépassement déclaré. Le bilan indique une analyse de plomb et une analyse de cuivre.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
@@ -19233,17 +19233,17 @@
             },
             {
               "parameter": "Plomb",
-              "minimum": "Non vérifié",
-              "analyzed": "Non vérifié",
+              "minimum": "1",
+              "analyzed": "1",
               "exceedances": 0,
-              "note": "Décompte non vérifié, voir le tableau original."
+              "note": "—"
             },
             {
               "parameter": "Cuivre",
-              "minimum": "Non vérifié",
-              "analyzed": "Non vérifié",
+              "minimum": "1",
+              "analyzed": "1",
               "exceedances": 0,
-              "note": "Décompte non vérifié, voir le tableau original."
+              "note": "—"
             },
             {
               "parameter": "Turbidité",
@@ -19914,22 +19914,879 @@
       "populationRank": 130,
       "municipalPopulation": 8674,
       "municipalityCode": "67010"
+    },
+    {
+      "id": "lac-beauport",
+      "name": "Lac-Beauport",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 342.8,
+        "y": 456.1
+      },
+      "reports": [
+        {
+          "id": "lac-beauport-1-2025",
+          "network": "Puits municipal",
+          "year": "2025",
+          "installation": "13430483-07-01",
+          "population": "Environ 4 400",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "4 février 2026",
+          "responsible": "Municipalité de Lac-Beauport",
+          "file": "Bilan-Annuel-Qualite-de-leau-potable-2025.pdf",
+          "url": "https://lac-beauport.quebec/wp-content/uploads/2026/02/Bilan-Annuel-Qualite-de-leau-potable-2025.pdf",
+          "exceedances": 2,
+          "thm": "13,75 µg/L",
+          "providerNote": "Deux paramètres signalés lors du même prélèvement au club nautique. Le bilan ne présente qu’un résultat commun et ne précise pas de concentration distincte pour E. coli.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "15",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "15",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 13,75 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux et E. coli",
+              "date": "2 décembre 2025",
+              "place": "Club nautique",
+              "standard": "10 UFC/100 mL (ligne commune du bilan)",
+              "result": "80 UFC/100 mL (valeur unique publiée)",
+              "action": "Avis d’ébullition préventif et procédure de retour à la conformité."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009114",
+          "name": "Puits municipal",
+          "sourceReport": "lac-beauport-1-2025",
+          "production": "X0009115",
+          "source": "Puits tubulaire",
+          "populationDirectory": 4265
+        }
+      ],
+      "location": {
+        "latitude": 46.966667,
+        "longitude": -71.3,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Lac-Beauport"
+      },
+      "populationRank": 131,
+      "municipalPopulation": 8532,
+      "municipalityCode": "22040"
+    },
+    {
+      "id": "brownsburg-chatham",
+      "name": "Brownsburg-Chatham",
+      "region": "Laurentides",
+      "map": {
+        "x": 271.1,
+        "y": 503.6
+      },
+      "reports": [
+        {
+          "id": "brownsburg-chatham-1-2025",
+          "network": "Centre-ville et Saint-Philippe",
+          "year": "2025",
+          "installation": "X0009518",
+          "population": "3 405",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "26 mars 2026",
+          "responsible": "Ville de Brownsburg-Chatham",
+          "file": "Bilan-qualite-eau-potable_BC2025.pdf",
+          "url": "https://brownsburgchatham.ca/wp-content/uploads/2026/04/Bilan-qualite-eau-potable_BC2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "brownsburg-chatham-2-2025",
+          "network": "Saint-Philippe Est — réseau alimenté par Lachute",
+          "year": "2025",
+          "installation": "X0009517",
+          "population": "509",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "26 mars 2026",
+          "responsible": "Ville de Brownsburg-Chatham",
+          "file": "Bilan-qualite-eau-potable_LACHUTE2025.pdf",
+          "url": "https://brownsburgchatham.ca/wp-content/uploads/2026/04/Bilan-qualite-eau-potable_LACHUTE2025.pdf",
+          "exceedances": 2,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Deux dépassements de coliformes totaux. Des prélèvements supplémentaires ont été réalisés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "46",
+              "exceedances": 2,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "46",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "21 juillet 2025",
+              "place": "Restaurant, lavabo",
+              "standard": "10",
+              "result": "11",
+              "action": "Prélèvements supplémentaires pour le retour à la conformité."
+            },
+            {
+              "parameter": "Coliformes totaux",
+              "date": "29 septembre 2025",
+              "place": "Rue des Lilas",
+              "standard": "10",
+              "result": "> 80",
+              "action": "Prélèvements supplémentaires pour le retour à la conformité."
+            }
+          ]
+        },
+        {
+          "id": "brownsburg-chatham-3-2025",
+          "network": "Camping municipal",
+          "year": "2025",
+          "installation": "X0009519",
+          "population": "264 emplacements",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "26 mars 2026",
+          "responsible": "Ville de Brownsburg-Chatham",
+          "file": "Bilan-qualite-eau-potable_CAMPING2025.pdf",
+          "url": "https://brownsburgchatham.ca/wp-content/uploads/2026/04/Bilan-qualite-eau-potable_CAMPING2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009518",
+          "name": "Centre-ville et Saint-Philippe",
+          "sourceReport": "brownsburg-chatham-1-2025",
+          "production": "X0009520",
+          "source": "Rivière",
+          "populationDirectory": 3405
+        },
+        {
+          "distribution": "X0009517",
+          "name": "Saint-Philippe Est — réseau alimenté par Lachute",
+          "sourceReport": "brownsburg-chatham-2-2025",
+          "production": "X2118199",
+          "source": "Puits tubulaire",
+          "populationDirectory": 509
+        },
+        {
+          "distribution": "X0009519",
+          "name": "Camping municipal",
+          "sourceReport": "brownsburg-chatham-3-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.683333,
+        "longitude": -74.416667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Brownsburg-Chatham"
+      },
+      "populationRank": 132,
+      "municipalPopulation": 8491,
+      "municipalityCode": "76043"
+    },
+    {
+      "id": "la-malbaie",
+      "name": "La Malbaie",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 369.2,
+        "y": 430.7
+      },
+      "reports": [
+        {
+          "id": "la-malbaie-1-2025",
+          "network": "Cap-Malbaie",
+          "year": "2025",
+          "installation": "X0010792",
+          "population": "3 390",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 février 2026 (signature)",
+          "responsible": "Ville de La Malbaie",
+          "file": "Bilans-annuels_qualite_eau_compiles-2025.pdf",
+          "url": "https://drive.google.com/file/d/1wQRuqbs4rT2yudEPG_i18dbZNWTi8LUU/view?usp=drive_link",
+          "exceedances": 0,
+          "thm": "12,9 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 12,9 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "la-malbaie-2-2025",
+          "network": "Kane",
+          "year": "2025",
+          "installation": "X0010787",
+          "population": "4 005",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 février 2026 (signature)",
+          "responsible": "Ville de La Malbaie",
+          "file": "Bilans-annuels_qualite_eau_compiles-2025.pdf",
+          "url": "https://drive.google.com/file/d/1wQRuqbs4rT2yudEPG_i18dbZNWTi8LUU/view?usp=drive_link",
+          "exceedances": 0,
+          "thm": "11,25 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 11,25 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "la-malbaie-3-2025",
+          "network": "Pointe-au-Pic",
+          "year": "2025",
+          "installation": "X0010790",
+          "population": "1 473",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 février 2026 (signature)",
+          "responsible": "Ville de La Malbaie",
+          "file": "Bilans-annuels_qualite_eau_compiles-2025.pdf",
+          "url": "https://drive.google.com/file/d/1wQRuqbs4rT2yudEPG_i18dbZNWTi8LUU/view?usp=drive_link",
+          "exceedances": 2,
+          "thm": "4,6 µg/L",
+          "providerNote": "Un seul prélèvement est à l’origine des deux dépassements, pour les coliformes totaux et E. coli.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "108",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "108",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 4,6 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Coliformes totaux",
+              "date": "2025 (date non précisée)",
+              "standard": "10",
+              "result": "17",
+              "place": "Boulevard de Comporté",
+              "action": "Avis d’ébullition, surchloration et nouveaux prélèvements sur deux jours."
+            },
+            {
+              "parameter": "E. coli",
+              "date": "2025 (date non précisée)",
+              "standard": "0",
+              "result": "17",
+              "place": "Boulevard de Comporté",
+              "action": "Avis d’ébullition, surchloration et nouveaux prélèvements sur deux jours."
+            }
+          ]
+        },
+        {
+          "id": "la-malbaie-4-2025",
+          "network": "Sainte-Agnès",
+          "year": "2025",
+          "installation": "X0010794",
+          "population": "125",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 février 2026 (signature)",
+          "responsible": "Ville de La Malbaie",
+          "file": "Bilans-annuels_qualite_eau_compiles-2025.pdf",
+          "url": "https://drive.google.com/file/d/1wQRuqbs4rT2yudEPG_i18dbZNWTi8LUU/view?usp=drive_link",
+          "exceedances": 0,
+          "thm": "2,9 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "25",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "25",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 2,9 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "la-malbaie-5-2025",
+          "network": "Saint-Fidèle",
+          "year": "2025",
+          "installation": "X0010793",
+          "population": "293",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 février 2026 (signature)",
+          "responsible": "Ville de La Malbaie",
+          "file": "Bilans-annuels_qualite_eau_compiles-2025.pdf",
+          "url": "https://drive.google.com/file/d/1wQRuqbs4rT2yudEPG_i18dbZNWTi8LUU/view?usp=drive_link",
+          "exceedances": 0,
+          "thm": "14,4 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "25",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "25",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 14,4 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "la-malbaie-6-2025",
+          "network": "Sources-Joyeuses",
+          "year": "2025",
+          "installation": "X0010789",
+          "population": "930",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 février 2026 (signature)",
+          "responsible": "Ville de La Malbaie",
+          "file": "Bilans-annuels_qualite_eau_compiles-2025.pdf",
+          "url": "https://drive.google.com/file/d/1wQRuqbs4rT2yudEPG_i18dbZNWTi8LUU/view?usp=drive_link",
+          "exceedances": 0,
+          "thm": "6,7 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "26",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "26",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 6,7 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "la-malbaie-7-2025",
+          "network": "Mont Grand-Fonds",
+          "year": "2025",
+          "installation": "2103677",
+          "population": "Centre de ski",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 février 2026 (signature)",
+          "responsible": "Ville de La Malbaie",
+          "file": "Bilans-annuels_qualite_eau_compiles-2025.pdf",
+          "url": "https://drive.google.com/file/d/1wQRuqbs4rT2yudEPG_i18dbZNWTi8LUU/view?usp=drive_link",
+          "exceedances": 0,
+          "thm": "Sans objet",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "1",
+              "analyzed": "1",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "0",
+              "analyzed": "0",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010792",
+          "name": "Cap-Malbaie",
+          "sourceReport": "la-malbaie-1-2025",
+          "production": "X0008562",
+          "source": "Puits tubulaire",
+          "populationDirectory": 3390
+        },
+        {
+          "distribution": "X0010787",
+          "name": "Kane",
+          "sourceReport": "la-malbaie-2-2025",
+          "production": "X0010795",
+          "source": "Puits tubulaire",
+          "populationDirectory": 4005
+        },
+        {
+          "distribution": "X0010790",
+          "name": "Pointe-au-Pic",
+          "sourceReport": "la-malbaie-3-2025",
+          "production": "X0303873 / X2010712",
+          "source": "Puits tubulaire",
+          "populationDirectory": 1473
+        },
+        {
+          "distribution": "X0010794",
+          "name": "Sainte-Agnès",
+          "sourceReport": "la-malbaie-4-2025",
+          "production": "X0008783",
+          "source": "Puits tubulaire",
+          "populationDirectory": 170
+        },
+        {
+          "distribution": "X0010793",
+          "name": "Saint-Fidèle",
+          "sourceReport": "la-malbaie-5-2025",
+          "production": "X2016566",
+          "source": "Puits tubulaire",
+          "populationDirectory": 370
+        },
+        {
+          "distribution": "X0010789",
+          "name": "Sources-Joyeuses",
+          "sourceReport": "la-malbaie-6-2025",
+          "production": "X2004972",
+          "source": "Puits tubulaire",
+          "populationDirectory": 930
+        },
+        {
+          "distribution": "2103677",
+          "name": "Mont Grand-Fonds",
+          "sourceReport": "la-malbaie-7-2025"
+        }
+      ],
+      "location": {
+        "latitude": 47.652222,
+        "longitude": -70.149444,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/La_Malbaie"
+      },
+      "populationRank": 133,
+      "municipalPopulation": 8362,
+      "municipalityCode": "15013"
     }
   ],
   "coverage": {
-    "scope": "Québec — 130 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 133 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 130,
-    "distributionSystems": 252,
-    "detailedLatestPublicReports": 203,
+    "municipalities": 133,
+    "distributionSystems": 263,
+    "detailedLatestPublicReports": 214,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
       "2024": 29,
-      "2025": 161
+      "2025": 172
     },
     "directoryOnlySystems": [
       {
@@ -20120,7 +20977,7 @@
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à quatre villes alimentées par cette installation; ce sont quatre associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 130,
+    "geographicLocations": 133,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
     "summaryOnlyReports": 15,
     "summaryOnlyReportYears": {
@@ -20130,7 +20987,7 @@
       "2025": 10
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 115,
+    "municipalitiesWithPublicReports": 118,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -20152,7 +21009,7 @@
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 8674,
+      "minimumPopulation": 8362,
       "removedOutOfRank": [
         "Charlemagne",
         "Oka",
