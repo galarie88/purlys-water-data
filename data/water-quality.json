@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "municipalities": [
     {
       "id": "montreal",
@@ -16528,22 +16528,549 @@
       "populationRank": 100,
       "municipalPopulation": 12026,
       "municipalityCode": "78102"
+    },
+    {
+      "id": "saint-raymond",
+      "name": "Saint-Raymond",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 330.5,
+        "y": 458.9
+      },
+      "reports": [
+        {
+          "id": "saint-raymond-1-2025",
+          "network": "Saint-Raymond",
+          "year": "2025",
+          "installation": "318461570701",
+          "population": "6 426",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Saint-Raymond",
+          "file": "Bilan-qualite-de-leau-2025.pdf",
+          "url": "https://villesaintraymond.com/uploads/documents/pieces-jointes/Bilan-qualite-de-leau-2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "144",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "144",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "8",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "8",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "saint-raymond-2-2025",
+          "network": "Station Ski Saint-Raymond",
+          "year": "2025",
+          "installation": "X2012506",
+          "population": "57",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Saint-Raymond",
+          "file": "Bilan-qualie-de-leau-station-Ski-Saint-raymond-2026.pdf",
+          "url": "https://villesaintraymond.com/uploads/documents/pieces-jointes/Bilan-qualie-de-leau-station-Ski-Saint-raymond-2026.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement microbiologique ou de turbidité déclaré. Aucune analyse de plomb ou de cuivre et aucun décompte de THM indiqué.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "0",
+              "analyzed": "0",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "0",
+              "analyzed": "0",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "318461570701",
+          "name": "Saint-Raymond",
+          "sourceReport": "saint-raymond-1-2025"
+        },
+        {
+          "distribution": "X2012506",
+          "name": "Station Ski Saint-Raymond",
+          "sourceReport": "saint-raymond-2-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.891389,
+        "longitude": -71.8325,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Raymond"
+      },
+      "populationRank": 101,
+      "municipalPopulation": 11964,
+      "municipalityCode": "34128"
+    },
+    {
+      "id": "marieville",
+      "name": "Marieville",
+      "region": "Montérégie",
+      "map": {
+        "x": 299.8,
+        "y": 512.8
+      },
+      "reports": [
+        {
+          "id": "marieville-1-2025",
+          "network": "Marieville",
+          "year": "2025",
+          "installation": "X0008931",
+          "population": "11 490",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "17 février 2026",
+          "responsible": "Ville de Marieville",
+          "file": "DO-RAP-EX_BilanAnnuel_eau-potable_Marieville_2025-2.pdf",
+          "url": "https://contenu.maruche.ca/Fichiers/7e968aba-192a-e911-9b4c-00155d1b0914/Sites/97d2ac04-1a2a-e911-9b4c-00155d1b0914/Documents/DO-RAP-EX_BilanAnnuel_eau-potable_Marieville_2025-2.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "144",
+              "analyzed": "161",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "144",
+              "analyzed": "161",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008931",
+          "name": "Marieville",
+          "sourceReport": "marieville-1-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.433333,
+        "longitude": -73.166667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Marieville"
+      },
+      "populationRank": 102,
+      "municipalPopulation": 11947,
+      "municipalityCode": "55048"
+    },
+    {
+      "id": "l-ile-perrot",
+      "name": "L’Île-Perrot",
+      "region": "Montérégie",
+      "map": {
+        "x": 281.8,
+        "y": 514.7
+      },
+      "reports": [
+        {
+          "id": "l-ile-perrot-1-2025",
+          "network": "L’Île-Perrot",
+          "year": "2025",
+          "installation": "X0009380",
+          "population": "4 000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 mars 2026",
+          "responsible": "Ville de L’Île-Perrot",
+          "file": "ile-perrot-bilan-annuel-2025.pdf",
+          "url": "https://www.ile-perrot.qc.ca/storage/app/media/services/environnement/eau-potable-et-eaux-usees/ile-perrot-bilan-annuel-2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "144",
+              "analyzed": "144",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "144",
+              "analyzed": "144",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009380",
+          "name": "L’Île-Perrot",
+          "sourceReport": "l-ile-perrot-1-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.383333,
+        "longitude": -73.95,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/L%27%C3%8Ele-Perrot"
+      },
+      "populationRank": 103,
+      "municipalPopulation": 11924,
+      "municipalityCode": "71060"
+    },
+    {
+      "id": "notre-dame-de-l-ile-perrot",
+      "name": "Notre-Dame-de-l’Île-Perrot",
+      "region": "Montérégie",
+      "map": {
+        "x": 282.9,
+        "y": 515.9
+      },
+      "reports": [
+        {
+          "id": "notre-dame-de-l-ile-perrot-regie-2025",
+          "network": "Régie de l’eau de l’Île Perrot — réseau commun",
+          "year": "2025",
+          "installation": "11171",
+          "population": "28 973",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 avril 2026",
+          "responsible": "Régie de l’eau de l’Île Perrot",
+          "file": "Bilan-annuel-de-la-qualite-de-leau-potable-2025-1.pdf",
+          "url": "https://reip.ca/wp-content/uploads/2026/04/Bilan-annuel-de-la-qualite-de-leau-potable-2025-1.pdf",
+          "exceedances": null,
+          "thm": "46 µg/L",
+          "providerNote": "Les chiffres du tableau couvrent trois municipalités. Parmi les quatre dépassements du réseau commun, un résultat de plomb est localisé à Notre-Dame-de-l’Île-Perrot, rue des Ruisseaux. Le bilan 2025 porte des pieds de page datés de 2023.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "432",
+              "analyzed": "487",
+              "exceedances": 2,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "432",
+              "analyzed": "537",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "25",
+              "analyzed": "30",
+              "exceedances": 2,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "25",
+              "analyzed": "30",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "36",
+              "analyzed": "36",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "36",
+              "analyzed": "37",
+              "exceedances": 0,
+              "note": "Moy. 46 µg/L · norme annuelle 80 µg/L"
+            }
+          ],
+          "events": [
+            {
+              "parameter": "Plomb",
+              "date": "29 juillet 2025",
+              "place": "Rue des Ruisseaux, Notre-Dame-de-l’Île-Perrot",
+              "standard": "0,005 mg/L",
+              "result": "0,0630 mg/L",
+              "action": "Ville et citoyen informés."
+            }
+          ],
+          "sharedReport": true
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "11171",
+          "name": "Régie de l’eau de l’Île Perrot — réseau commun",
+          "sourceReport": "notre-dame-de-l-ile-perrot-regie-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.35,
+        "longitude": -73.9025,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Notre-Dame-de-l%27%C3%8Ele-Perrot"
+      },
+      "populationRank": 104,
+      "municipalPopulation": 11727,
+      "municipalityCode": "71065"
+    },
+    {
+      "id": "pont-rouge",
+      "name": "Pont-Rouge",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 333.5,
+        "y": 464.1
+      },
+      "reports": [
+        {
+          "id": "pont-rouge-1-2025",
+          "network": "Pont-Rouge",
+          "year": "2025",
+          "installation": "X0010831",
+          "population": "10 215",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "16 mars 2025 (date inscrite)",
+          "responsible": "Ville de Pont-Rouge",
+          "file": "2025-Bilan-Annuel-Qualité-Eau.pdf",
+          "url": "https://www.ville.pontrouge.qc.ca/wp-content/uploads/2020/11/2025-Bilan-Annuel-Qualit%C3%A9-Eau.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le bilan de 2025 est signé le 19 février 2026. La date de publication inscrite précède la fin de la période. Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "123",
+              "analyzed": "207",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "123",
+              "analyzed": "207",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "15",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "15",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "18",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            },
+            {
+              "parameter": "Nitrites + nitrates",
+              "minimum": "4",
+              "analyzed": "235",
+              "exceedances": 0,
+              "note": "Eau distribuée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010831",
+          "name": "Pont-Rouge",
+          "sourceReport": "pont-rouge-1-2025"
+        }
+      ],
+      "location": {
+        "latitude": 46.75,
+        "longitude": -71.7,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Pont-Rouge"
+      },
+      "populationRank": 105,
+      "municipalPopulation": 11351,
+      "municipalityCode": "34017"
     }
   ],
   "coverage": {
-    "scope": "Québec — 100 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 105 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
-    "auditedAt": "2026-12-12",
-    "municipalities": 100,
-    "distributionSystems": 210,
-    "detailedLatestPublicReports": 171,
+    "auditedAt": "2026-12-13",
+    "municipalities": 105,
+    "distributionSystems": 216,
+    "detailedLatestPublicReports": 176,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
       "2024": 25,
-      "2025": 133
+      "2025": 138
     },
     "directoryOnlySystems": [
       {
@@ -16702,18 +17229,18 @@
         "reason": "Bilan local chiffré non vérifié lors de cette recherche; données non imputées."
       }
     ],
-    "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à trois villes alimentées par cette installation; ce sont trois associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales.",
+    "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à trois villes alimentées par cette installation; ce sont trois associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 100,
-    "geographicPrecision": "Centres municipaux officiels; aucune adresse d’installation extrapolée.",
-    "summaryOnlyReports": 9,
+    "geographicLocations": 105,
+    "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
+    "summaryOnlyReports": 10,
     "summaryOnlyReportYears": {
       "2023": 1,
       "2024": 2,
-      "2025": 6
+      "2025": 7
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 90,
+    "municipalitiesWithPublicReports": 95,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -16730,7 +17257,7 @@
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 12026,
+      "minimumPopulation": 11351,
       "removedOutOfRank": [
         "Bois-des-Filion",
         "Charlemagne",
@@ -16758,7 +17285,7 @@
   "geography": {
     "mapProvider": "OpenFreeMap",
     "mapData": "OpenStreetMap",
-    "coordinateSource": "Base de données toponymiques du Canada (Ressources naturelles Canada)",
+    "coordinateSource": "Sources précisées dans chaque fiche municipale",
     "coordinateSourceUrl": "https://geonames.nrcan.gc.ca/search-place-names/search",
     "defaultPrecision": "municipal-centre",
     "facilityLocationPolicy": "Une installation est localisée distinctement uniquement lorsque son adresse publique officielle est confirmée."
