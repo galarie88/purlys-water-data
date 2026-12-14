@@ -20771,22 +20771,775 @@
       "populationRank": 133,
       "municipalPopulation": 8362,
       "municipalityCode": "15013"
+    },
+    {
+      "id": "rigaud",
+      "name": "Rigaud",
+      "region": "Montérégie",
+      "map": {
+        "x": 273.8,
+        "y": 511
+      },
+      "reports": [
+        {
+          "id": "rigaud-1-2024",
+          "network": "Usine Dr Émery-Lalonde",
+          "year": "2024",
+          "installation": "1",
+          "population": "5 665",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "21 mai 2025",
+          "responsible": "Ville de Rigaud",
+          "file": "Bilan-annuel-2024_Qualite-eau-potable_Reseau-urbain.pdf",
+          "url": "https://d12oqns8b3bfa8.cloudfront.net/rigaud/documentation-center/Bilan-annuel-2024_Qualite-eau-potable_Reseau-urbain.pdf?v=1748266216",
+          "exceedances": 0,
+          "thm": "6,86 µg/L",
+          "providerNote": "Les liens municipaux intitulés 2025 renvoient au bilan de 2024 publié le 21 mai 2025.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "11",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "11",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 6,86 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "rigaud-2-2024",
+          "network": "Puits Gauthier",
+          "year": "2024",
+          "installation": "2",
+          "population": "93",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "21 mai 2025",
+          "responsible": "Ville de Rigaud",
+          "file": "Bilan-annuel-2024_Qualite-eau-potable_Puits-Gauthier.pdf",
+          "url": "https://d12oqns8b3bfa8.cloudfront.net/rigaud/documentation-center/Bilan-annuel-2024_Qualite-eau-potable_Puits-Gauthier.pdf?v=1748266244",
+          "exceedances": 0,
+          "thm": "Sans objet",
+          "providerNote": "Les liens municipaux intitulés 2025 renvoient au bilan de 2024 publié le 21 mai 2025. Réseau non chloré, suivi des THM sans objet.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "26",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "26",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "3",
+              "analyzed": "3",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010810",
+          "name": "Usine Dr Émery-Lalonde",
+          "sourceReport": "rigaud-1-2024",
+          "production": "X0010819 / X0010817",
+          "source": "Puits tubulaire",
+          "populationDirectory": 5665
+        },
+        {
+          "distribution": "X0010814",
+          "name": "Puits Gauthier",
+          "sourceReport": "rigaud-2-2024",
+          "production": "X0010816",
+          "source": "Puits tubulaire",
+          "populationDirectory": 102
+        }
+      ],
+      "location": {
+        "latitude": 45.483333,
+        "longitude": -74.3,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Rigaud_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 134,
+      "municipalPopulation": 8167,
+      "municipalityCode": "71133"
+    },
+    {
+      "id": "acton-vale",
+      "name": "Acton Vale",
+      "region": "Montérégie",
+      "map": {
+        "x": 313.6,
+        "y": 504.8
+      },
+      "reports": [
+        {
+          "id": "acton-vale-1-2025",
+          "network": "Acton Vale",
+          "year": "2025",
+          "installation": "X0008755",
+          "population": "6 209",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "27 janvier 2026",
+          "responsible": "Ville de Acton Vale",
+          "file": "Bilan-annuel-2025.pdf",
+          "url": "https://ville.actonvale.qc.ca/wp-content/uploads/2026/01/Bilan-annuel-2025.pdf",
+          "exceedances": 0,
+          "thm": "54,9 µg/L",
+          "providerNote": "Le 7 juillet 2025, trois résultats ponctuels de THM (82,8, 84,6 et 81,8 µg/L) dépassaient 80 µg/L. La Ville a informé le Ministère et indique que la norme annuelle a été respectée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "106",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "106",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "20",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne de 54,9 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008755",
+          "name": "Acton Vale",
+          "sourceReport": "acton-vale-1-2025",
+          "production": "X0008756",
+          "source": "Rivière",
+          "populationDirectory": 6050
+        }
+      ],
+      "location": {
+        "latitude": 45.65,
+        "longitude": -72.566667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Acton_Vale"
+      },
+      "populationRank": 135,
+      "municipalPopulation": 7996,
+      "municipalityCode": "48028"
+    },
+    {
+      "id": "coteau-du-lac",
+      "name": "Coteau-du-Lac",
+      "region": "Montérégie",
+      "map": {
+        "x": 276.4,
+        "y": 517.8
+      },
+      "reports": [
+        {
+          "id": "coteau-du-lac-1-2025",
+          "network": "Usine de filtration municipale",
+          "year": "2025",
+          "installation": "199594930701",
+          "population": "6 828",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "mars 2026",
+          "responsible": "Ville de Coteau-du-Lac",
+          "file": "bilan-annuel-qualite-eau-potable-2025-CoteauDuLac.pdf",
+          "url": "https://coteau-du-lac.com/storage/app/media/services/services-aux-citoyens/traitement-des-eaux/bilan-annuel-qualite-eau-potable-2025-CoteauDuLac.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "La période indiquée est 2025 malgré les pieds de page datés de 2026. Aucun dépassement déclaré.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "coteau-du-lac-2-2025",
+          "network": "Parc industriel",
+          "year": "2025",
+          "installation": "199594930702",
+          "population": "0 (réseau industriel)",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "mars 2026",
+          "responsible": "Ville de Coteau-du-Lac",
+          "file": "bilan-annuel-qualite-eau-potable-parc-industriel-2025-CoteauDuLac.pdf",
+          "url": "https://coteau-du-lac.com/storage/app/media/services/services-aux-citoyens/traitement-des-eaux/bilan-annuel-qualite-eau-potable-parc-industriel-2025-CoteauDuLac.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Réseau entièrement industriel. La période indiquée est 2025 malgré les pieds de page datés de 2026. Aucun dépassement déclaré.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010399",
+          "name": "Usine de filtration municipale",
+          "sourceReport": "coteau-du-lac-1-2025",
+          "production": "X0010401",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 6606
+        },
+        {
+          "distribution": "199594930702",
+          "name": "Parc industriel",
+          "sourceReport": "coteau-du-lac-2-2025"
+        }
+      ],
+      "location": {
+        "latitude": 45.3,
+        "longitude": -74.183333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Coteau-du-Lac"
+      },
+      "populationRank": 136,
+      "municipalPopulation": 7846,
+      "municipalityCode": "71040"
+    },
+    {
+      "id": "donnacona",
+      "name": "Donnacona",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 332.4,
+        "y": 467.2
+      },
+      "reports": [
+        {
+          "id": "donnacona-1-2025",
+          "network": "Donnacona",
+          "year": "2025",
+          "installation": "X0008211",
+          "population": "7 850",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2 février 2026",
+          "responsible": "Ville de Donnacona",
+          "file": "file-24858",
+          "url": "https://villededonnacona.com/file-24858",
+          "exceedances": 0,
+          "thm": "46,50 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "104",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "20",
+              "exceedances": 0,
+              "note": "Moyenne de 46,50 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008211",
+          "name": "Donnacona",
+          "sourceReport": "donnacona-1-2025",
+          "production": "X0008212",
+          "source": "Rivière",
+          "populationDirectory": 7500
+        }
+      ],
+      "location": {
+        "latitude": 46.666667,
+        "longitude": -71.75,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Donnacona_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 137,
+      "municipalPopulation": 7809,
+      "municipalityCode": "34025"
+    },
+    {
+      "id": "baie-saint-paul",
+      "name": "Baie-Saint-Paul",
+      "region": "Capitale-Nationale",
+      "map": {
+        "x": 361.1,
+        "y": 438.2
+      },
+      "reports": [
+        {
+          "id": "baie-saint-paul-1-2024",
+          "network": "Baie-Saint-Paul",
+          "year": "2024",
+          "installation": "X0010829",
+          "population": "7 153",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "22 janvier 2025",
+          "responsible": "Ville de Baie-Saint-Paul",
+          "file": "bilan-annuel-2024-x0010829.pdf",
+          "url": "https://www.baiesaintpaul.com/storage/app/media/services/ma-propriete/eau-potable-et-eaux-usees/bilan-annuel-2024-x0010829.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan 2024, le plus récent repéré sur la page municipale. Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "128",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "128",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "11",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "21",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "baie-saint-paul-2-2024",
+          "network": "Domaine de la Montagne",
+          "year": "2024",
+          "installation": "X0011501",
+          "population": "Environ 150",
+          "period": "1er janv. – 31 déc. 2024",
+          "publication": "22 janvier 2025",
+          "responsible": "Ville de Baie-Saint-Paul",
+          "file": "bilan-annuel-2024-x0011501-domaine-montagne.pdf",
+          "url": "https://www.baiesaintpaul.com/storage/app/media/services/ma-propriete/eau-potable-et-eaux-usees/bilan-annuel-2024-x0011501-domaine-montagne.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Bilan 2024 du Domaine de la Montagne. Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0010829",
+          "name": "Baie-Saint-Paul",
+          "sourceReport": "baie-saint-paul-1-2024",
+          "production": "X2129308 / X0010830",
+          "source": "Puits tubulaire",
+          "populationDirectory": 6378
+        },
+        {
+          "distribution": "X0011501",
+          "name": "Domaine de la Montagne",
+          "sourceReport": "baie-saint-paul-2-2024",
+          "production": "X2114159",
+          "source": "Source à bassin unique",
+          "populationDirectory": 140
+        }
+      ],
+      "location": {
+        "latitude": 47.45,
+        "longitude": -70.5,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Baie-Saint-Paul"
+      },
+      "populationRank": 138,
+      "municipalPopulation": 7801,
+      "municipalityCode": "16013"
+    },
+    {
+      "id": "shefford",
+      "name": "Shefford",
+      "region": "Estrie",
+      "map": {
+        "x": 313.6,
+        "y": 515.9
+      },
+      "reports": [
+        {
+          "id": "shefford-1-2025",
+          "network": "Canton de Shefford",
+          "year": "2025",
+          "installation": "X2062146",
+          "population": "141",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "8 janvier 2025 (date inscrite)",
+          "responsible": "Municipalité du Canton de Shefford",
+          "file": "RQEP-art-53-3-Bilan-annuel-Canton-Shefford-2025.pdf",
+          "url": "https://cantonshefford.qc.ca/storage/app/media/services/environnement/eau-potable/RQEP-art-53-3-Bilan-annuel-Canton-Shefford-2025.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "La date inscrite précède la fin de la période 2025. Décompte des THM non indiqué.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2062146",
+          "name": "Canton de Shefford",
+          "sourceReport": "shefford-1-2025",
+          "production": "X2011649",
+          "source": "Puits tubulaire",
+          "populationDirectory": 247
+        }
+      ],
+      "location": {
+        "latitude": 45.35,
+        "longitude": -72.566667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Shefford_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 139,
+      "municipalPopulation": 7703,
+      "municipalityCode": "47035"
     }
   ],
   "coverage": {
-    "scope": "Québec — 133 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 139 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 133,
-    "distributionSystems": 263,
-    "detailedLatestPublicReports": 214,
+    "municipalities": 139,
+    "distributionSystems": 272,
+    "detailedLatestPublicReports": 223,
     "reportYears": {
       "2020": 1,
       "2021": 5,
       "2022": 1,
       "2023": 6,
-      "2024": 29,
-      "2025": 172
+      "2024": 33,
+      "2025": 177
     },
     "directoryOnlySystems": [
       {
@@ -20977,7 +21730,7 @@
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à quatre villes alimentées par cette installation; ce sont quatre associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 133,
+    "geographicLocations": 139,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
     "summaryOnlyReports": 15,
     "summaryOnlyReportYears": {
@@ -20987,7 +21740,7 @@
       "2025": 10
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 118,
+    "municipalitiesWithPublicReports": 124,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -21009,7 +21762,7 @@
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 8362,
+      "minimumPopulation": 7703,
       "removedOutOfRank": [
         "Charlemagne",
         "Oka",
@@ -21025,7 +21778,6 @@
         "Saint-Marc-des-Carrières",
         "Saint-Joseph-de-Beauce",
         "Saint-Pascal",
-        "Donnacona",
         "Ham-Nord"
       ]
     }
