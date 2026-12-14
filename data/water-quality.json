@@ -26011,22 +26011,1153 @@
       "municipalityCode": "62047",
       "coverageUrl": "https://chertsey.ca/",
       "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "orford",
+      "name": "Orford",
+      "region": "Estrie",
+      "map": {
+        "x": 322,
+        "y": 514.7
+      },
+      "reports": [
+        {
+          "id": "orford-1-2025",
+          "network": "Canton d’Orford",
+          "year": "2025",
+          "installation": "X2134687",
+          "population": "5500",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "12 mars 2025 (date imprimée incohérente)",
+          "responsible": "Municipalité du canton d’Orford",
+          "file": "RQEP-art-53.3-Bilan-annuel-orford-2025.pdf",
+          "url": "https://canton.orford.qc.ca/wp-content/uploads/2026/08/RQEP-art-53.3-Bilan-annuel-orford-2025.pdf",
+          "exceedances": 1,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Une non-conformité déclarée pour deux présences de coliformes totaux en 30 jours. La date de publication inscrite précède les événements.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "120",
+              "analyzed": "132",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "120",
+              "analyzed": "132",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": [
+            {
+              "date": "3 juillet 2025",
+              "parameter": "Coliformes totaux",
+              "place": "Point 1",
+              "standard": "Présence/absence",
+              "result": "Présence",
+              "action": "Déclaration de non-conformité pour deux présences en 30 jours."
+            },
+            {
+              "date": "9 juillet 2025",
+              "parameter": "Coliformes totaux",
+              "place": "Point 9",
+              "standard": "Présence/absence",
+              "result": "Présence",
+              "action": "Déclaration de non-conformité pour deux présences en 30 jours."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2134687",
+          "name": "Canton d’Orford",
+          "sourceReport": "orford-1-2025",
+          "production": "X2181914 / X2181915 / X2181905 / X2134686 / X2181909 / X2181910",
+          "source": "Puits tubulaire",
+          "populationDirectory": 8000
+        }
+      ],
+      "location": {
+        "latitude": 45.383333,
+        "longitude": -72.2,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Orford_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 182,
+      "municipalPopulation": 5624,
+      "municipalityCode": "45115"
+    },
+    {
+      "id": "hudson",
+      "name": "Hudson",
+      "region": "Montérégie",
+      "map": {
+        "x": 277.2,
+        "y": 512.2
+      },
+      "reports": [
+        {
+          "id": "hudson-1-2025",
+          "network": "Pointe-à-Raquette",
+          "year": "2025",
+          "installation": "X2047003",
+          "population": "110",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 février 2026",
+          "responsible": "Ville d’Hudson",
+          "file": "bilan-annuel-2025-PAR.pdf",
+          "url": "https://hudson.quebec/wp-content/uploads/2026/10/bilan-annuel-2025-PAR.pdf",
+          "exceedances": 1,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Un dépassement de turbidité à Pointe-à-Raquette, suivi d’un rinçage des conduites.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "48",
+              "analyzed": "48",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "48",
+              "analyzed": "48",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "14",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": [
+            {
+              "date": "9 septembre 2025",
+              "parameter": "Turbidité",
+              "place": "Rue Main",
+              "standard": "5 UTN",
+              "result": "5,9 UTN",
+              "action": "Rinçage des conduites."
+            }
+          ]
+        },
+        {
+          "id": "hudson-2-2025",
+          "network": "Les Vallées d’Hudson",
+          "year": "2025",
+          "installation": "X0009465",
+          "population": "263",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 février 2026",
+          "responsible": "Ville d’Hudson",
+          "file": "bilan-annuel-2025-HV.pdf",
+          "url": "https://hudson.quebec/wp-content/uploads/2026/10/bilan-annuel-2025-HV.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "48",
+              "analyzed": "48",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "48",
+              "analyzed": "48",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "hudson-3-2025",
+          "network": "Haute pression",
+          "year": "2025",
+          "installation": "X0009464",
+          "population": "1858",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 février 2026",
+          "responsible": "Ville d’Hudson",
+          "file": "bilan-annuel-2025-HP.pdf",
+          "url": "https://hudson.quebec/wp-content/uploads/2026/10/bilan-annuel-2025-HP.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "100",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "100",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "hudson-4-2025",
+          "network": "Basse pression",
+          "year": "2025",
+          "installation": "X2141482",
+          "population": "3715",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "20 février 2026",
+          "responsible": "Ville d’Hudson",
+          "file": "bilan-annuel-2025-BP.pdf",
+          "url": "https://hudson.quebec/wp-content/uploads/2026/10/bilan-annuel-2025-BP.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "101",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "101",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X2047003",
+          "name": "Pointe-à-Raquette",
+          "sourceReport": "hudson-1-2025",
+          "production": "X0010819 / X0010817",
+          "source": "Puits tubulaire",
+          "populationDirectory": 110
+        },
+        {
+          "distribution": "X0009465",
+          "name": "Les Vallées d’Hudson",
+          "sourceReport": "hudson-2-2025",
+          "production": "X2047004",
+          "source": "Puits tubulaire",
+          "populationDirectory": 263
+        },
+        {
+          "distribution": "X0009464",
+          "name": "Haute pression",
+          "sourceReport": "hudson-3-2025",
+          "production": "X0009466",
+          "source": "Puits tubulaire",
+          "populationDirectory": 1858
+        },
+        {
+          "distribution": "X2141482",
+          "name": "Basse pression",
+          "sourceReport": "hudson-4-2025",
+          "production": "X0009466",
+          "source": "Puits tubulaire",
+          "populationDirectory": 3715
+        }
+      ],
+      "location": {
+        "latitude": 45.45,
+        "longitude": -74.15,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Hudson_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 183,
+      "municipalPopulation": 5540,
+      "municipalityCode": "71100"
+    },
+    {
+      "id": "cookshire-eaton",
+      "name": "Cookshire-Eaton",
+      "region": "Estrie",
+      "map": {
+        "x": 335.1,
+        "y": 513.6
+      },
+      "reports": [
+        {
+          "id": "cookshire-eaton-1-2025",
+          "network": "Cookshire",
+          "year": "2025",
+          "installation": "134327290701",
+          "population": "1650",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Cookshire-Eaton",
+          "file": "2025_Bilan-annuel-qualite-eau-potable-Cookshire.pdf",
+          "url": "https://cookshire-eaton.qc.ca/wp-content/uploads/2026/03/2025_Bilan-annuel-qualite-eau-potable-Cookshire.pdf",
+          "exceedances": 0,
+          "thm": "19,85 µg/L",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 19,85 µg/L"
+            }
+          ],
+          "events": []
+        },
+        {
+          "id": "cookshire-eaton-2-2025",
+          "network": "Johnville – Mousquetaires",
+          "year": "2025",
+          "installation": "164724251751",
+          "population": "65",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Cookshire-Eaton",
+          "file": "2025_Bilan-annuel-qualite-eau-potable-Mousquetaires.pdf",
+          "url": "https://cookshire-eaton.qc.ca/wp-content/uploads/2026/03/2025_Bilan-annuel-qualite-eau-potable-Mousquetaires.pdf",
+          "exceedances": null,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le tableau de turbidité indique zéro dépassement mais le détail rapporte 8,8 UTN au puits 3. Attribution à l’eau distribuée non confirmée.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "2",
+              "analyzed": "2",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "14",
+              "exceedances": null,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": [
+            {
+              "date": "4 septembre 2025",
+              "parameter": "Turbidité",
+              "place": "Puits 3",
+              "standard": "5 UTN",
+              "result": "8,8 UTN",
+              "action": "Purge."
+            }
+          ]
+        },
+        {
+          "id": "cookshire-eaton-3-2025",
+          "network": "Sawyerville",
+          "year": "2025",
+          "installation": "134327861701",
+          "population": "780",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "31 mars 2026",
+          "responsible": "Ville de Cookshire-Eaton",
+          "file": "2025_Bilan-annuel-qualite-eau-potable-Sawyerville.pdf",
+          "url": "https://cookshire-eaton.qc.ca/wp-content/uploads/2026/03/2025_Bilan-annuel-qualite-eau-potable-Sawyerville.pdf",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "24",
+              "analyzed": "24",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "Non publié",
+              "analyzed": "Non publié",
+              "exceedances": null,
+              "note": "Aucun résultat disponible"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009313",
+          "name": "Cookshire",
+          "sourceReport": "cookshire-eaton-1-2025",
+          "production": "X0009314",
+          "source": "Rivière / Puits tubulaire",
+          "populationDirectory": 2000
+        },
+        {
+          "distribution": "X0010142",
+          "name": "Johnville – Mousquetaires",
+          "sourceReport": "cookshire-eaton-2-2025",
+          "production": "X2087718",
+          "source": "Puits tubulaire",
+          "populationDirectory": 150
+        },
+        {
+          "distribution": "X0009320",
+          "name": "Sawyerville",
+          "sourceReport": "cookshire-eaton-3-2025",
+          "production": "X0009321",
+          "source": "Puits tubulaire",
+          "populationDirectory": 800
+        }
+      ],
+      "location": {
+        "latitude": 45.413333,
+        "longitude": -71.630556,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Cookshire-Eaton"
+      },
+      "populationRank": 184,
+      "municipalPopulation": 5501,
+      "municipalityCode": "41038"
+    },
+    {
+      "id": "saint-jean-de-matha",
+      "name": "Saint-Jean-de-Matha",
+      "region": "Lanaudière",
+      "map": {
+        "x": 291.4,
+        "y": 483.2
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Saint-Jean-de-Matha",
+          "distribution": "X0008738",
+          "production": "X0008739",
+          "source": "Puits tubulaire",
+          "populationDirectory": 1205
+        },
+        {
+          "distribution": "X1402476",
+          "name": "Aqueduc Belle-Montagne",
+          "production": "X1402477",
+          "source": "Puits tubulaire / Autre (souterraine)",
+          "populationDirectory": 50
+        }
+      ],
+      "location": {
+        "latitude": 46.233333,
+        "longitude": -73.533333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Jean-de-Matha"
+      },
+      "populationRank": 185,
+      "municipalPopulation": 5426,
+      "municipalityCode": "62015",
+      "coverageUrl": "https://municipalitestjeandematha.qc.ca/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "saint-boniface",
+      "name": "Saint-Boniface",
+      "region": "Mauricie",
+      "map": {
+        "x": 307.9,
+        "y": 473.4
+      },
+      "reports": [
+        {
+          "id": "saint-boniface-1-2025",
+          "network": "Saint-Boniface",
+          "year": "2025",
+          "installation": "299505049",
+          "population": "405",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "2025 (année inscrite)",
+          "responsible": "Municipalité de Saint-Boniface",
+          "file": "file-25515",
+          "url": "https://saint-bo.ca/file-25515",
+          "exceedances": 0,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Le bilan indique 405 personnes desservies, contre 3 875 au répertoire. Périmètre à confirmer. Aucun dépassement déclaré pour les paramètres présentés.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "52",
+              "analyzed": "52",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "52",
+              "analyzed": "52",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "Non publié",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "Non publié",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "6",
+              "analyzed": "6",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008536",
+          "name": "Saint-Boniface",
+          "sourceReport": "saint-boniface-1-2025",
+          "production": "X0008538",
+          "source": "Puits tubulaire",
+          "populationDirectory": 3875
+        }
+      ],
+      "location": {
+        "latitude": 46.5,
+        "longitude": -72.816667,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Boniface_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 186,
+      "municipalPopulation": 5416,
+      "municipalityCode": "51085"
+    },
+    {
+      "id": "windsor",
+      "name": "Windsor",
+      "region": "Estrie",
+      "map": {
+        "x": 326.6,
+        "y": 507.9
+      },
+      "reports": [
+        {
+          "id": "windsor-1-2025",
+          "network": "Usine de filtration Marcel Bédard",
+          "year": "2025",
+          "installation": "116293260401",
+          "population": "5400",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "15 février 2026",
+          "responsible": "Ville de Windsor",
+          "file": "Bilan-de-la-qualite-de-leau-potable-de-Windsor-2025.pdf",
+          "url": "https://www.villedewindsor.qc.ca/wp-content/uploads/2026/09/Bilan-de-la-qualite-de-leau-potable-de-Windsor-2025.pdf",
+          "exceedances": 1,
+          "thm": "Moyenne annuelle non publiée",
+          "providerNote": "Un dépassement de plomb déclaré. La Ville indique que le second échantillonnage n’a détecté aucune trace de plomb.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "96",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "14",
+              "exceedances": 1,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "19",
+              "exceedances": 0,
+              "note": "Moyenne annuelle non indiquée"
+            }
+          ],
+          "events": [
+            {
+              "date": "11 septembre 2025",
+              "parameter": "Plomb",
+              "place": "Rue Principale Nord",
+              "standard": "0,005 mg/L",
+              "result": "0,144 mg/L",
+              "action": "Deuxième échantillonnage de quatre litres, aucune trace de plomb selon la Ville."
+            }
+          ]
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008201",
+          "name": "Usine de filtration Marcel Bédard",
+          "sourceReport": "windsor-1-2025",
+          "production": "X0500436",
+          "source": "Rivière",
+          "populationDirectory": 5500
+        }
+      ],
+      "location": {
+        "latitude": 45.566667,
+        "longitude": -72,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Windsor_%28Qu%C3%A9bec%29"
+      },
+      "populationRank": 187,
+      "municipalPopulation": 5400,
+      "municipalityCode": "42088"
+    },
+    {
+      "id": "saint-joseph-de-beauce",
+      "name": "Saint-Joseph-de-Beauce",
+      "region": "Chaudière-Appalaches",
+      "map": {
+        "x": 352.4,
+        "y": 480.5
+      },
+      "reports": [
+        {
+          "id": "saint-joseph-de-beauce-1-2025",
+          "network": "Saint-Joseph-de-Beauce",
+          "year": "2025",
+          "installation": "A50360288",
+          "population": "Moins de 5000",
+          "period": "1er janv. – 31 déc. 2025",
+          "publication": "23 février 2026 (couverture)",
+          "responsible": "Ville de Saint-Joseph-de-Beauce",
+          "file": "Bilan-annuel-Qualite-eau-potable-2025.pdf",
+          "url": "https://vsjb.ca/wp-content/uploads/Bilan-annuel-Qualite-eau-potable-2025.pdf",
+          "exceedances": 0,
+          "thm": "10,5 µg/L",
+          "providerNote": "Aucun dépassement signalé pour les paramètres présentés. La fiche intérieure indique février 2025 malgré la couverture datée de 2026.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "112",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "112",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "5",
+              "analyzed": "5",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "12",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "4",
+              "analyzed": "4",
+              "exceedances": 0,
+              "note": "Moyenne de 10,5 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0009897",
+          "name": "Saint-Joseph-de-Beauce",
+          "sourceReport": "saint-joseph-de-beauce-1-2025",
+          "production": "X2172506 / X0009898",
+          "source": "Puits tubulaire",
+          "populationDirectory": 3500
+        }
+      ],
+      "location": {
+        "latitude": 46.3075,
+        "longitude": -70.879444,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Joseph-de-Beauce"
+      },
+      "populationRank": 188,
+      "municipalPopulation": 5368,
+      "municipalityCode": "27043"
+    },
+    {
+      "id": "sainte-anne-de-bellevue",
+      "name": "Sainte-Anne-de-Bellevue",
+      "region": "Montréal",
+      "map": {
+        "x": 281.7,
+        "y": 513.9
+      },
+      "reports": [
+        {
+          "id": "sainte-anne-de-bellevue-1-2020",
+          "network": "Sainte-Anne-de-Bellevue",
+          "year": "2020",
+          "installation": "X0008126",
+          "population": "5038",
+          "period": "1er janv. – 31 déc. 2020",
+          "publication": "4 février 2021",
+          "responsible": "Ville de Sainte-Anne-de-Bellevue",
+          "file": "2020_Bilan_annuel_Sainte-Anne-De-Bellevue.pdf",
+          "url": "https://www.ville.sainte-anne-de-bellevue.qc.ca/client_file/upload/pdf/environnement/2020_Bilan_annuel_Sainte-Anne-De-Bellevue.pdf",
+          "exceedances": 0,
+          "thm": "65,7 µg/L",
+          "providerNote": "Bilan historique de 2020. Aucun bilan annuel plus récent vérifié pour cette installation.",
+          "rows": [
+            {
+              "parameter": "Coliformes totaux",
+              "minimum": "96",
+              "analyzed": "98",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Coliformes fécaux / E. coli",
+              "minimum": "96",
+              "analyzed": "98",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Plomb",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Cuivre",
+              "minimum": "10",
+              "analyzed": "10",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Turbidité",
+              "minimum": "12",
+              "analyzed": "13",
+              "exceedances": 0,
+              "note": "—"
+            },
+            {
+              "parameter": "Trihalométhanes totaux",
+              "minimum": "16",
+              "analyzed": "16",
+              "exceedances": 0,
+              "note": "Moyenne de 65,7 µg/L"
+            }
+          ],
+          "events": []
+        }
+      ],
+      "systems": [
+        {
+          "distribution": "X0008126",
+          "name": "Sainte-Anne-de-Bellevue",
+          "sourceReport": "sainte-anne-de-bellevue-1-2020",
+          "production": "X0009132",
+          "source": "Rivière",
+          "populationDirectory": 5337
+        }
+      ],
+      "location": {
+        "latitude": 45.403889,
+        "longitude": -73.9525,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Sainte-Anne-de-Bellevue"
+      },
+      "populationRank": 189,
+      "municipalPopulation": 5337,
+      "municipalityCode": "66117"
+    },
+    {
+      "id": "saint-cyrille-de-wendover",
+      "name": "Saint-Cyrille-de-Wendover",
+      "region": "Centre-du-Québec",
+      "map": {
+        "x": 316.7,
+        "y": 494.3
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Saint-Cyrille-de-Wendover",
+          "distribution": "X0008887",
+          "production": "X0010740",
+          "source": "Rivière",
+          "populationDirectory": 2668
+        }
+      ],
+      "location": {
+        "latitude": 45.933333,
+        "longitude": -72.433333,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Saint-Cyrille-de-Wendover"
+      },
+      "populationRank": 190,
+      "municipalPopulation": 5244,
+      "municipalityCode": "49070",
+      "coverageUrl": "https://stcyrille.qc.ca/services-aux-citoyens/eau-potable-et-eaux-usees-aqueduc-egouts-et-fosses-septiques/",
+      "coverageNote": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+    },
+    {
+      "id": "montreal-ouest",
+      "name": "Montréal-Ouest",
+      "region": "Montréal",
+      "map": {
+        "x": 288.8,
+        "y": 512.1
+      },
+      "reports": [],
+      "systems": [
+        {
+          "name": "Montréal-Ouest",
+          "distribution": "X0008899",
+          "production": "X0008086 / X0008085",
+          "source": "Fleuve Saint-Laurent",
+          "populationDirectory": 5321
+        }
+      ],
+      "location": {
+        "latitude": 45.453611,
+        "longitude": -73.647222,
+        "label": "Centre municipal approximatif",
+        "precision": "municipal-centre",
+        "source": "Wikipédia — coordonnées de la municipalité",
+        "sourceUrl": "https://fr.wikipedia.org/wiki/Montr%C3%A9al-Ouest"
+      },
+      "populationRank": 191,
+      "municipalPopulation": 5204,
+      "municipalityCode": "66047",
+      "coverageUrl": "https://montreal-west.ca/",
+      "coverageNote": "Aucun bilan propre au réseau local vérifié. Les résultats des usines montréalaises ne sont pas imputés à Montréal-Ouest."
     }
   ],
   "coverage": {
-    "scope": "Québec — 181 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
+    "scope": "Québec — 191 municipalités les plus peuplées (décret de population 2026); couverture des bilans variable",
     "scopeUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/index.asp",
     "auditedAt": "2026-12-13",
-    "municipalities": 181,
-    "distributionSystems": 335,
-    "detailedLatestPublicReports": 258,
+    "municipalities": 191,
+    "distributionSystems": 351,
+    "detailedLatestPublicReports": 269,
     "reportYears": {
-      "2020": 1,
+      "2020": 2,
       "2021": 5,
       "2022": 1,
       "2023": 6,
       "2024": 36,
-      "2025": 209
+      "2025": 219
     },
     "directoryOnlySystems": [
       {
@@ -26298,23 +27429,43 @@
         "municipality": "Chertsey",
         "distribution": "X2094241",
         "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Saint-Jean-de-Matha",
+        "distribution": "X0008738",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Saint-Jean-de-Matha",
+        "distribution": "X1402476",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Saint-Cyrille-de-Wendover",
+        "distribution": "X0008887",
+        "reason": "Réseau identifié au répertoire provincial. Aucun bilan annuel local vérifié."
+      },
+      {
+        "municipality": "Montréal-Ouest",
+        "distribution": "X0008899",
+        "reason": "Aucun bilan propre au réseau local vérifié. Les résultats des usines montréalaises ne sont pas imputés à Montréal-Ouest."
       }
     ],
     "sharedReportNote": "Certains bilans intermunicipaux sont identifiés explicitement comme tels. Le rapport 2025 X0010216 de la RIEVR est associé à cinq villes alimentées par cette installation; ce sont cinq associations et un seul bilan. Les résultats de ces rapports ne remplacent pas les analyses locales. Le bilan 2025 de la Régie de l’eau de l’Île Perrot est commun à Pincourt et Notre-Dame-de-l’Île-Perrot ainsi qu’à Terrasse-Vaudreuil.",
     "methodologyNote": "Chaque fiche renvoie au bilan annuel officiel de la municipalité ou du responsable du réseau. Les résultats ponctuels sont distingués des normes fondées sur une moyenne annuelle; les contradictions internes des bilans sont signalées sans réinterprétation. Classement par population municipale totale, et non population du réseau. Une fiche sans bilan chiffré ne constitue pas une analyse de conformité. Les bilans historiques et les réseaux partiels sont signalés.",
-    "geographicLocations": 181,
+    "geographicLocations": 191,
     "geographicPrecision": "Centres municipaux, coordonnées approximatives lorsque précisé sur la fiche.",
-    "summaryOnlyReports": 26,
+    "summaryOnlyReports": 27,
     "summaryOnlyReportYears": {
       "2020": 1,
       "2022": 1,
       "2023": 2,
       "2024": 4,
-      "2025": 17,
+      "2025": 18,
       "2026": 1
     },
     "summaryOnlyNote": "Sommaires ou bilans partiels et intermunicipaux dont certains résultats locaux ne sont pas disponibles, comptés séparément des bilans détaillés.",
-    "municipalitiesWithPublicReports": 155,
+    "municipalitiesWithPublicReports": 162,
     "municipalitiesWithoutPublicReports": [
       "Salaberry-de-Valleyfield",
       "Saint-Constant",
@@ -26341,13 +27492,16 @@
       "Oka",
       "Richelieu",
       "Verchères",
-      "Chertsey"
+      "Chertsey",
+      "Saint-Jean-de-Matha",
+      "Saint-Cyrille-de-Wendover",
+      "Montréal-Ouest"
     ],
     "populationRanking": {
       "source": "Gouvernement du Québec, décret 1499-2025, population 2026, estimations au 1er juillet 2025.",
       "sourceUrl": "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
       "gazetteUrl": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
-      "minimumPopulation": 5683,
+      "minimumPopulation": 5204,
       "removedOutOfRank": [
         "Saint-Sulpice",
         "Crabtree",
@@ -26357,7 +27511,6 @@
         "Notre-Dame-des-Neiges",
         "Saint-Gilbert",
         "Saint-Marc-des-Carrières",
-        "Saint-Joseph-de-Beauce",
         "Saint-Pascal",
         "Ham-Nord"
       ]
