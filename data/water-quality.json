@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-22",
   "municipalities": [
     {
       "id": "montreal",
@@ -574,7 +574,30 @@
       "coverageNote": "Les bilans des villes distinctes de Pointe-Claire et Dorval ont été transférés vers leurs propres fiches municipales sans duplication.",
       "populationRank": 1,
       "municipalPopulation": 1913561,
-      "municipalityCode": "66023"
+      "municipalityCode": "66023",
+      "systems": [
+        {
+          "distribution": "X0008084",
+          "name": "Réseau Montréal — usines Atwater et Charles-J.-Des Baillets",
+          "sourceReport": "montreal-principal-2025",
+          "source": "Fleuve Saint-Laurent",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0008089",
+          "name": "Réseau Lachine — usine de Lachine",
+          "sourceReport": "montreal-lachine-2025",
+          "source": "Fleuve Saint-Laurent",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0009131",
+          "name": "Réseau Pierrefonds-Roxboro — usine de Pierrefonds",
+          "sourceReport": "montreal-pierrefonds-roxboro-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "quebec",
@@ -749,7 +772,16 @@
       },
       "populationRank": 2,
       "municipalPopulation": 595190,
-      "municipalityCode": "23027"
+      "municipalityCode": "23027",
+      "systems": [
+        {
+          "distribution": "X0008180",
+          "name": "Ville de Québec",
+          "sourceReport": "quebec-2025",
+          "source": "Rivière / Fleuve Saint-Laurent / Source à drains horizontaux / Lac",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "laval",
@@ -840,7 +872,16 @@
       },
       "populationRank": 3,
       "municipalPopulation": 459650,
-      "municipalityCode": "65005"
+      "municipalityCode": "65005",
+      "systems": [
+        {
+          "distribution": "X0008882",
+          "name": "Ville de Laval",
+          "sourceReport": "laval-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "gatineau",
@@ -1393,7 +1434,41 @@
       },
       "populationRank": 4,
       "municipalPopulation": 305437,
-      "municipalityCode": "81017"
+      "municipalityCode": "81017",
+      "systems": [
+        {
+          "distribution": "X0009980",
+          "name": "Usine d’Aylmer",
+          "sourceReport": "gatineau-aylmer-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.gatineau.ca/portail/default.aspx?c=en-CA&p=guichet_municipal%2Feau_potable%2Fproduction_eau_potable",
+          "waterBody": "Rivière des Outaouais"
+        },
+        {
+          "distribution": "X0010250",
+          "name": "Usine de Buckingham / Masson-Angers",
+          "sourceReport": "gatineau-buckingham-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.gatineau.ca/portail/default.aspx?c=en-CA&p=guichet_municipal%2Feau_potable%2Fproduction_eau_potable",
+          "waterBody": "Rivière du Lièvre"
+        },
+        {
+          "distribution": "X0009984",
+          "name": "Usine de Gatineau",
+          "sourceReport": "gatineau-secteur-gatineau-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.gatineau.ca/portail/default.aspx?c=en-CA&p=guichet_municipal%2Feau_potable%2Fproduction_eau_potable",
+          "waterBody": "Rivière des Outaouais"
+        },
+        {
+          "distribution": "X0008106",
+          "name": "Usine de Hull",
+          "sourceReport": "gatineau-hull-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.gatineau.ca/portail/default.aspx?c=en-CA&p=guichet_municipal%2Feau_potable%2Fproduction_eau_potable",
+          "waterBody": "Rivière des Outaouais"
+        }
+      ]
     },
     {
       "id": "longueuil",
@@ -1693,7 +1768,30 @@
       },
       "populationRank": 5,
       "municipalPopulation": 268546,
-      "municipalityCode": "58227"
+      "municipalityCode": "58227",
+      "systems": [
+        {
+          "distribution": "X0008119",
+          "name": "Réseau Louise-Gravel",
+          "sourceReport": "longueuil-louise-gravel-2025",
+          "source": "Fleuve Saint-Laurent",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X2109440",
+          "name": "Réseau Greenfield Park / Lemoyne",
+          "sourceReport": "longueuil-greenfield-park-lemoyne-2025",
+          "source": "Fleuve Saint-Laurent",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X2015853",
+          "name": "Réseau Mario-Petrone",
+          "sourceReport": "longueuil-mario-petrone-2025",
+          "source": "Fleuve Saint-Laurent",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "sherbrooke",
@@ -2093,7 +2191,16 @@
       },
       "populationRank": 6,
       "municipalPopulation": 184478,
-      "municipalityCode": "43027"
+      "municipalityCode": "43027",
+      "systems": [
+        {
+          "distribution": "X0008188",
+          "name": "Réseau de distribution J.-M.-Jeanson",
+          "sourceReport": "sherbrooke-jeanson-2025",
+          "source": "Lac",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "levis",
@@ -2253,7 +2360,23 @@
       },
       "populationRank": 7,
       "municipalPopulation": 161582,
-      "municipalityCode": "25213"
+      "municipalityCode": "25213",
+      "systems": [
+        {
+          "distribution": "X0010694",
+          "name": "Secteur Lévis",
+          "sourceReport": "levis-secteur-levis-2025",
+          "source": "Fleuve Saint-Laurent",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0008979",
+          "name": "Breakeyville – Charny – Saint-Rédempteur – Saint-Nicolas – Saint-Étienne",
+          "sourceReport": "levis-charny-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "saguenay",
@@ -2975,7 +3098,65 @@
       },
       "populationRank": 8,
       "municipalPopulation": 151946,
-      "municipalityCode": "94068"
+      "municipalityCode": "94068",
+      "systems": [
+        {
+          "distribution": "X0010037",
+          "name": "Arrondissement de La Baie",
+          "sourceReport": "saguenay-la-baie-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0010041",
+          "name": "Chicoutimi (Chicoutimi)",
+          "sourceReport": "saguenay-chicoutimi-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0010042",
+          "name": "Chicoutimi (Chicoutimi-Nord)",
+          "sourceReport": "saguenay-chicoutimi-nord-2025",
+          "source": "Lac",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0010473",
+          "name": "Laterrière",
+          "sourceReport": "saguenay-laterriere-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0009974",
+          "name": "Jonquière (Jonquière / Kénogami)",
+          "sourceReport": "saguenay-jonquiere-kenogami-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0009975",
+          "name": "Jonquière (secteur Arvida)",
+          "sourceReport": "saguenay-arvida-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0010151",
+          "name": "Shipshaw (puits)",
+          "sourceReport": "saguenay-shipshaw-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0008044",
+          "name": "Lac Kénogami (Pointe de Sable)",
+          "sourceReport": "saguenay-lac-kenogami-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "trois-rivieres",
@@ -3357,7 +3538,44 @@
       },
       "populationRank": 9,
       "municipalPopulation": 149423,
-      "municipalityCode": "37067"
+      "municipalityCode": "37067",
+      "systems": [
+        {
+          "distribution": "X0008076",
+          "name": "Trois-Rivières",
+          "sourceReport": "trois-rivieres-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0008213",
+          "name": "Cap-de-la-Madeleine",
+          "sourceReport": "trois-rivieres-cap-de-la-madeleine-2025",
+          "source": "Puits tubulaire / Autre (souterraine)",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0010193",
+          "name": "Pointe-du-Lac",
+          "sourceReport": "trois-rivieres-pointe-du-lac-2025",
+          "source": "Rivière / Puits tubulaire / Autre (souterraine)",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0009430",
+          "name": "Saint-Louis-de-France",
+          "sourceReport": "trois-rivieres-saint-louis-de-france-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0008264",
+          "name": "Trois-Rivières Ouest",
+          "sourceReport": "trois-rivieres-ouest-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "terrebonne",
@@ -3518,12 +3736,31 @@
         {
           "distribution": "X0010510",
           "name": "Terrebonne + La Plaine",
-          "sourceReport": "terrebonne-2025"
+          "sourceReport": "terrebonne-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://raim.qc.ca/traitement/",
+          "waterBody": "Rivière des Mille Îles",
+          "processes": [
+            "settling",
+            "ozone",
+            "bio",
+            "uv",
+            "chlorine"
+          ]
         },
         {
           "distribution": "X0008154",
           "name": "Carrefour des Fleurs",
-          "sourceReport": "carrefour-2025"
+          "sourceReport": "carrefour-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://repentigny.ca/sites/default/files/2024-08/ville-repentigny-analyse-vulnerabilite-source-eau-potable.pdf#page=8",
+          "waterBody": "Rivière L’Assomption",
+          "processes": [
+            "settling",
+            "filter",
+            "uv",
+            "ozone"
+          ]
         }
       ],
       "location": {
@@ -3687,7 +3924,23 @@
       },
       "populationRank": 11,
       "municipalPopulation": 100967,
-      "municipalityCode": "56083"
+      "municipalityCode": "56083",
+      "systems": [
+        {
+          "distribution": "X0008117",
+          "name": "Usine de filtration Rive Est (Iberville)",
+          "sourceReport": "sjsr-rive-est-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0008107",
+          "name": "Usine de filtration Rive Ouest",
+          "sourceReport": "sjsr-rive-ouest-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "brossard",
@@ -3770,7 +4023,16 @@
       },
       "populationRank": 12,
       "municipalPopulation": 98240,
-      "municipalityCode": "58007"
+      "municipalityCode": "58007",
+      "systems": [
+        {
+          "distribution": "X2109413",
+          "name": "Réseau de Brossard",
+          "sourceReport": "brossard-2024",
+          "source": "Fleuve Saint-Laurent",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "repentigny",
@@ -3846,7 +4108,16 @@
         {
           "distribution": "114306000701",
           "name": "Ville de Repentigny",
-          "sourceReport": "repentigny-2025"
+          "sourceReport": "repentigny-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://repentigny.ca/sites/default/files/2024-08/ville-repentigny-analyse-vulnerabilite-source-eau-potable.pdf#page=8",
+          "waterBody": "Rivière L’Assomption",
+          "processes": [
+            "settling",
+            "filter",
+            "uv",
+            "ozone"
+          ]
         }
       ],
       "location": {
@@ -3958,7 +4229,16 @@
       },
       "populationRank": 14,
       "municipalPopulation": 85601,
-      "municipalityCode": "49058"
+      "municipalityCode": "49058",
+      "systems": [
+        {
+          "distribution": "X0010739",
+          "name": "Système de distribution d’eau potable de Drummondville",
+          "sourceReport": "drummondville-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "saint-jerome",
@@ -4057,7 +4337,16 @@
       },
       "populationRank": 15,
       "municipalPopulation": 85366,
-      "municipalityCode": "75017"
+      "municipalityCode": "75017",
+      "systems": [
+        {
+          "distribution": "X0008099",
+          "name": "Réseau Saint-Jérôme",
+          "sourceReport": "saint-jerome-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "granby",
@@ -4199,7 +4488,23 @@
       },
       "populationRank": 16,
       "municipalPopulation": 72078,
-      "municipalityCode": "47017"
+      "municipalityCode": "47017",
+      "systems": [
+        {
+          "distribution": "X0009149",
+          "name": "Centrale de traitement d’eau potable",
+          "sourceReport": "granby-principal-2025",
+          "source": "Rivière / Lac",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0011475",
+          "name": "Verrières Saint-Alexandre",
+          "sourceReport": "granby-verrieres-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "mirabel",
@@ -5244,67 +5549,93 @@
         {
           "distribution": "X0009439",
           "name": "Réseau Saint-Janvier",
-          "sourceReport": "mirabel-saint-janvier-2025"
+          "sourceReport": "mirabel-saint-janvier-2025",
+          "source": "Rivière / Puits tubulaire / Autre (souterraine)",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2124659",
           "name": "Réseau Domaine-Vert Nord",
-          "sourceReport": "mirabel-domaine-vert-nord-2025"
+          "sourceReport": "mirabel-domaine-vert-nord-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2123591",
           "name": "Réseau Domaine-Vert Sud",
-          "sourceReport": "mirabel-domaine-vert-sud-2025"
+          "sourceReport": "mirabel-domaine-vert-sud-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0009441",
           "name": "Réseau Saint-Canut",
-          "sourceReport": "mirabel-saint-canut-2025"
+          "sourceReport": "mirabel-saint-canut-2025",
+          "source": "Rivière / Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2103399",
           "name": "Réseau Mirabel en Haut",
-          "sourceReport": "mirabel-mirabel-en-haut-2025"
+          "sourceReport": "mirabel-mirabel-en-haut-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0009443",
           "name": "Réseau Saint-Augustin",
-          "sourceReport": "mirabel-saint-augustin-2025"
+          "sourceReport": "mirabel-saint-augustin-2025",
+          "source": "Rivière / Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0009440",
           "name": "Réseau Sainte-Scholastique",
-          "sourceReport": "mirabel-sainte-scholastique-2025"
+          "sourceReport": "mirabel-sainte-scholastique-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0009438",
           "name": "Réseau Saint-Benoît",
-          "sourceReport": "mirabel-saint-benoit-2025"
+          "sourceReport": "mirabel-saint-benoit-2025",
+          "source": "Lac / Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0009445",
           "name": "Réseau Saint-Hermas",
-          "sourceReport": "mirabel-saint-hermas-2025"
+          "sourceReport": "mirabel-saint-hermas-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0009442",
           "name": "Réseau Puits Richer no 1",
-          "sourceReport": "mirabel-puits-richer-1-2025"
+          "sourceReport": "mirabel-puits-richer-1-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2007181",
           "name": "Réseau Puits Mousseau no 2",
-          "sourceReport": "mirabel-puits-mousseau-2-2025"
+          "sourceReport": "mirabel-puits-mousseau-2-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0009444",
           "name": "Réseau Puits Allée-des-Pins no 3",
-          "sourceReport": "mirabel-puits-allee-des-pins-3-2025"
+          "sourceReport": "mirabel-puits-allee-des-pins-3-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2001596",
           "name": "Réseau Saint-Antoine",
-          "sourceReport": "mirabel-saint-antoine-2025"
+          "sourceReport": "mirabel-saint-antoine-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2174258",
@@ -5314,7 +5645,9 @@
         {
           "distribution": "X0009446",
           "name": "Réseau Sainte-Monique",
-          "sourceReport": "mirabel-sainte-monique-2025"
+          "sourceReport": "mirabel-sainte-monique-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2173857",
@@ -5422,7 +5755,9 @@
         {
           "distribution": "X0008894",
           "name": "Réseau de Blainville",
-          "sourceReport": "blainville-2025"
+          "sourceReport": "blainville-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         }
       ],
       "location": {
@@ -5542,7 +5877,16 @@
       },
       "populationRank": 19,
       "municipalPopulation": 60881,
-      "municipalityCode": "54048"
+      "municipalityCode": "54048",
+      "systems": [
+        {
+          "distribution": "X0010031",
+          "name": "Réseau de Saint-Hyacinthe",
+          "sourceReport": "saint-hyacinthe-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "mascouche",
@@ -5558,7 +5902,16 @@
           "name": "Mascouche",
           "production": "24846859",
           "supplier": "RAIM / Terrebonne",
-          "source": "Rivière"
+          "source": "Rivière",
+          "waterBody": "Rivière des Mille Îles",
+          "supplyUrl": "https://raim.qc.ca/traitement/",
+          "processes": [
+            "settling",
+            "ozone",
+            "bio",
+            "uv",
+            "chlorine"
+          ]
         }
       ],
       "reports": [
@@ -5764,7 +6117,16 @@
       },
       "populationRank": 21,
       "municipalPopulation": 53484,
-      "municipalityCode": "67050"
+      "municipalityCode": "67050",
+      "systems": [
+        {
+          "distribution": "X0010090",
+          "name": "Système de distribution d’eau potable de Châteauguay",
+          "sourceReport": "chateauguay-2025",
+          "source": "Source à drains horizontaux / Puits tubulaire / Fleuve Saint-Laurent / Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "shawinigan",
@@ -5906,7 +6268,23 @@
       },
       "populationRank": 22,
       "municipalPopulation": 51820,
-      "municipalityCode": "36033"
+      "municipalityCode": "36033",
+      "systems": [
+        {
+          "distribution": "X0011548",
+          "name": "Réseau Shawinigan",
+          "sourceReport": "shawinigan-principal-2025",
+          "source": "Lac",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0008260",
+          "name": "Réseau Grand-Mère",
+          "sourceReport": "shawinigan-grand-mere-2025",
+          "source": "Lac / Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "rimouski",
@@ -6029,7 +6407,16 @@
       },
       "populationRank": 23,
       "municipalPopulation": 51598,
-      "municipalityCode": "10043"
+      "municipalityCode": "10043",
+      "systems": [
+        {
+          "distribution": "X0008223",
+          "name": "Réseau de Rimouski",
+          "sourceReport": "rimouski-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "dollard-des-ormeaux",
@@ -6395,7 +6782,23 @@
       },
       "populationRank": 25,
       "municipalPopulation": 49854,
-      "municipalityCode": "39062"
+      "municipalityCode": "39062",
+      "systems": [
+        {
+          "distribution": "X0010729",
+          "name": "Réseau Arthabaska",
+          "sourceReport": "victoriaville-arthabaska-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X0010728",
+          "name": "Réseau Victoriaville",
+          "sourceReport": "victoriaville-reseau-principal-2025",
+          "source": "Lac / Source à drains horizontaux",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "saint-eustache",
@@ -6496,7 +6899,9 @@
         {
           "distribution": "113 844 430 701",
           "name": "Usine de production d’eau potable",
-          "sourceReport": "saint-eustache-2025"
+          "sourceReport": "saint-eustache-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         }
       ],
       "location": {
@@ -6881,19 +7286,25 @@
         {
           "distribution": "X0010759",
           "name": "Secteur Harwood",
-          "sourceReport": "vaudreuil-harwood-2025"
+          "sourceReport": "vaudreuil-harwood-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2047013",
           "name": "Haute-Rive / Summerlea",
           "supplier": "Municipalité de Pointe-des-Cascades",
-          "sourceReport": "vaudreuil-haute-rive-2025"
+          "sourceReport": "vaudreuil-haute-rive-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2047014",
           "name": "Murphy",
           "supplier": "Ville de Hudson",
-          "sourceReport": "vaudreuil-murphy-2025"
+          "sourceReport": "vaudreuil-murphy-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         }
       ],
       "location": {
@@ -7829,13 +8240,17 @@
         {
           "distribution": "X0010713",
           "name": "Secteur Sorel",
-          "sourceReport": "sorel-tracy-sorel-2025"
+          "sourceReport": "sorel-tracy-sorel-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0010714",
           "name": "Secteur Tracy",
           "supplier": "Régie intermunicipale d’aqueduc Richelieu–Yamaska",
-          "sourceReport": "sorel-tracy-tracy-2025"
+          "sourceReport": "sorel-tracy-tracy-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         }
       ],
       "location": {
@@ -8221,7 +8636,9 @@
         {
           "distribution": "X0008256",
           "name": "Val-d’Or",
-          "sourceReport": "val-dor-principal-2025"
+          "sourceReport": "val-dor-principal-2025",
+          "source": "Puits rayonnant",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2057599",
@@ -8231,12 +8648,16 @@
         {
           "distribution": "X0011486",
           "name": "Vassan",
-          "sourceReport": "val-dor-vassan-2025"
+          "sourceReport": "val-dor-vassan-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0009906",
           "name": "Val-Senneville",
-          "sourceReport": "val-dor-val-senneville-2025"
+          "sourceReport": "val-dor-val-senneville-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         }
       ],
       "location": {
@@ -8419,7 +8840,9 @@
           "name": "Sainte-Julie",
           "production": "X2151670",
           "supplier": "Régie intermunicipale de l’eau potable Varennes, Sainte-Julie et Saint-Amable",
-          "sourceReport": "sainte-julie-2025"
+          "sourceReport": "sainte-julie-2025",
+          "source": "Fleuve Saint-Laurent",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         }
       ],
       "location": {
@@ -8508,7 +8931,9 @@
         {
           "distribution": "151978820701",
           "name": "Usine de filtration d’Alma",
-          "sourceReport": "alma-2025"
+          "sourceReport": "alma-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         }
       ],
       "location": {
@@ -8609,7 +9034,10 @@
         {
           "distribution": "X000895",
           "name": "Usine d’eau potable de Magog",
-          "sourceReport": "magog-2025"
+          "sourceReport": "magog-2025",
+          "source": "Lac",
+          "supplyUrl": "https://www.ville.magog.qc.ca/wp-content/uploads/1970/01/source-robinet.pdf",
+          "waterBody": "Lac Memphrémagog"
         }
       ],
       "location": {
@@ -8640,7 +9068,8 @@
           "name": "Boisbriand",
           "production": "X0008104",
           "supplier": "Sainte-Thérèse",
-          "source": "Rivière"
+          "source": "Rivière",
+          "sourceReport": "boisbriand-2025"
         }
       ],
       "reports": [
@@ -8731,7 +9160,8 @@
           "name": "Sainte-Thérèse",
           "production": "X0008104",
           "supplier": "Ville de Sainte-Thérèse",
-          "source": "Rivière"
+          "source": "Rivière",
+          "sourceReport": "sainte-therese-2025"
         }
       ],
       "reports": [
@@ -9712,7 +10142,44 @@
       },
       "populationRank": 46,
       "municipalPopulation": 26715,
-      "municipalityCode": "63048"
+      "municipalityCode": "63048",
+      "systems": [
+        {
+          "distribution": "X1402344",
+          "name": "Réseau municipal",
+          "sourceReport": "saint-lin-laurentides-reseau-municipal-2024",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X2062828",
+          "name": "Réseau Éden #1",
+          "sourceReport": "saint-lin-laurentides-eden-1-2024",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X2062956",
+          "name": "Réseau Éden #2",
+          "sourceReport": "saint-lin-laurentides-eden-2-2024",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X2095588",
+          "name": "Réseau Éden #3",
+          "sourceReport": "saint-lin-laurentides-eden-3-2024",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        },
+        {
+          "distribution": "X2095590",
+          "name": "Réseau Éden #4",
+          "sourceReport": "saint-lin-laurentides-eden-4-2024",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
+        }
+      ]
     },
     {
       "id": "beloeil",
@@ -9831,7 +10298,16 @@
           "name": "Petit secteur alimenté par Repentigny / Le Gardeur",
           "production": "11430600",
           "supplier": "Repentigny",
-          "population": "63"
+          "population": "63",
+          "source": "Rivière",
+          "waterBody": "Rivière L’Assomption",
+          "supplyUrl": "https://repentigny.ca/sites/default/files/2024-08/ville-repentigny-analyse-vulnerabilite-source-eau-potable.pdf#page=8",
+          "processes": [
+            "settling",
+            "filter",
+            "uv",
+            "ozone"
+          ]
         }
       ],
       "reports": [
@@ -10328,7 +10804,9 @@
         {
           "distribution": "X0009661",
           "name": "Gallix",
-          "sourceReport": "sept-iles-gallix-2025"
+          "sourceReport": "sept-iles-gallix-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X2026940",
@@ -10338,7 +10816,9 @@
         {
           "distribution": "X0009909",
           "name": "Villégiature",
-          "sourceReport": "sept-iles-villegiature-2025"
+          "sourceReport": "sept-iles-villegiature-2025",
+          "source": "Puits tubulaire",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         },
         {
           "distribution": "X0009910",
@@ -12909,7 +13389,8 @@
           "name": "Sainte-Anne-des-Plaines",
           "production": "X0008799",
           "supplier": "Ville de Sainte-Anne-des-Plaines",
-          "source": "Eau souterraine"
+          "source": "Eau souterraine",
+          "surfaceInfluence": true
         }
       ],
       "reports": [
@@ -17616,7 +18097,16 @@
           "supplier": "RAIM / Terrebonne",
           "source": "Rivière",
           "sourceReport": "bois-des-filion-industriel-2025",
-          "populationDirectory": 900
+          "populationDirectory": 900,
+          "waterBody": "Rivière des Mille Îles",
+          "supplyUrl": "https://raim.qc.ca/traitement/",
+          "processes": [
+            "settling",
+            "ozone",
+            "bio",
+            "uv",
+            "chlorine"
+          ]
         }
       ],
       "location": {
@@ -18657,7 +19147,8 @@
           "sourceReport": "saint-remi-1-2025",
           "production": "X0010018 / X2157458",
           "source": "Puits tubulaire",
-          "populationDirectory": 7800
+          "populationDirectory": 7800,
+          "surfaceInfluence": true
         }
       ],
       "location": {
@@ -21303,7 +21794,8 @@
           "sourceReport": "saint-felix-de-valois-1-2025",
           "production": "X0011540",
           "source": "Puits tubulaire / Source à drains horizontaux / Autre (souterraine)",
-          "populationDirectory": 6490
+          "populationDirectory": 6490,
+          "surfaceInfluence": true
         },
         {
           "distribution": "X2067017",
@@ -22835,7 +23327,9 @@
         {
           "distribution": "134254420701",
           "name": "Charlemagne",
-          "sourceReport": "charlemagne-1-2025"
+          "sourceReport": "charlemagne-1-2025",
+          "source": "Fleuve Saint-Laurent",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         }
       ],
       "location": {
@@ -23487,7 +23981,8 @@
           "sourceReport": "princeville-1-2025",
           "production": "X0009344",
           "source": "Source à drains horizontaux",
-          "populationDirectory": 5361
+          "populationDirectory": 5361,
+          "surfaceInfluence": true
         }
       ],
       "location": {
@@ -24473,7 +24968,9 @@
         {
           "name": "Saint-Henri",
           "distribution": "155900860701",
-          "sourceReport": "saint-henri-1-2025"
+          "sourceReport": "saint-henri-1-2025",
+          "source": "Rivière",
+          "supplyUrl": "https://www.environnement.gouv.qc.ca/eau/potable/distribution/"
         }
       ],
       "location": {
@@ -25263,7 +25760,8 @@
           "sourceReport": "saint-roch-de-l-achigan-1-2025",
           "production": "X0008724",
           "source": "Puits tubulaire",
-          "populationDirectory": 3416
+          "populationDirectory": 3416,
+          "surfaceInfluence": true
         }
       ],
       "location": {
@@ -26199,7 +26697,8 @@
           "sourceReport": "saint-joseph-de-beauce-1-2025",
           "production": "X2172506 / X0009898",
           "source": "Puits tubulaire",
-          "populationDirectory": 3500
+          "populationDirectory": 3500,
+          "surfaceInfluence": true
         }
       ],
       "location": {
