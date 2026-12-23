@@ -7215,11 +7215,11 @@
           "period": "Archive · Année 2024",
           "publication": "2025 (date exacte non indiquée)",
           "responsible": "Ville de Montréal — Division de l’expertise technique",
-          "file": "2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
-          "url": "https://baie-durfe.qc.ca/medias/fr/nouvelles/2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf#page=1",
+          "file": "Rapport annuel 2024 de la qualité de l’eau potable — Usine de Pointe-Claire",
+          "url": "https://mtl.ged.montreal.ca/constellio/?collection=mtlca&portal=REPDOCVDM#!displayDocument/00000107617",
           "exceedances": null,
           "thm": "63,25 µg/L",
-          "providerNote": "Sommaire officiel 2024 de Montréal, copie publiée par Baie-D’Urfé. Pages 1, 5 et 7 vérifiées visuellement. Les nombres de prélèvements et le total des dépassements ne sont pas publiés; total inconnu. Les concentrations de plomb et cuivre en page 7 concernent le centre du réseau et, en présence d’anciennes entrées de service, les valeurs les plus basses selon la note 7 : elles ne représentent pas les maxima des campagnes résidentielles. Un rapport 2025 est annoncé par Baie-D’Urfé, mais son fichier n’a pas pu être récupéré. Le sommaire 2024 est le plus récent vérifié pour ce réseau.",
+          "providerNote": "Rapport 2024 du Service de l’eau de Montréal. Les résultats sont présentés par réseau. Les nombres de prélèvements et le total des dépassements ne sont pas publiés; total inconnu. Les concentrations de plomb et cuivre en page 7 concernent le centre du réseau et, en présence d’anciennes entrées de service, les valeurs les plus basses selon la note 7 : elles ne représentent pas les maxima des campagnes résidentielles.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
@@ -14257,11 +14257,11 @@
           "period": "Archive · Année 2024",
           "publication": "2025 (date exacte non indiquée)",
           "responsible": "Ville de Montréal — Division de l’expertise technique",
-          "file": "2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf",
-          "url": "https://baie-durfe.qc.ca/medias/fr/nouvelles/2024_Rapport_annuel_Pointe-Claire_Kirkland_Beaconsfield_Baie_durfe_et_Dollard-Des-Ormeaux.pdf#page=1",
+          "file": "Rapport annuel 2024 de la qualité de l’eau potable — Usine de Pointe-Claire",
+          "url": "https://mtl.ged.montreal.ca/constellio/?collection=mtlca&portal=REPDOCVDM#!displayDocument/00000107617",
           "exceedances": null,
           "thm": "62,20 µg/L",
-          "providerNote": "Sommaire officiel 2024 de Montréal, copie publiée par Baie-D’Urfé. Pages 1, 5 et 7 vérifiées visuellement. Les nombres de prélèvements et le total des dépassements ne sont pas publiés; total inconnu. Les concentrations de plomb et cuivre en page 7 concernent le centre du réseau et, en présence d’anciennes entrées de service, les valeurs les plus basses selon la note 7 : elles ne représentent pas les maxima des campagnes résidentielles. Un rapport 2025 est annoncé par Baie-D’Urfé, mais son fichier n’a pas pu être récupéré. Le sommaire 2024 est le plus récent vérifié pour ce réseau.",
+          "providerNote": "Rapport 2024 du Service de l’eau de Montréal. Les résultats sont présentés par réseau. Les nombres de prélèvements et le total des dépassements ne sont pas publiés; total inconnu. Les concentrations de plomb et cuivre en page 7 concernent le centre du réseau et, en présence d’anciennes entrées de service, les valeurs les plus basses selon la note 7 : elles ne représentent pas les maxima des campagnes résidentielles.",
           "rows": [
             {
               "parameter": "Coliformes totaux",
@@ -14332,7 +14332,7 @@
           ]
         }
       ],
-      "coverageNote": "Sommaire 2024 commun à plusieurs villes, résultats locaux distincts. Le rapport 2025 est annoncé par Baie-D’Urfé mais son fichier et le bilan réglementaire détaillé ne sont pas accessibles lors de la vérification. Repère schématique approximatif.",
+      "coverageNote": "Sommaire 2024 commun à plusieurs villes, résultats locaux distincts. Repère schématique approximatif.",
       "coverageUrl": "https://montreal.ca/articles/qualite-et-usage-de-leau-potable-rapports-et-bilans-27872",
       "location": {
         "latitude": 45.42416,
